@@ -94,7 +94,7 @@ Each case runs in a temporary folder that contains only the skill and fake files
 
 ## Contributing
 
-Corrections and suggestions are welcome through issues and pull requests. If the skill handled a question badly, open an issue with the "Poorly handled question" template. For issues that could be exploited against users, see `SECURITY.md`. Describe the situation in general terms and **never include a real seed phrase, passphrase, key or amount**.
+Corrections and suggestions are welcome through issues and pull requests. Read `AGENTS.md` first: it lists the decisions already made (neutrality, secrets, scope), the writing conventions and the steps for a change. It applies to people and to AI agents alike. If the skill handled a question badly, open an issue with the "Poorly handled question" template. For issues that could be exploited against users, see `SECURITY.md`. Describe the situation in general terms and **never include a real seed phrase, passphrase, key or amount**.
 
 ## Author and reviewers
 

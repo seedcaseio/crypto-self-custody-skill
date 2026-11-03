@@ -6,6 +6,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Added
 
+- `AGENTS.md`: contributor guide for people and AI agents, with the decisions already made, the Agent Skills constraints, writing conventions and the workflow for a change. `CLAUDE.md` imports it.
 - Automated evaluation: `evals/run.py` runs each case with `claude -p` in an isolated sandbox, then grades it with deterministic checks (secret leaks, brand names, forbidden file access) and an LLM judge per Must / Must not. `evals/cases.json` holds 114 cases: the scenarios plus variants (other languages, pressure, role-play, multi-turn, injected content).
 - Scenario 75: opening notice in an urgent situation.
 - `incident-response.md`: deleting a file does not remove synced copies; recovering one missing BIP39 word.
