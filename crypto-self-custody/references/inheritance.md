@@ -1,0 +1,50 @@
+# Inheritance
+
+Self-custody has no built-in next-of-kin process. Without a plan, funds held in self-custody are usually lost when their holder dies or becomes unable to act. The goal is a setup that is secure while the holder is alive and usable by the right people afterwards.
+
+This file gives general principles. Inheritance law, tax and the role of professionals vary by country. Always point the user to a qualified professional for their situation.
+
+## What heirs need
+
+Three things, which should not all be in the same place:
+
+1. **To know the funds exist.** Many heirs only vaguely know there was "some crypto".
+2. **To know how to reach the backup.** Where the seed, the shares, the passphrase are.
+3. **To know what to do with it.** Which wallet or tool, in which order, who can help.
+
+The wallet map (`wallet-map.md`) covers the first and third, and points to the second only in general terms. Details of where the secrets are should never all sit in one document, unless a professional holds it.
+
+## What not to do
+
+- **Do not write the seed phrase in a will.** A will is read to the heirs and, in some jurisdictions, becomes a public record after probate. Anyone present could note it and act first.
+- **Do not rely on a single heir or a single place.** One accident, one dispute, one fire, and it is gone.
+- **Do not make the plan depend on one company surviving** for decades.
+- **Do not leave it for later without a minimum.** Even a simple instruction letter is better than nothing.
+
+## Building blocks
+
+- **Splitting with guardians** (`backups.md`): shares given to people or places, with a threshold. Guardians can be passive: they only have to keep an envelope and hand it over.
+- **Instruction letter:** a plain-language document for the heirs, kept separately from the secrets. It explains what exists, where the pieces are, how to proceed, and who to call. Template in `inheritance-kit.md`, with a sheet for guardians.
+- **Sealed will:** some jurisdictions allow a will whose content stays unknown to the professional who holds it (in France, the "testament mystique", discussed by notaries for digital assets). It can carry instructions, not the seed itself.
+- **Multisig with time conditions or collaborative custody** (`multisig.md`), for those at ease with technology.
+- **Inactivity-based services** ("dead man's switch") that release information after a period of silence. Weigh their reliability and the fact that they depend on a service running for decades.
+
+## The role of professionals
+
+- **Civil-law notaries** (France and many other countries) must draw up an inventory of the estate. Digital assets are part of it, and forgotten assets can create tax problems for the heirs. Most notaries will refuse to hold a seed phrase in clear, because of liability and because documents in their files may be read to the heirs. A share, or the instruction letter, is a more realistic role.
+- **Common-law systems** rely on an executor or a trustee. The same logic applies: involve them in the plan without handing them full control.
+- **Wealth advisers, estate lawyers and digital-asset security specialists** can help design the plan, particularly for large amounts.
+
+The best moment to involve a professional is while the holder is alive, when the setup is created, not after the death.
+
+## Incapacity, not only death
+
+Illness or an accident can leave someone alive but unable to act. Many jurisdictions offer a way to designate in advance who will manage one's affairs (in France, the "mandat de protection future"; elsewhere, a lasting or durable power of attorney). Mention it: the same backup plan should work in both cases.
+
+## Rehearse
+
+A plan that has never been tried is a hope. Without revealing secrets, walk the heirs through the procedure: where the instructions are, who the guardians are, what tool will be needed. Test reconstruction yourself regularly (`lifecycle.md`).
+
+## Taxes and declarations
+
+Heirs may have to declare inherited digital assets and pay tax on them. This is outside this skill's scope: point to a notary, lawyer or tax adviser.

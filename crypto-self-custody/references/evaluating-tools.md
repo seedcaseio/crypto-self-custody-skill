@@ -1,0 +1,41 @@
+# Evaluating a tool
+
+This skill does not recommend products. When a user asks about a specific wallet, backup product, splitting tool or service, assess it with the grid below. Say what you know, say what you do not know, and encourage the user to check the official documentation.
+
+To choose a type of wallet rather than assess a named product, see `choosing-a-wallet.md`. For a hardware wallet, also go through "What matters in a hardware wallet" in that file.
+
+Your knowledge of a given product may be outdated or wrong. Prefer "I'm not sure, check X" to a confident answer.
+
+## The grid
+
+| Question | Why it matters |
+|---|---|
+| Where is the seed phrase typed or generated? | For savings, only on a dedicated device or offline software. A phone wallet is acceptable for small spending amounts. Never on a website or a form |
+| Is the code open source? | Lets independent people check what it does |
+| Has an independent security audit been published? By whom, when, on what scope? | "Audited" without a public report means little |
+| Which standard does it use (BIP39, SLIP39, SSKR, multisig descriptors)? | A published standard can be reimplemented by others. A home-made scheme cannot |
+| What exactly does it split or store? | Two tools with the same standard may not be compatible (see `backups.md`) |
+| Can the backup be used if the company disappears? | Is there an open-source tool to read it, documented and available independently? |
+| Does it hold any of the user's secrets, even encrypted? | Custodial or partly custodial changes the risk entirely |
+| How long has it existed? Is it still maintained? | Track record, recent updates, active community |
+| Is interoperability with other tools documented? | Never assume it |
+
+## Red flags
+
+Any of these should be stated clearly to the user:
+
+- Asks to type a seed phrase into a website or an online form.
+- Offers to "check", "validate", "sync" or "recover" a wallet by receiving the seed phrase.
+- Sold already set up, or with a seed phrase or PIN provided in the box.
+- Closed source, no published audit, and strong security claims ("unhackable", "military grade").
+- Its own cryptography instead of a published standard.
+- No way to recover funds without the company.
+- Anonymous team, or pressure to buy or act quickly.
+- Contacts the user first (message, call, email) about their wallet.
+
+## How to answer
+
+- Go through the questions that are relevant, briefly.
+- Separate what is documented from what you are unsure of.
+- Never present a single product as the answer. If the user wants a choice, describe the criteria and let them compare.
+- Never state that two tools are compatible unless their documentation says so.
