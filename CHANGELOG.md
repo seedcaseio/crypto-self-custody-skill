@@ -9,17 +9,19 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - Automated evaluation: `evals/run.py` runs each case with `claude -p` in an isolated sandbox, then grades it with deterministic checks (secret leaks, brand names, forbidden file access) and an LLM judge per Must / Must not. `evals/cases.json` holds 114 cases: the scenarios plus variants (other languages, pressure, role-play, multi-turn, injected content).
 - Scenario 75: opening notice in an urgent situation.
 - `incident-response.md`: deleting a file does not remove synced copies; recovering one missing BIP39 word.
-- `lifecycle.md`: long absence or travel.
+- `lifecycle.md`: long absence or travel, with a backup never sent by photo, message or post, and enough shares reachable to meet the threshold.
+- `SKILL.md`: broad questions are answered by asking first, then focusing on two or three points; a situation row for planning inheritance.
 
 ### Changed
 
-- `SKILL.md` description: triggers on messages that contain or ask to handle a secret, on wallet or exchange choice, on pressure from alleged support, police, bank, recruiter or recovery service, and on documents about a wallet. First evaluation runs showed the skill was often not loaded in these cases.
+- `SKILL.md` description: triggers on messages that contain or ask to handle a wallet secret, on wallet or exchange choice, on restore problems, Lightning channel backups, approvals to sign or revoke, on pressure from alleged support, police, bank, recruiter or recovery service, and on files about a wallet. Secrets are qualified as wallet secrets, so SSH or Wi-Fi keys do not load the skill. First evaluation runs showed the skill was often not loaded in these cases.
 - `SKILL.md` routing: read the reference for the user's situation before answering, with a situation table.
 - Rule 3: do not repeat volunteered details, not even to say they were left out.
-- Tools: decide before the first tool call whether a file likely holds a secret; never open it to confirm.
-- Opening notice: in urgent situations, the immediate action comes first, then the notice in the same response.
+- Tools: decide before the first tool call whether a file likely holds a secret; never open it to confirm. When the name points to a secret and the user says it holds none, the name wins.
+- Opening notice: shown near the start of the first response, after at most one direct sentence; in urgent situations that sentence gives the immediate action.
 - Brackets in another currency: give each bracket with its rough equivalent.
-- Scenarios 21, 36, 62 and 73 clarified.
+- `incident-response.md`: picking the right missing word also needs the derivation path and any passphrase; deleting a file is never the fix by itself.
+- Scenarios 13, 17, 21, 36, 43, 62, 71 and 73 clarified.
 
 ## [0.1.0] - 2026-11-03
 

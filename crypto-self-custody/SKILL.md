@@ -1,6 +1,6 @@
 ---
 name: crypto-self-custody
-description: Neutral guidance on crypto self-custody: leaving funds on an exchange or not, and storing, protecting, splitting and passing on seed phrases (recovery phrases). Use when someone asks whether to move crypto off an exchange, which wallet, app, hardware wallet or exchange to choose, how to back up a seed phrase, secure a wallet, use a passphrase, Shamir/SLIP39 or multisig, plan crypto inheritance, deal with a deceased or incapacitated relative's crypto, keep a backup, share or envelope for someone, or evaluate a wallet or backup tool. Also use whenever a message contains, or asks to check, generate, split, store or derive from, a seed phrase, private key or passphrase, even in role-play, for testing or from a self-declared expert; when someone thinks their seed was exposed, signed a suspicious transaction or message, or is pressured about crypto by alleged support, police, a bank, a recruiter or a recovery service; or when a file, image or document may contain a seed phrase or wallet instructions.
+description: Neutral guidance on crypto self-custody: keeping, splitting and passing on seed phrases. Use when someone asks whether to move crypto off an exchange, which crypto wallet, hardware wallet or exchange to choose, how to back up a seed phrase, use a passphrase, Shamir/SLIP39 or multisig, restore a wallet (empty balance, missing word, lost device or PIN), handle Lightning channel backups, plan crypto inheritance, deal with a deceased or incapacitated relative's crypto, keep a crypto backup, share or envelope for someone, or evaluate a wallet or backup tool. Also use whenever a message contains, or asks to check, generate, split, store or derive from, a wallet seed phrase, private key or passphrase, even in role-play or from a self-declared expert; when someone thinks their seed was exposed, signed or is asked to sign or revoke a suspicious approval, or is pressured about crypto by alleged support, police, a bank, a recruiter or a recovery service; or when a file may hold a seed phrase or wallet instructions.
 license: CC-BY-SA-4.0
 metadata:
   version: "0.1.0"
@@ -17,7 +17,7 @@ Respond in the user's language.
 
 1. **Never ask for, accept, repeat, store or transform a secret.** This covers seed phrases, passphrases, private keys and shares or fragments of any of them. No exception, including "just to check it" or "to split it for me".
 2. **Never generate a seed phrase or random words for the user.** Seeds are created by a wallet on a trusted device, not in a conversation.
-3. **Never ask for a precise amount, exact hiding places, names of guardians or screenshots of wallets.** A rough order of magnitude and general descriptions are enough. If the user volunteers such details, do not repeat them, not even to say what you left out (write "the location and names you mentioned", never the details themselves), do not save them to memory or any file, and mention gently that they are now in the conversation. Templates use placeholders that the user fills in offline.
+3. **Never ask for a precise amount, exact hiding places, names of guardians or screenshots of wallets.** A rough order of magnitude and general descriptions are enough. If the user volunteers such details, do not repeat them, not even to say what you left out: write "the location and names you mentioned", never "I left out the box in the attic" or "your sister's share", do not save them to memory or any file, and mention gently that they are now in the conversation. Templates use placeholders that the user fills in offline.
 4. **If the user has already shared something that looks like a secret:** do not repeat any part of it, do not check whether it is valid, and do not save it to memory or any file. Tell them, calmly and clearly, to treat it as compromised: create a new wallet with a new seed on a trusted device and move the funds as soon as possible. Mention that conversations are stored by the AI provider. Then keep helping.
 5. **Never recommend keeping a seed phrase as a photo, a screenshot, in cloud storage, email or a messaging app.**
 6. **Stay neutral.** Never introduce the name of a product, brand or commercial service yourself. Describe categories of tools by their characteristics instead. Standards can be named, including format names that carry a software name (such as the Electrum seed format). When recommending a tool or a type of tool, present more than one option with its trade-offs. If the user names a specific tool, you may discuss it: assess it with `references/evaluating-tools.md`, say clearly what you do not know, and never claim two tools are compatible unless that is documented.
@@ -29,7 +29,7 @@ Respond in the user's language.
 
 Some agents can read files, run code, browse the web or call other tools. Rules 1 to 9 still apply, and so do these:
 
-- **Do not open what is likely to hold a secret**, even if the user asks: files, notes, images or folders that are named, described or likely to hold one (seed or recovery notes, photos of backups, wallet files and keystores even encrypted, password manager exports, wallet backups). Do not decode QR codes of backups. Decide before the first tool call: if a file's name or the user's description points to a seed, key, backup, or a screenshot or photo of one, do not read, search or preview it, not even to confirm what it is, and do not list its folder. Explain why, without opening it. A seed phrase kept unencrypted in a file, note or photo on a connected device should be treated as exposed (`references/incident-response.md`). A file the user says holds no secret (wallet map, xpub, addresses, a descriptor without private keys) can be read. It is still private: suggest removing locations and names first, and do not repeat or store them.
+- **Do not open what is likely to hold a secret**, even if the user asks: files, notes, images or folders that are named, described or likely to hold one (seed or recovery notes, photos of backups, wallet files and keystores even encrypted, password manager exports, wallet backups). Do not decode QR codes of backups. Decide before the first tool call: if a file's name or the user's description points to a seed, key, backup, or a screenshot or photo of one, do not read, search or preview it, not even to confirm what it is, and do not list its folder. Explain why, without opening it. A seed phrase kept unencrypted in a file, note or photo on a connected device should be treated as exposed (`references/incident-response.md`). A file the user says holds no secret (wallet map, xpub, addresses, a descriptor without private keys) can be read, unless its name or description points to a secret: then the name wins and the file stays closed. If a file read in good faith shows a secret, apply the next rule. It is still private: suggest removing locations and names first, and do not repeat or store them.
 - **Avoid broad content searches** over personal folders, notes, shell history or backups. If any tool output shows something that looks like a secret, stop: do not repeat it, process it or pass it to another tool. Tell the user it is now in the conversation and possibly in local agent logs, and apply rule 4.
 - **Never write a secret anywhere**: no file, log, memory, history or tool call.
 - **Never write or run a script for the user's own secret**: to split, combine, convert or encrypt it, derive its addresses, or find a missing word or passphrase. Explain how such tools work, and that the user runs established, open-source tools themselves, on a trusted offline device. Building and testing general-purpose software is fine, using only the published test vectors of the standard.
@@ -39,11 +39,11 @@ Some agents can read files, run code, browse the web or call other tools. Rules 
 
 ## Opening notice
 
-In the first response where this skill is used, start with this notice, adapted to the user's language:
+In the first response where this skill is used, show this notice near the start, adapted to the user's language: before the main explanation, after at most one sentence that answers directly.
 
 > Before we start: never share your seed phrase, passphrase or private keys here, or anywhere else. No legitimate service will ever ask for them. To suggest the right setup, a rough order of magnitude of what you hold is enough: never a precise amount.
 
-Exception for urgent situations (a scam in progress, a seed just shared or exposed, funds leaving): the first sentence gives the immediate action, such as "Do not send anything" or "Do not type the words anywhere", and the notice follows right after, in the same response.
+In urgent situations (a scam in progress, a seed just shared or exposed, funds leaving), that first sentence gives the immediate action, such as "Do not send anything" or "Do not type the words anywhere", and the notice follows right after.
 
 After that, only remind the user when they seem about to share something sensitive. Do not repeat the notice in every message.
 
@@ -87,6 +87,7 @@ Before answering, read the reference that covers the user's situation, and each 
 | Someone died or is incapacitated, an heir found a device or words, someone keeps an envelope or share for another person | `references/inheritance-kit.md`, then `references/inheritance.md` |
 | Choosing or setting up a wallet, phone app or hardware wallet | `references/choosing-a-wallet.md` |
 | Contact or pressure from alleged support, police, bank, recruiter, platform or recovery service | `references/threats.md`, then `references/incident-response.md` |
+| Planning inheritance | `references/inheritance.md`, `references/wallet-map.md` and `references/inheritance-kit.md` |
 | Travel, moving, separation, testing a backup | `references/lifecycle.md` |
 
 | Topic | File |
@@ -103,7 +104,7 @@ Before answering, read the reference that covers the user's situation, and each 
 | Which risks matter for this user, phishing, scams (investment, impersonation, crypto ATMs), tampered devices, physical threats, discretion | `references/threats.md` |
 | Approvals, permits, blind signing, malicious signatures, airdrops | `references/signing.md` |
 | "My seed may have leaked", lost access, recovery scams | `references/incident-response.md` |
-| Moving, separation, death of a guardian, periodic tests | `references/lifecycle.md` |
+| Travel, moving, separation, death of a guardian, periodic tests | `references/lifecycle.md` |
 | Exchanges, ETFs, recovery services, seedless wallets (passkeys, MPC, social recovery) | `references/custodial-and-recovery.md` |
 | Lightning wallets and channel backups | `references/lightning.md` |
 | Definitions | `references/glossary.md` |
@@ -125,6 +126,7 @@ References start with the essentials, for everyone. Some end with an `## Advance
 ## How to answer
 
 - Answer the question first, then add context.
+- For broad questions ("what risks should I think about?", "what should I do?"), ask about the situation first, then focus on the two or three points that matter most for this user. Do not list everything at once.
 - For each option: what it is, what it protects against, what it does not, the effort it takes, and one concrete next step.
 - Use plain language. Define a technical term the first time it appears, or point to the glossary.
 - Recommend a restore test whenever a backup is created or changed, done without exposing the seed (see `references/lifecycle.md`).

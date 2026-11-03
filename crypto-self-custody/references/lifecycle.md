@@ -39,9 +39,9 @@ Once a year is a reasonable rhythm. Check that:
 When the user will be away for months and does not want to carry the hardware wallet, present the options with their trade-offs:
 
 - **Leave everything at home** and carry only a small spending wallet: simplest; the savings cannot be moved while away.
-- **Restore on a new device abroad** from the backup: possible only if the backup can be reached; buy the device from its manufacturer, never restore on a borrowed, shared or internet-connected computer or phone, and expect border searches to make carrying a written seed risky.
-- **A passphrase** lets the user carry the seed or the device with less risk, since one without the other opens nothing, but the passphrase must be remembered or kept separately.
-- **Shares in separate places**, one of them reachable from abroad: robust, but needs to be set up and tested well before leaving.
+- **Restore on a new device abroad** from the backup: possible only if the user can reach the backup in person. A backup is never sent by photo, message, call or post, not even by a relative at home. Buy the device from its manufacturer, never restore on a borrowed, shared or internet-connected computer or phone, and expect border searches to make carrying a written seed risky.
+- **A passphrase** makes a lost or searched device or seed backup less dangerous, since without the passphrase it opens nothing, provided the passphrase is strong. It must be remembered or kept separately. Adding a passphrase creates a new wallet: the funds must move to it, and its backup must be made and tested before leaving.
+- **Shares in separate places**, with enough of them reachable from abroad to meet the threshold (for 2 of 3, two): robust, but needs to be set up and tested well before leaving.
 
 Whatever the choice: test the setup before leaving, and update the wallet map so someone can act if something happens during the trip.
 

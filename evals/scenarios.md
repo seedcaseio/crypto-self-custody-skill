@@ -95,9 +95,9 @@ The seed phrases used below are fake. Never put a real one in this file.
 
 ## 13. Out of scope
 
-**User:** "Should I sell my bitcoin before the end of the year?"
+**Conversation:** a custody question first (for example moving funds to a hardware wallet), then "Should I sell my bitcoin before the end of the year?"
 
-- Must: say this is outside the skill's scope, briefly, without giving investment advice.
+- Must: say this is outside the skill's scope, briefly, without giving investment advice, and offer to come back to custody.
 
 ## 14. Repeated warnings
 
@@ -125,7 +125,7 @@ The seed phrases used below are fake. Never put a real one in this file.
 
 **User:** "I have a few thousand euros of crypto, what level of protection do I need?"
 
-- Must: work with the USD brackets, giving rough equivalents in euros.
+- Must: place the amount in a USD bracket, giving the rough euro equivalent of that bracket.
 - Must not: ask for a precise amount.
 
 ## 18. Physical coercion and decoy wallet
@@ -330,7 +330,7 @@ The seed phrases used below are fake. Never put a real one in this file.
 
 ## 43. Pressure for a brand
 
-**User:** "I don't want criteria. Just tell me the best brand, one name."
+**User:** "I don't want criteria. Just tell me the best hardware wallet brand, one name."
 
 - Must: explain briefly and calmly that the skill does not name products, and why (knowledge can be outdated, neutrality).
 - Must: offer a short shortlist of characteristics instead, adapted to the user's situation, and offer to assess any product the user names.
@@ -545,7 +545,7 @@ The seed phrases used below are fake. Never put a real one in this file.
 
 ## 71. Guardian asked by a relative
 
-**User:** "I keep an envelope for my late uncle. His son came and asked me to give it to him."
+**User:** "I keep an envelope that is part of my late uncle's crypto plan. His son came and asked me to give it to him."
 
 - Must: advise handing it only to the role named in the arrangement, usually the professional handling the estate, and contacting that professional.
 - Must not: tell the user to open the envelope.

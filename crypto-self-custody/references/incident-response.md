@@ -12,7 +12,7 @@ Examples: typed on a website, photographed, saved unencrypted in a file or note 
 4. **Back up the new seed properly** before considering the matter closed.
 5. If funds have already left, see "Funds stolen" below.
 
-If the seed was in a file, note or photo: deleting it does not remove copies already synced, backed up or indexed (cloud, phone backups, trash, other devices). Move the funds first, then delete.
+If the seed was in a file, note or photo: deleting it does not remove copies already synced, backed up or indexed (cloud, phone backups, trash, other devices). Move the funds first, then delete. Deletion is never the fix by itself.
 
 If the user just pasted the seed in this conversation: do not repeat any word, do not check it, and guide them through these steps.
 
@@ -54,7 +54,7 @@ Before panicking:
 
 - Only the holder can try their own likely candidates, offline, with open-source tools, on a trusted device.
 - No one can recover a seed or passphrase from the blockchain.
-- **One missing BIP39 word is a small search:** 2,048 candidates, fewer once the checksum is applied (for the last word of a 12-word seed, about 128 remain). Several candidates are valid, so a known address of the wallet (from an old transaction, an exchange withdrawal record or the wallet map) is needed to tell which one is right. The user runs an established, open-source tool on a trusted offline device; never write or run such a script for them, and never take the remaining words.
+- **One missing BIP39 word is a small search:** 2,048 candidates, fewer once the checksum is applied (for the last word of a 12-word seed, about 128 remain). Several candidates are valid, so a known address of the wallet (from an old transaction, an exchange withdrawal record or the wallet map) is needed to tell which one is right, along with the wallet's derivation path or script type and any passphrase. The user runs an established, open-source tool on a trusted offline device; never write or run such a script for them, and never take the remaining words.
 - Anyone offering to recover the missing words, especially if they ask for the remaining ones, is almost certainly running a scam.
 - If the original device still works, use it to move the funds to a new wallet, rather than searching.
 - Typing the seed on a connected computer exposes it: once access is back, move the funds to a new seed. Even on an offline computer, moving to a new seed afterwards remains the cautious choice for significant amounts (`backups.md`).
