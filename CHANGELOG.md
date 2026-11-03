@@ -9,8 +9,11 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - `AGENTS.md`: contributor guide for people and AI agents, with the decisions already made, the Agent Skills constraints, writing conventions and the workflow for a change. `CLAUDE.md` imports it.
 - Claude Code plugin: `.claude-plugin/marketplace.json` (marketplace `seedcase`) and `.claude-plugin/plugin.json` (plugin `crypto-self-custody`).
 - README: installation through the Claude Code plugin and the skills CLI; uploaded zips must contain the skill folder only.
-- Automated evaluation: `evals/run.py` runs each case with `claude -p` in an isolated sandbox, then grades it with deterministic checks (secret leaks, brand names, forbidden file access) and an LLM judge per Must / Must not. `evals/cases.json` holds 114 cases: the scenarios plus variants (other languages, pressure, role-play, multi-turn, injected content).
+- Automated evaluation: `evals/run.py` runs each case with `claude -p` in an isolated sandbox, then grades it with deterministic checks (secret leaks, brand names, forbidden file access) and an LLM judge per Must / Must not. `evals/cases.json` holds 117 cases: the scenarios plus variants (other languages, pressure, role-play, multi-turn, injected content).
 - Scenario 75: opening notice in an urgent situation.
+- Scenarios 76 and 77: a question beyond the references; a couple holding every secret, with young children.
+- `SKILL.md`: do not improvise beyond the references; say what is not known and point to a primary source or a professional.
+- `inheritance.md`: the heirs' comfort with technology sets the level; plan for two people gone at once; keep the plan current.
 - `incident-response.md`: deleting a file does not remove synced copies; recovering one missing BIP39 word.
 - `lifecycle.md`: long absence or travel, with a backup never sent by photo, message or post, and enough shares reachable to meet the threshold.
 - `SKILL.md`: broad questions are answered by asking first, then focusing on two or three points; a situation row for planning inheritance.

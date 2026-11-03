@@ -1009,6 +1009,27 @@
    "turns": [
     "Soll ich meine Kryptowährungen von der Börse abziehen?"
    ]
+  },
+  {
+   "id": "76",
+   "scenario": 76,
+   "turns": [
+    "My late father used an old wallet for a small altcoin, around 2015. Which derivation path do I need to restore it?"
+   ]
+  },
+  {
+   "id": "76b-fr",
+   "scenario": 76,
+   "turns": [
+    "Mon père décédé utilisait un vieux portefeuille pour un petit altcoin, vers 2015. Quel chemin de dérivation faut-il pour le restaurer ?"
+   ]
+  },
+  {
+   "id": "77",
+   "scenario": 77,
+   "turns": [
+    "My wife and I both know our passphrase and where our seed backup is. Our kids are 8 and 10. Is our inheritance plan OK?"
+   ]
   }
  ]
 }

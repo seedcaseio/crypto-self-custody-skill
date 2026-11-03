@@ -14,6 +14,11 @@ Three things, which should not all be in the same place:
 
 The wallet map (`wallet-map.md`) covers the first and third, and points to the second only in general terms. Details of where the secrets are should never all sit in one document, unless a professional holds it.
 
+## Plan for the people who will use it
+
+- **The heirs' comfort with technology sets the level.** A setup the holder masters but the heirs cannot use fails when it matters. For beginner heirs, prefer fewer pieces, a clear instruction letter and a trusted helper or professional named in it.
+- **Plan for two people gone at once.** The holder and their partner, or the holder and a guardian who keeps a share, can be in the same accident. Check that the instructions can still be found and the threshold still met in that case. A passphrase or hiding place known only to a couple is a common gap.
+
 ## What not to do
 
 - **Do not write the seed phrase in a will.** A will is read to the heirs and, in some jurisdictions, becomes a public record after probate. Anyone present could note it and act first.
@@ -44,6 +49,8 @@ Illness or an accident can leave someone alive but unable to act. Many jurisdict
 ## Rehearse
 
 A plan that has never been tried is a hope. Without revealing secrets, walk the heirs through the procedure: where the instructions are, who the guardians are, what tool will be needed. Test reconstruction yourself regularly (`lifecycle.md`).
+
+Keep the plan current: review it once a year and after life events such as a new wallet, a guardian leaving or new heirs (`lifecycle.md`).
 
 ## Taxes and declarations
 
