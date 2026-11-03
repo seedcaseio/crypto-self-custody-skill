@@ -1,0 +1,15 @@
+{
+  "name": "seedcase",
+  "description": "AI skills published by seedcase.io.",
+  "owner": {
+    "name": "Seedcase",
+    "url": "https://seedcase.io"
+  },
+  "plugins": [
+    {
+      "name": "crypto-self-custody",
+      "source": "./",
+      "description": "Neutral guidance on crypto self-custody: seed phrase backups, splitting, multisig and inheritance. Never handles secrets."
+    }
+  ]
+}

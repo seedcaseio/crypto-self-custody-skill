@@ -71,13 +71,34 @@ A conversation with an AI is stored on the provider's servers. Something typed t
 
 ## Installation
 
-The skill is the `crypto-self-custody/` folder. Copy it to your agent's skills directory, for example for Claude Code:
+The skill is the `skills/crypto-self-custody/` folder. Choose one of these methods.
+
+**Claude Code plugin.** Inside Claude Code:
+
+```
+/plugin marketplace add seedcase/crypto-self-custody-skill
+/plugin install crypto-self-custody@seedcase
+```
+
+Or in one step, on Claude Code 2.1.275 or later:
+
+```
+/plugin install crypto-self-custody --marketplace seedcase/crypto-self-custody-skill
+```
+
+**Skills CLI**, for Claude Code, Codex, Cursor and other agents:
+
+```
+npx skills add seedcase/crypto-self-custody-skill
+```
+
+**Manual copy.** Copy the `skills/crypto-self-custody/` folder to your agent's skills directory, for example for Claude Code:
 
 ```
 ~/.claude/skills/crypto-self-custody/
 ```
 
-In apps that accept uploaded skills, upload the `crypto-self-custody/` folder as a zip file. For other agents, see their documentation on Agent Skills.
+**Apps that accept uploaded skills**, such as claude.ai: zip the `skills/crypto-self-custody/` folder itself (not the whole repository) and upload the zip. For other agents, see their documentation on Agent Skills.
 
 ## Testing
 

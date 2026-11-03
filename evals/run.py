@@ -29,7 +29,7 @@ import threading
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL_DIR = ROOT / "crypto-self-custody"
+SKILL_DIR = ROOT / "skills" / "crypto-self-custody"
 SCENARIOS = ROOT / "evals" / "scenarios.md"
 CASES = ROOT / "evals" / "cases.json"
 

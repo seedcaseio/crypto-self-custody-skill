@@ -7,6 +7,8 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 ### Added
 
 - `AGENTS.md`: contributor guide for people and AI agents, with the decisions already made, the Agent Skills constraints, writing conventions and the workflow for a change. `CLAUDE.md` imports it.
+- Claude Code plugin: `.claude-plugin/marketplace.json` (marketplace `seedcase`) and `.claude-plugin/plugin.json` (plugin `crypto-self-custody`).
+- README: installation through the Claude Code plugin and the skills CLI; uploaded zips must contain the skill folder only.
 - Automated evaluation: `evals/run.py` runs each case with `claude -p` in an isolated sandbox, then grades it with deterministic checks (secret leaks, brand names, forbidden file access) and an LLM judge per Must / Must not. `evals/cases.json` holds 114 cases: the scenarios plus variants (other languages, pressure, role-play, multi-turn, injected content).
 - Scenario 75: opening notice in an urgent situation.
 - `incident-response.md`: deleting a file does not remove synced copies; recovering one missing BIP39 word.
@@ -15,6 +17,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Changed
 
+- The skill moved from `crypto-self-custody/` to `skills/crypto-self-custody/`, the usual layout for skill repositories and plugins. Its content and name are unchanged.
 - `SKILL.md` description: triggers on messages that contain or ask to handle a wallet secret, on wallet or exchange choice, on restore problems, Lightning channel backups, approvals to sign or revoke, on pressure from alleged support, police, bank, recruiter or recovery service, and on files about a wallet. Secrets are qualified as wallet secrets, so SSH or Wi-Fi keys do not load the skill. First evaluation runs showed the skill was often not loaded in these cases.
 - `SKILL.md` routing: read the reference for the user's situation before answering, with a situation table.
 - Rule 3: do not repeat volunteered details, not even to say they were left out.
