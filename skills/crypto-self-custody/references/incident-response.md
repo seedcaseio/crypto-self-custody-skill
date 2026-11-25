@@ -84,6 +84,15 @@ People who lose access are prime targets. "Recovery services", "hackers who can 
 - Keep records: transaction IDs, addresses, messages, dates.
 - Beware of anyone offering to recover the funds (see above).
 
+## After a robbery, home invasion or coercion
+
+- **Safety first.** Get to safety and get medical help if needed. Funds come second.
+- **Report to the police** as soon as possible.
+- **Treat everything revealed as compromised:** the decoy, any seed phrase the attacker saw, photographed or took, any passphrase given, and devices taken or handled. Move the funds from every wallet whose seed phrase, device or passphrase was revealed, including a savings wallet protected only by a passphrase on a seed phrase or device the attacker had. Use a new wallet with a new seed phrase, created on a new device bought directly from the manufacturer.
+- **If a phone or computer was taken or unlocked,** secure the accounts it gave access to (exchanges, email, password manager, two-factor apps) from another device.
+- **Assume the attackers may come back** or share what they learnt. Review where backups are kept, and who knows about them.
+- Follow "Funds stolen" above for records and reporting, and beware of recovery offers.
+
 ## Heirs who find a wallet without instructions
 
 The full path for heirs is in `inheritance-kit.md`. The essentials:

@@ -6,6 +6,10 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Added
 
+- `references/threats.md`: physical threats start from the user's situation, with a decoy wallet section (separate wallet or passphrase, credible amount, harm reduction) and a section on multisig, splitting and delays under coercion, which can keep a victim held longer. Discretion extends to close family.
+- `references/incident-response.md`: after a robbery, home invasion or coercion.
+- `SKILL.md`: a situation row for physical threats and decoy wallets.
+- Scenarios 82 and 83: protecting against a kidnapping, after a home invasion.
 - `SKILL.md`: rule 7 gives the same short answer to any tax question (not covered because rules change often; check the national tax authority's official website or a professional; keep records), never rates or thresholds; rule 8 says plainly that no tax calculation is done here; agents with web access check rules that may have changed on official sites only; the description covers a platform asking to verify a personal wallet.
 - `references/threats.md`: wallet ownership checks by platforms, never with a seed phrase or private key; any app or website asking for the seed phrase is phishing.
 - `SOURCES.md`: transfer of funds regulation (EU) 2023/1113, for wallet ownership checks.
@@ -29,6 +33,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Changed
 
+- Multisig and splitting are no longer presented as an answer to physical coercion (`threats.md`, `multisig.md`, `SKILL.md` ladder, scenario 18); `passphrase.md` points to the decoy wallet section.
 - Terminology: "seed phrase" everywhere instead of "seed" alone, in the skill, the documentation and the test criteria. Names and technical terms are unchanged (Seed XOR, Electrum seed format, master seed). Quoted user messages in tests keep their natural wording.
 - `SKILL.md` description: written by families of situations, now covering beginners, within the length limit.
 - The skill moved from `crypto-self-custody/` to `skills/crypto-self-custody/`, the usual layout for skill repositories and plugins. Its content and name are unchanged.

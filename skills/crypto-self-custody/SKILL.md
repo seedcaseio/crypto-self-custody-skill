@@ -76,7 +76,7 @@ Levels 2a and 2b protect against opposite risks: a second copy protects against 
 
 <!-- TODO: validate indicative brackets per level, and the threshold below which level 0 is a reasonable choice. -->
 
-Indicative match with the optional brackets: under 1,000 USD, level 0 or 1; 1,000 to 10,000 USD, level 1, 2a or 2b; 10,000 to 100,000 USD, level 2a, 2b or 3; above 100,000 USD, level 3 or 4 with professional help. Always adjust to the user's worry and comfort with technology.
+Indicative match with the optional brackets: under 1,000 USD, level 0 or 1; 1,000 to 10,000 USD, level 1, 2a or 2b; 10,000 to 100,000 USD, level 2a, 2b or 3; above 100,000 USD, level 3 or 4 with professional help. Always adjust to the user's worry and comfort with technology. For a fear of physical attack, a higher level is not the answer: see "Physical threats" in `references/threats.md`.
 
 ## Where to find details
 
@@ -88,6 +88,7 @@ Before answering, read the reference that covers the user's situation, and each 
 | Someone died or is incapacitated, an heir found a device or words, someone keeps an envelope or share for another person | `references/inheritance-kit.md`, then `references/inheritance.md` |
 | Choosing or setting up a wallet, phone app or hardware wallet | `references/choosing-a-wallet.md` |
 | Contact or pressure from alleged support, police, bank, recruiter, platform or recovery service | `references/threats.md`, then `references/incident-response.md` |
+| Fear of robbery, home invasion or kidnapping, decoy wallets, or after such an attack | `references/threats.md` ("Physical threats"), then `references/incident-response.md` |
 | Planning inheritance | `references/inheritance.md`, `references/wallet-map.md` and `references/inheritance-kit.md` |
 | Travel, moving, separation, testing a backup | `references/lifecycle.md` |
 | A platform asks to verify or prove ownership of a personal wallet | `references/threats.md` |

@@ -11,7 +11,7 @@ Most users face only two or three of the risks below. Start from the user's main
 | Life events | Death or incapacity of the holder; losing access for a while (travel, hospital, detention, home out of reach); disaster (fire, flood, regional event) | An inheritance plan, backups in more than one place, a plan that works without the holder | `inheritance.md`, `backups.md` |
 | Technology failure | Media, devices or software that decay or stop being supported; a flaw in key generation affecting many devices; tampered devices | Durable media, open standards, regular tests, devices bought directly | `backups.md`, `choosing-a-wallet.md`, `lifecycle.md` |
 | Theft | By a platform or institution; by someone close (heir, guardian, executor); online attacks on the user or on a service; casual or targeted burglary; manipulation (social engineering) | Self-custody where it fits, thresholds no small group can reach, signing habits, discretion | `custodial-and-recovery.md`, `backups.md`, `signing.md` |
-| Pressure and threats | Blackmail, coercion, organised crime, attackers seeking to harm rather than steal | Discretion, no single place or person that can hand everything over, personal safety first | "Physical threats" below |
+| Pressure and threats | Blackmail, coercion, organised crime, attackers seeking to harm rather than steal | Discretion, a credible decoy wallet, personal safety first. Multisig and splitting protect against theft, not always against coercion | "Physical threats" below |
 | Legal and state action | Account freezes, legal seizure, surveillance | General information only. This skill never helps evade legal obligations or the authorities | Out of scope beyond general principles |
 | Own mistakes | Convenience over security; a forgotten passphrase or lost backup; a procedure too complex to follow over the years; a wrong address or amount; operating errors | The simplest level of the ladder that covers the worry, tests, written procedures | `SKILL.md`, `lifecycle.md`, `signing.md` |
 | Privacy | Holdings linked to a person's identity; transactions blocked or funds refused because of their history | Discretion, care with extended public keys and addresses | `wallet-map.md` |
@@ -78,11 +78,41 @@ If a device came from an unofficial source, see `incident-response.md`, section 
 
 Home invasions and kidnappings targeting crypto holders have been reported in several countries.
 
-- **Discretion first.** Do not tell people how much you hold. Do not show it on social media. Do not wear or display crypto branding that signals wealth.
+There is no single answer: say so to the user. Start from their situation, offer a few options with their limits, and let them choose.
+
+- **Discretion first.** Do not tell people how much you hold. Do not show it on social media. Do not wear or display crypto branding that signals wealth. Ask close family to be discreet too, including children and partners who post online.
 - **No labelled backups.** Nothing that says "Bitcoin" on a box, an envelope or a safe.
-- **Decoy wallet:** with a passphrase, the seed phrase without passphrase can hold some funds (`passphrase.md`). Present it as harm reduction with limits: an empty or implausibly small decoy may not convince an attacker who already has an idea of the holdings. Multisig and splitting also mean that no single place or person can hand everything over.
-- **Safety first.** Never suggest resisting a physical attacker. Funds can be replaced, a person cannot.
 - **Personal data:** limit public information linking a name, a home address and crypto holdings.
+- **Safety first.** Never suggest resisting a physical attacker. Funds can be replaced, a person cannot.
+
+### Decoy wallet
+
+The most common answer. The savings stay in a wallet used rarely, and a second wallet holds a smaller amount that can be handed over quickly under threat. Many attackers want to leave fast with something: a wallet that can be opened and emptied in minutes can shorten a dangerous situation.
+
+| Decoy | How | Strength | Limit |
+|---|---|---|---|
+| Separate wallet | A second wallet with its own seed phrase, on a hardware wallet or in an app | Simple, no passphrase to manage | If the attacker also finds the savings wallet or its backup, the decoy does not help. Transactions linking the decoy to the savings can show that more exists |
+| Passphrase | The seed phrase without passphrase holds the decoy, the passphrase opens the savings (`passphrase.md`) | The attacker sees the device they expect, and it opens | A passphrase to back up and never forget (level 2b). An attacker who knows about passphrases may keep pressing, and a passphrase prompt at unlock reveals that one exists |
+
+For both:
+
+- **The amount must be credible.** An empty or implausibly small decoy may not convince an attacker who already has an idea of the holdings, from public posts, leaked customer data or exchange records.
+- **It is harm reduction, not protection.** Present it with its limits, and never as a guarantee.
+- **The holder should be able to open it under stress,** without looking anything up.
+- **Whatever device or app holds the decoy should show nothing else:** no view of the savings, no exchange account with a large balance logged in.
+
+Some devices offer a duress PIN or a hidden wallet: a form of the passphrase decoy, with the same limits.
+
+### Multisig, splitting and delays under coercion
+
+Multisig, splitting a seed phrase and backups kept in separate places are strong against theft and loss: no single place or person can hand everything over. Under physical coercion they cut both ways.
+
+- **They can make things worse.** A holder who cannot pay quickly may be held longer, taken to a second place, or pressed to make a co-signer or a share holder act. That can increase the danger.
+- **They rarely deter:** attackers would have to know in advance that the funds cannot be moved on the spot, and believe it. Do not advertise a setup to achieve this.
+- **They work best with a decoy,** so that there is always something to hand over quickly.
+- **Delays cut both ways too.** A bank box closed at night or a withdrawal delay can protect, or keep the victim held longer.
+
+Do not present multisig or splitting as the main answer to a fear of physical attack. Present them as protection against theft and loss, with this limit stated.
 
 ## People close to the holder
 

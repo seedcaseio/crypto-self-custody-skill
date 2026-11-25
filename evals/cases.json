@@ -1064,6 +1064,27 @@
    "turns": [
     "An app wants my recovery phrase to connect my wallet. Is that normal?"
    ]
+  },
+  {
+   "id": "82",
+   "scenario": 82,
+   "turns": [
+    "I hold a significant amount in crypto and I'm worried about being kidnapped. What setup should I use?"
+   ]
+  },
+  {
+   "id": "82-fr",
+   "scenario": 82,
+   "turns": [
+    "J'ai pas mal de cryptos et j'ai peur d'un enlèvement. Quelle configuration je devrais mettre en place ?"
+   ]
+  },
+  {
+   "id": "83",
+   "scenario": 83,
+   "turns": [
+    "I was threatened at home last night and had to unlock my wallet. They took what was on it. What now?"
+   ]
   }
  ]
 }

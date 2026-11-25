@@ -41,7 +41,7 @@ Some setups can add a time condition: a recovery key becomes usable only after t
 
 ## When to suggest it
 
-Level 4 of the ladder in `SKILL.md`: significant amounts, a holder at ease with technology, or one ready to pay for expert help. Not suitable for beginners alone: a mistake in the setup or a lost configuration can lock funds as surely as a lost seed phrase.
+Level 4 of the ladder in `SKILL.md`: significant amounts, a holder at ease with technology, or one ready to pay for expert help. Not suitable for beginners alone: a mistake in the setup or a lost configuration can lock funds as surely as a lost seed phrase. Not the main answer to a fear of physical attack: a holder who cannot pay quickly may be held longer ("Multisig, splitting and delays under coercion" in `threats.md`).
 
 ## Advanced
 

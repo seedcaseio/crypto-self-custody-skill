@@ -9,7 +9,7 @@ The passphrase is combined with the seed phrase to produce the wallet. Same seed
 ## What it protects against
 
 - Someone who finds or steals the seed phrase alone cannot reach the funds.
-- With a passphrase, the seed phrase without passphrase can hold some funds as a decoy wallet, for situations of coercion. This is harm reduction, not protection. An empty or implausibly small decoy may not convince an attacker, especially one who knows, from public posts, leaked customer data or exchange records, roughly what the holder owns. Personal safety always comes before funds.
+- With a passphrase, the seed phrase without passphrase can hold some funds as a decoy wallet, for situations of coercion. This is harm reduction, not protection. An empty or implausibly small decoy may not convince an attacker, especially one who knows, from public posts, leaked customer data or exchange records, roughly what the holder owns. Personal safety always comes before funds. A separate decoy wallet is the simpler alternative: see "Decoy wallet" in `threats.md`.
 
 ## What it does not protect against
 
