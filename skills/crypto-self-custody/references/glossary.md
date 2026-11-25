@@ -48,7 +48,7 @@
 
 **Miniscript.** A structured way of writing Bitcoin scripts, such as "2 of 3 keys, or 1 key after a year", that wallets can analyse and sign.
 
-**MPC (multi-party computation).** A technique where a key is computed jointly by several parties without ever existing in one place.
+**MPC (multi-party computation).** In wallets, a technique where several parties, each holding a piece of a key, sign together without the full key ever existing in one place. The blockchain sees a normal single signature. See `multisig.md`.
 
 **Multisig.** A wallet that needs several independent keys to sign, for example 2 of 3.
 
@@ -94,7 +94,9 @@
 
 **SSKR.** A standard for sharded secret key recovery from the Blockchain Commons community, with shares as byte words or QR codes.
 
-**Threshold.** The number of shares (or keys, in multisig) required, written M of N.
+**Threshold.** The number of shares (or keys, in multisig, or key pieces, in MPC) required, written M of N.
+
+**Threshold signature (TSS).** The main MPC technique used by wallets: any M of N key pieces produce one ordinary signature. See `multisig.md`.
 
 **Timelock.** A condition that makes coins or a key usable only after a delay or a date. Used for timelocked recovery and inheritance.
 

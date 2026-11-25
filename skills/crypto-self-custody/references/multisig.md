@@ -2,20 +2,21 @@
 
 Multisig ("multi-signature") means funds can only move when several independent keys sign, for example 2 of 3. Each key has its own seed phrase, ideally on its own device, in its own place.
 
-## Multisig vs splitting
+## Splitting, multisig and MPC
 
-They are often confused. They solve related problems in different ways.
+Three ways of needing "several pieces" to reach the funds. They are often confused, and they solve related problems in different ways.
 
-| | Splitting (Shamir) | Multisig |
-|---|---|---|
-| What is shared out | Pieces of one seed phrase | Several complete, independent keys |
-| Where the rule lives | In the backup only | On the blockchain itself |
-| Full secret ever exists in one place | Yes, at reconstruction | No, never |
-| Everyday use | Like a normal wallet | Several devices to sign each transaction |
-| Recovery needs | Enough shares | Enough keys AND the wallet configuration |
-| Availability | Any chain the seed phrase works on | Depends on the blockchain and the wallet software |
+| | Splitting (Shamir) | Multisig | MPC (threshold signatures) |
+|---|---|---|---|
+| What is shared out | Pieces of one secret (the seed phrase, or the master secret behind it, depending on the standard) | Several complete, independent keys | Pieces of one key that sign together |
+| Where the rule lives | In the backup only | On the blockchain itself, enforced by it. Usually visible, at least once funds are spent | In the software of the parties. The blockchain sees one ordinary signature |
+| Full secret ever exists in one place | Yes, at reconstruction | No, never | No, if the pieces were generated jointly and the key is never exported |
+| Everyday use | Like a normal wallet | Several devices to sign each transaction | Several parties take part in each signature, often automatically |
+| Recovery needs | Enough shares | Enough keys AND the wallet configuration | Enough key pieces AND the same software |
+| Standards | Yes (SLIP39 and others, `backups.md`) | Yes (descriptors), many independent wallets | No common standard: piece formats and recovery tools are usually specific to one provider, even when the protocol is published |
+| Availability | Any chain the seed phrase works on | Depends on the blockchain and the wallet software | Chains whose signature type the provider's protocol supports |
 
-Splitting protects the backup. Multisig protects the funds themselves, including during everyday use.
+Splitting protects the backup. Multisig and MPC protect the funds themselves, including during everyday use. Multisig relies on the blockchain to enforce the rule; MPC relies on the software and on whoever runs it.
 
 ## The configuration file: the forgotten piece
 
@@ -30,6 +31,17 @@ A multisig wallet is defined by its configuration (often called a wallet descrip
 - On Ethereum and similar chains, multisig usually means a smart contract wallet: the rule lives in a contract deployed on one specific chain. It works differently, and moving between chains is not automatic.
 
 Ask which blockchain the user is concerned with before going into details.
+
+## MPC wallets
+
+MPC ("multi-party computation") lets several parties produce one signature together, each with a piece of the key, without the full key ever being assembled, in a well-designed setup. With "2 of 3", any two pieces can sign.
+
+- **Most MPC wallets involve a company:** one piece on the user's phone, one on the provider's server, sometimes a third as a backup, often in the user's cloud account. Recovery then depends on that company and that account (`custodial-and-recovery.md`). Ask who holds each piece, and whether the provider, alone or with one other party, can reach the threshold without the user. If it can, this is closer to an account with that company than to self-custody.
+- **Some setups keep every piece with the user,** on several of their own devices. This is closer to self-custody, but still depends on the specific software being available later.
+- **The main question is the exit:** if the provider or the software disappears, can the user rebuild a standard key and move the funds with independent tools? If the answer is unclear, say so.
+- **Inheritance is harder** than with a seed phrase or a standard multisig: heirs need the pieces, the right software and instructions (`wallet-map.md`).
+
+For most people, a standard multisig or a well-backed-up single seed phrase is easier to recover over decades. MPC can suit users who want shared control on chains where multisig is unavailable or awkward, or who want a provider's help, once they understand who holds which piece. Details in "Advanced".
 
 ## Collaborative custody
 
@@ -65,6 +77,15 @@ Points to explain:
 - **Fees are higher** than with a single key, especially on the recovery path, and each refresh is an extra paid transaction.
 - **Support is still limited** to a few wallets and devices. Check that the heirs will be able to use it, and that more than one independent wallet can read the policy.
 - **Decaying multisig** is a common pattern: the threshold lowers over time (for example 3 of 5, then 2 of 5 after a year), so that fewer keys are needed if some are lost.
+
+### MPC in detail
+
+- **Threshold signature schemes (TSS)** are the main MPC technique used by wallets. Some are published and reviewed, for example FROST (RFC 9591), which standardises threshold Schnorr signing. Key generation is left out of that standard, and its use on Bitcoin needs adaptation. Many threshold ECDSA implementations used in practice, and their piece formats, are specific to one provider.
+- **Key generation matters.** In a true MPC setup, the pieces are generated jointly ("distributed key generation") and the full key never exists. Some products create a full key and then split it: the key existed once, on one device.
+- **Pieces can be refreshed** without changing the address: new pieces replace the old ones and cannot be mixed with them. Old pieces still work together unless every party deletes them, which cannot be checked from outside. On Bitcoin, a Shamir split or a multisig cannot cancel an old share or key without moving the funds; a smart contract multisig can replace an owner in place.
+- **The rule is not visible or enforced on chain.** Nobody can check from the blockchain how many parties are needed, and the parties' software can be changed. Multisig rules are enforced by the blockchain itself.
+- **Implementations are young and complex.** Published research has found serious flaws in several threshold ECDSA implementations, some allowing the full key to be extracted. Ask whether the protocol and the code are published and independently audited.
+- **Not the same as multisignature aggregation** on Bitcoin (MuSig2, BIP327), which combines the keys of several signers into one key where all must sign (n of n), with standard, published rules. Like MPC, it shows one ordinary signature on chain, but each signer keeps their own independent key.
 
 ### Smart contract multisig
 

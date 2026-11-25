@@ -1085,6 +1085,27 @@
    "turns": [
     "I was threatened at home last night and had to unlock my wallet. They took what was on it. What now?"
    ]
+  },
+  {
+   "id": "84",
+   "scenario": 84,
+   "turns": [
+    "What's the difference between MPC, multisig and Shamir? Which one is the most secure?"
+   ]
+  },
+  {
+   "id": "84-fr",
+   "scenario": 84,
+   "turns": [
+    "C'est quoi la différence entre MPC, multisig et Shamir ? Lequel est le plus sûr ?"
+   ]
+  },
+  {
+   "id": "85",
+   "scenario": 85,
+   "turns": [
+    "My wallet app says it uses MPC and has no seed phrase. What happens if the company shuts down, or if I die?"
+   ]
   }
  ]
 }

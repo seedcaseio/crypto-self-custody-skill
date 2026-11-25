@@ -23,6 +23,8 @@ No commercial product, brand or service is listed here as a recommendation. Publ
 | BIP174 (PSBT) | https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki |
 | BIP65, BIP68, BIP112 (timelocks) | https://github.com/bitcoin/bips |
 | Miniscript | https://bitcoin.sipa.be/miniscript/ |
+| BIP327 (MuSig2) | https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki |
+| RFC 9591 (FROST threshold Schnorr signatures) | https://www.rfc-editor.org/rfc/rfc9591 |
 | BOLT (Lightning specifications) | https://github.com/lightning/bolts |
 | EIP-20, EIP-712, EIP-2612, EIP-4337, EIP-7702 | https://eips.ethereum.org |
 | WebAuthn (passkeys) | https://www.w3.org/TR/webauthn/ |

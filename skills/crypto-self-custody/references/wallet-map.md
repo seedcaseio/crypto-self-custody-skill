@@ -13,7 +13,7 @@ The seed phrase alone is often not enough for heirs, or for the holder years lat
 - **Locked positions:** staking, lending or other places where funds are not simply sitting in a wallet.
 - **Lightning:** the wallet or node software, where the channel backup is, and the service provider involved (`lightning.md`).
 - **Timelocks:** the policy in plain words, where the descriptor is, and the next refresh date (`multisig.md`).
-- **Seedless wallets:** how recovery works, and what heirs need (`custodial-and-recovery.md`).
+- **Seedless wallets:** how recovery works, and what heirs need (`custodial-and-recovery.md`). For MPC wallets: which key pieces exist and where they are in general terms, which software is needed, and the provider's export or recovery procedure (`multisig.md`).
 - **Contacts:** the professional involved, the people who can help.
 - **Date of last update.**
 

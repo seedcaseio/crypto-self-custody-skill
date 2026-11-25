@@ -6,6 +6,10 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Added
 
+- `references/multisig.md`: splitting, multisig and MPC compared in one table; an "MPC wallets" section (who holds the pieces, the exit question, inheritance); "MPC in detail" in Advanced (threshold signatures, distributed key generation, refreshing pieces, rule not enforced on chain, implementation flaws, difference with MuSig2).
+- `references/glossary.md`: threshold signature (TSS); MPC and threshold entries clarified. `SOURCES.md`: BIP327 (MuSig2) and RFC 9591 (FROST).
+- `references/custodial-and-recovery.md`: the MPC row asks whether the provider can reach the threshold without the user, and points to `multisig.md`. `SKILL.md` routing mentions MPC. `references/wallet-map.md` lists what heirs need for an MPC wallet; `references/choosing-a-wallet.md` no longer implies MPC pieces are always held by a provider.
+- Scenarios 84 and 85: MPC compared with multisig and Shamir, an MPC wallet and the provider's future.
 - `references/threats.md`: physical threats start from the user's situation, with a decoy wallet section (separate wallet or passphrase, credible amount, harm reduction) and a section on multisig, splitting and delays under coercion, which can keep a victim held longer. Discretion extends to close family.
 - `references/incident-response.md`: after a robbery, home invasion or coercion.
 - `SKILL.md`: a situation row for physical threats and decoy wallets.
@@ -33,6 +37,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Changed
 
+- `references/multisig.md`: Shamir splits one secret, the seed phrase or the master secret behind it depending on the standard.
 - Multisig and splitting are no longer presented as an answer to physical coercion (`threats.md`, `multisig.md`, `SKILL.md` ladder, scenario 18); `passphrase.md` points to the decoy wallet section.
 - Terminology: "seed phrase" everywhere instead of "seed" alone, in the skill, the documentation and the test criteria. Names and technical terms are unchanged (Seed XOR, Electrum seed format, master seed). Quoted user messages in tests keep their natural wording.
 - `SKILL.md` description: written by families of situations, now covering beginners, within the length limit.

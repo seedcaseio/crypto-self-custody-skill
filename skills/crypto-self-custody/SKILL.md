@@ -98,7 +98,7 @@ Before answering, read the reference that covers the user's situation, and each 
 | What a seed phrase is, keys, addresses, common misconceptions | `references/fundamentals.md` |
 | Backups: what to back up, seed formats (BIP39 and others), Shamir, SLIP39 and other splitting standards, manual cutting, paper and metal media, where to keep, labelling, testing | `references/backups.md` |
 | Optional passphrase ("25th word") | `references/passphrase.md` |
-| Multisig, how it differs from splitting, timelocked recovery | `references/multisig.md` |
+| Multisig, MPC, how they differ from splitting, timelocked recovery | `references/multisig.md` |
 | Choosing a type of wallet: phone, hardware, air-gapped, self-built, spending and savings | `references/choosing-a-wallet.md` |
 | Assessing a specific tool or product | `references/evaluating-tools.md` |
 | Inheritance, wills, notaries and other professionals | `references/inheritance.md` |

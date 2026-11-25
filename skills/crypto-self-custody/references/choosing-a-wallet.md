@@ -18,7 +18,7 @@ Someone with small amounts, who trades often, or who does not want the responsib
 | Hardware wallet | A dedicated device that keeps keys and signs transactions; the computer or phone only prepares and sends them | Keys never leave the device, transactions confirmed on the device's own screen | Cost, must be bought from a trusted source, depends on the maker's firmware | Savings, most self-custody beyond small amounts |
 | Air-gapped hardware wallet | A hardware wallet that never connects by cable or radio, and exchanges data through QR codes or a memory card | Smaller attack surface | Slower to use, more steps | Larger amounts, users at ease with technology |
 | Signing device without memory | A device that keeps nothing: the seed phrase is loaded at each use, often by scanning a QR code of it | Nothing to extract from the device itself | The seed phrase backup is handled at every use; a QR backup is readable by any phone | Advanced users (see "Advanced") |
-| Seedless wallets | Wallets recovered through passkeys, social recovery or a provider (MPC, smart contract wallets) | No seed phrase to lose | Recovery often depends on a company or a specific blockchain | See `custodial-and-recovery.md` |
+| Seedless wallets | Wallets recovered through passkeys, social recovery or key pieces often held with a provider (MPC, smart contract wallets) | No seed phrase to lose | Recovery often depends on a company or a specific blockchain | See `custodial-and-recovery.md` |
 
 ## Spending and savings
 
