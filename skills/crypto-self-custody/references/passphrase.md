@@ -4,7 +4,7 @@ Also called "25th word", "13th word" or "BIP39 passphrase". Not the same thing a
 
 ## What it does
 
-The passphrase is combined with the seed phrase to produce the wallet. Same seed, different passphrase, completely different wallet with different addresses. There is no "wrong" passphrase: every passphrase opens a valid wallet, empty or not.
+The passphrase is combined with the seed phrase to produce the wallet. Same seed phrase, different passphrase, completely different wallet with different addresses. There is no "wrong" passphrase: every passphrase opens a valid wallet, empty or not.
 
 ## What it protects against
 
@@ -14,7 +14,7 @@ The passphrase is combined with the seed phrase to produce the wallet. Same seed
 ## What it does not protect against
 
 - Malware or a compromised device at the moment the passphrase is typed.
-- Someone who finds both the seed and the passphrase together.
+- Someone who finds both the seed phrase and the passphrase together.
 
 ## The main risk: forgetting it
 
@@ -24,7 +24,7 @@ The passphrase is combined with the seed phrase to produce the wallet. Same seed
 
 ## Good practice
 
-- **Back it up, separately from the seed.** Not in the same envelope, not in the same place. Otherwise it adds nothing.
+- **Back it up, separately from the seed phrase.** Not in the same envelope, not in the same place. Otherwise it adds nothing.
 - **Write it exactly**, with capitals, spaces and special characters as typed.
 - **Choose something long rather than complex.** Several random words, picked by the user themselves (for example with dice and a word list), are easier to write down correctly than a short string of symbols. Never suggest passphrase words: rule 2 of `SKILL.md` applies. Avoid personal information (birthdays, names, addresses).
 - **Note its existence in the wallet map** (`wallet-map.md`), without the passphrase itself: "this wallet uses a passphrase, stored at place B".

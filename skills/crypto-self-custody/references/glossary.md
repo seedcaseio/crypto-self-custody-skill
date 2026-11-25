@@ -6,7 +6,7 @@
 
 **Air-gapped device.** A device that never connects by cable or radio, and exchanges data through QR codes or a memory card.
 
-**Anti-exfil.** A protocol that lets the computer contribute to the randomness of a device's signatures and check it, so that malicious firmware cannot leak the seed through them.
+**Anti-exfil.** A protocol that lets the computer contribute to the randomness of a device's signatures and check it, so that malicious firmware cannot leak the seed phrase through them.
 
 **Approval (allowance).** On blockchains with smart contracts, a permission given to an application or address to spend some of the user's tokens. Stays valid until revoked. See `signing.md`.
 
@@ -26,7 +26,7 @@
 
 **Delegation (account delegation).** On some blockchains, a signature that attaches code to an account (for example EIP-7702 on Ethereum). A malicious one gives full control of the account.
 
-**Derivation path.** The rule that tells a wallet which keys to generate from a seed, for which blockchain and account. Two wallets using different paths will show different addresses from the same seed.
+**Derivation path.** The rule that tells a wallet which keys to generate from a seed phrase, for which blockchain and account. Two wallets using different paths will show different addresses from the same seed phrase.
 
 **Descriptor (wallet descriptor, output descriptor).** A text that fully describes a wallet's structure, essential to rebuild a multisig or timelocked wallet.
 
@@ -42,7 +42,7 @@
 
 **Hot wallet.** A wallet on an internet-connected device: phone app, browser extension, desktop software.
 
-**Lightning.** A payment network built on top of Bitcoin, where funds sit in channels between nodes. Backups need more than the seed.
+**Lightning.** A payment network built on top of Bitcoin, where funds sit in channels between nodes. Backups need more than the seed phrase.
 
 **MiCA.** The European Union regulation on crypto-asset markets, under which platforms must be authorised.
 
@@ -74,7 +74,7 @@
 
 **Seed phrase (recovery phrase, mnemonic).** The list of words from which a wallet's keys are derived. Whoever has it controls the funds.
 
-**Seed XOR.** A scheme that splits a BIP39 seed into parts that must all be combined. Each part is itself a valid BIP39 phrase.
+**Seed XOR.** A scheme that splits a BIP39 seed phrase into parts that must all be combined. Each part is itself a valid BIP39 phrase.
 
 **Seedless wallet.** A wallet with no seed phrase for the user to write down, recovered through a passkey, a provider or guardians. See `custodial-and-recovery.md`.
 
@@ -84,7 +84,7 @@
 
 **Share (fragment).** One piece of a split secret.
 
-**Signing device without memory (stateless).** A device that keeps nothing: the seed is loaded at each use, often from a QR code.
+**Signing device without memory (stateless).** A device that keeps nothing: the seed phrase is loaded at each use, often from a QR code.
 
 **SLIP39.** A standard for Shamir's Secret Sharing applied to wallet secrets, with shares of 20 or 33 words from its own list of 1,024 words.
 

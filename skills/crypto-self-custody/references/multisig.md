@@ -8,12 +8,12 @@ They are often confused. They solve related problems in different ways.
 
 | | Splitting (Shamir) | Multisig |
 |---|---|---|
-| What is shared out | Pieces of one seed | Several complete, independent keys |
+| What is shared out | Pieces of one seed phrase | Several complete, independent keys |
 | Where the rule lives | In the backup only | On the blockchain itself |
 | Full secret ever exists in one place | Yes, at reconstruction | No, never |
 | Everyday use | Like a normal wallet | Several devices to sign each transaction |
 | Recovery needs | Enough shares | Enough keys AND the wallet configuration |
-| Availability | Any chain the seed works on | Depends on the blockchain and the wallet software |
+| Availability | Any chain the seed phrase works on | Depends on the blockchain and the wallet software |
 
 Splitting protects the backup. Multisig protects the funds themselves, including during everyday use.
 
@@ -22,7 +22,7 @@ Splitting protects the backup. Multisig protects the funds themselves, including
 A multisig wallet is defined by its configuration (often called a wallet descriptor or output descriptor): the threshold, the public keys of every cosigner, and technical details. Without it, even with enough seed phrases, rebuilding the wallet can be very difficult.
 
 - Back up the configuration, in several places. It is not a secret that moves funds, but it reveals the wallet's addresses and balance, so keep it private.
-- Each seed backup should be stored with a copy of the configuration, or with a note on where to find it.
+- Each seed phrase backup should be stored with a copy of the configuration, or with a note on where to find it.
 
 ## Different blockchains, different models
 
@@ -41,7 +41,7 @@ Some setups can add a time condition: a recovery key becomes usable only after t
 
 ## When to suggest it
 
-Level 4 of the ladder in `SKILL.md`: significant amounts, a holder at ease with technology, or one ready to pay for expert help. Not suitable for beginners alone: a mistake in the setup or a lost configuration can lock funds as surely as a lost seed.
+Level 4 of the ladder in `SKILL.md`: significant amounts, a holder at ease with technology, or one ready to pay for expert help. Not suitable for beginners alone: a mistake in the setup or a lost configuration can lock funds as surely as a lost seed phrase.
 
 ## Advanced
 
@@ -60,7 +60,7 @@ On Bitcoin, spending conditions can be combined, for example "2 of 3 keys now, o
 
 Points to explain:
 
-- **The descriptor is mandatory.** Without the exact policy and every public key, recovery is very difficult, even with every seed. Back it up like the multisig configuration.
+- **The descriptor is mandatory.** Without the exact policy and every public key, recovery is very difficult, even with every seed phrase. Back it up like the multisig configuration.
 - **Refreshing is a recurring task.** Forgetting it opens the recovery path while the holder is still active, which may hand control to a recovery key holder sooner than intended. A recovery key holder who gains sole control after the delay is also a consideration in a separation or under coercion.
 - **Fees are higher** than with a single key, especially on the recovery path, and each refresh is an extra paid transaction.
 - **Support is still limited** to a few wallets and devices. Check that the heirs will be able to use it, and that more than one independent wallet can read the policy.

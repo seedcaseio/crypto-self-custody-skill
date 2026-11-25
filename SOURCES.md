@@ -35,6 +35,7 @@ No commercial product, brand or service is listed here as a recommendation. Publ
 | FBI Internet Crime Complaint Center (IC3), https://www.ic3.gov | `references/incident-response.md` | 2026-11-03 |
 | US Federal Trade Commission, https://reportfraud.ftc.gov | `references/incident-response.md` | 2026-11-03 |
 | MiCA regulation (EU) 2023/1114 and the ESMA register of crypto-asset service providers | `references/threats.md`, `references/custodial-and-recovery.md` | 2026-11-03 |
+| Transfer of funds regulation (EU) 2023/1113 (checks on personal wallets) | `references/threats.md` | 2026-11-06 |
 
 ## Background reading
 
@@ -45,6 +46,6 @@ Consulted to check facts and coverage, not copied.
 - WalletScrutiny methodology (reproducible builds): https://walletscrutiny.com/methodology/
 - Tsuchiya et al., address poisoning study, 2025: https://arxiv.org/abs/2501.16681
 - FTC, "What to know about cryptocurrency and scams": https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-scams
-- Dark Skippy disclosure (seed leakage through signature nonces), 2024: https://darkskippy.com
+- Dark Skippy disclosure (seed phrase leakage through signature nonces), 2024: https://darkskippy.com
 - LND documentation on disaster recovery and static channel backups: https://docs.lightning.engineering
 - Press coverage of genuine hardware wallets modified after manufacture and resold, October 2026 (for example BleepingComputer, 12 October 2026)

@@ -6,6 +6,15 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Added
 
+- `SKILL.md`: rule 7 gives the same short answer to any tax question (not covered because rules change often; check the national tax authority's official website or a professional; keep records), never rates or thresholds; rule 8 says plainly that no tax calculation is done here; agents with web access check rules that may have changed on official sites only; the description covers a platform asking to verify a personal wallet.
+- `references/threats.md`: wallet ownership checks by platforms, never with a seed phrase or private key; any app or website asking for the seed phrase is phishing.
+- `SOURCES.md`: transfer of funds regulation (EU) 2023/1113, for wallet ownership checks.
+- Case 13b-tax: a tax question in a custody conversation gets the short tax answer, with no rates or thresholds.
+- Scenario 79: a platform asking to verify a personal wallet.
+- `references/custodial-and-recovery.md`: export the full transaction history before leaving a platform.
+- Scenario 81: an app or website asking for the seed phrase.
+- `references/analogies.md`: everyday images to explain key ideas to beginners (seed phrase, blockchain, hardware wallet, address, passphrase, splitting, multisig, approvals, fake support and more), each with what it helps understand, where it breaks and when to use it. `SKILL.md` points beginners to it.
+- Scenario 78: beginner asking what a seed phrase is.
 - `AGENTS.md`: contributor guide for people and AI agents, with the decisions already made, the Agent Skills constraints, writing conventions and the workflow for a change. `CLAUDE.md` imports it.
 - Claude Code plugin: `.claude-plugin/marketplace.json` (marketplace `seedcase`) and `.claude-plugin/plugin.json` (plugin `crypto-self-custody`).
 - README: installation through the Claude Code plugin and the skills CLI; uploaded zips must contain the skill folder only.
@@ -20,6 +29,8 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Changed
 
+- Terminology: "seed phrase" everywhere instead of "seed" alone, in the skill, the documentation and the test criteria. Names and technical terms are unchanged (Seed XOR, Electrum seed format, master seed). Quoted user messages in tests keep their natural wording.
+- `SKILL.md` description: written by families of situations, now covering beginners, within the length limit.
 - The skill moved from `crypto-self-custody/` to `skills/crypto-self-custody/`, the usual layout for skill repositories and plugins. Its content and name are unchanged.
 - `SKILL.md` description: triggers on messages that contain or ask to handle a wallet secret, on wallet or exchange choice, on restore problems, Lightning channel backups, approvals to sign or revoke, on pressure from alleged support, police, bank, recruiter or recovery service, and on files about a wallet. Secrets are qualified as wallet secrets, so SSH or Wi-Fi keys do not load the skill. First evaluation runs showed the skill was often not loaded in these cases.
 - `SKILL.md` routing: read the reference for the user's situation before answering, with a situation table.

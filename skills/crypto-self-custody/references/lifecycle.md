@@ -8,7 +8,7 @@ Test right after creating or changing a backup, then periodically.
 
 - **Before sending funds**, note the first receiving address of the new wallet.
 - **Restore on a spare device, or reset the device only before any funds are sent**, from the written backup (and the passphrase, if any), and check that the first receiving address is identical. Never reset the only device of a funded wallet to test a backup: if the backup has an error, the funds are lost. Some devices offer a backup check that does not erase them.
-- **Do it offline or on the hardware wallet itself.** Never type the seed into a computer or phone connected to the internet for a test.
+- **Do it offline or on the hardware wallet itself.** Never type the seed phrase into a computer or phone connected to the internet for a test.
 - **For shares**, test reconstruction with several different subsets (for 2 of 3: A+B, A+C, B+C), not only one.
 - **For multisig**, test that the configuration file plus the required keys rebuild the same wallet.
 
@@ -39,20 +39,20 @@ Once a year is a reasonable rhythm. Check that:
 When the user will be away for months and does not want to carry the hardware wallet, present the options with their trade-offs:
 
 - **Leave everything at home** and carry only a small spending wallet: simplest; the savings cannot be moved while away.
-- **Restore on a new device abroad** from the backup: possible only if the user can reach the backup in person. A backup is never sent by photo, message, call or post, not even by a relative at home. Buy the device from its manufacturer, never restore on a borrowed, shared or internet-connected computer or phone, and expect border searches to make carrying a written seed risky.
-- **A passphrase** makes a lost or searched device or seed backup less dangerous, since without the passphrase it opens nothing, provided the passphrase is strong. It must be remembered or kept separately. Adding a passphrase creates a new wallet: the funds must move to it, and its backup must be made and tested before leaving.
+- **Restore on a new device abroad** from the backup: possible only if the user can reach the backup in person. A backup is never sent by photo, message, call or post, not even by a relative at home. Buy the device from its manufacturer, never restore on a borrowed, shared or internet-connected computer or phone, and expect border searches to make carrying a written seed phrase risky.
+- **A passphrase** makes a lost or searched device or seed phrase backup less dangerous, since without the passphrase it opens nothing, provided the passphrase is strong. It must be remembered or kept separately. Adding a passphrase creates a new wallet: the funds must move to it, and its backup must be made and tested before leaving.
 - **Shares in separate places**, with enough of them reachable from abroad to meet the threshold (for 2 of 3, two): robust, but needs to be set up and tested well before leaving.
 
 Whatever the choice: test the setup before leaving, and update the wallet map so someone can act if something happens during the trip.
 
-## When to start over with a new seed
+## When to start over with a new seed phrase
 
 - Exposure or suspected exposure.
 - A share in unknown hands.
 - After a reconstruction done for a real need.
 - When migrating to a different splitting scheme or multisig setup.
 
-Starting over means: new wallet, new seed, move funds, new backups, update the wallet map, then retire the old backups.
+Starting over means: new wallet, new seed phrase, move funds, new backups, update the wallet map, then retire the old backups.
 
 ## Informing guardians
 

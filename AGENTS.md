@@ -16,7 +16,7 @@ Changes that go against these decisions will not be accepted without a prior dis
 - **Money.** The agent may ask for an order of magnitude through brackets in USD (under 1,000, 1,000 to 10,000, 10,000 to 100,000, above 100,000), giving rough equivalents in the user's currency. It never asks for a precise amount.
 - **Secrets.** The agent never asks for, accepts, repeats, generates or transforms a seed phrase, passphrase, private key or share.
 - **Opening notice.** Shown once, at the first use of the skill. Afterwards, only targeted reminders.
-- **Scope.** Custody only. No investing, trading, prices, tax calculations or legal advice.
+- **Scope.** Custody only. No investing, trading, prices, tax figures, tax calculations, tax planning or legal advice. Tax rules change often and are not maintained here: for tax, the agent gives only the general principle that self-custody does not change what is owed or declared, and points to the tax authority or a professional.
 - **Compatibility.** Never state that two splitting tools are compatible unless documented. Same standard does not mean compatible: tools can split different things (BIP39 entropy vs master secret).
 - **No telemetry.** The skill collects nothing. Improvements come from field interviews, issues and test scenarios.
 - **License.** CC BY-SA 4.0. Contributions are published under the same license.
@@ -39,6 +39,7 @@ The skill follows the [Agent Skills](https://agentskills.io) specification.
 
 - Plain, calm English. Short paragraphs. Tables for comparisons.
 - No em dashes.
+- Say "seed phrase", never "seed" alone, except in names and technical terms (Seed XOR, Electrum seed format, master seed). Quoted user messages in tests may keep their natural wording.
 - References start with the essentials, for everyone. Technical depth goes in a final `## Advanced` section, used only for technically confident users.
 
 ## Workflow for a change

@@ -1,6 +1,6 @@
 # Signing safely
 
-A well-kept seed does not protect against signing the wrong thing. Today, many losses come from transactions and messages that the user approved themselves, often on a genuine hardware wallet. This file covers what a signature can do, and the habits that prevent the most common losses.
+A well-kept seed phrase does not protect against signing the wrong thing. Today, many losses come from transactions and messages that the user approved themselves, often on a genuine hardware wallet. This file covers what a signature can do, and the habits that prevent the most common losses.
 
 Ask which blockchain the user is concerned with. The risks are very different on Bitcoin and on blockchains with smart contracts (Ethereum and similar).
 
@@ -21,7 +21,7 @@ On Bitcoin, the main things to check are the destination address, the amount, th
 ## Habits that prevent most losses
 
 - **Read what the device screen shows, not the computer.** If the device cannot explain what is being signed, do not sign. Blind signing removes the device check. Some legitimate applications require it on some devices: if so, use it only from a separate wallet with small amounts, never from a savings wallet.
-- **Separate wallets.** Keep savings in a wallet that never connects to web applications. Use a separate wallet, with a separate seed and small amounts, to interact with applications, claim airdrops or try new services.
+- **Separate wallets.** Keep savings in a wallet that never connects to web applications. Use a separate wallet, with a separate seed phrase and small amounts, to interact with applications, claim airdrops or try new services.
 - **Limit approvals.** Approve the exact amount needed rather than unlimited amounts, when the interface allows it.
 - **Review and revoke approvals periodically**, with a checking tool reached through a trusted path (typed address or bookmark, never a link from a message). Approval checkers are often built into block explorers. Fake revoke sites exist and create new approvals instead of removing them. A revocation is itself a transaction: check it on the device like any other.
 - **Bookmark the sites you use.** Reach applications through bookmarks, not search ads, social media links or private messages. A bookmark protects against fake sites, not against a genuine site that has been hacked, and official social media accounts can be hijacked too. The device screen remains the last check.
@@ -35,7 +35,7 @@ On Bitcoin, the main things to check are the destination address, the amount, th
 Act quickly, but calmly. Details in `incident-response.md`, section "Malicious signature or approval". In short:
 
 1. Stop interacting with the site or application.
-2. Move the remaining assets to an address that never interacted with the site. Some signatures stay invisible until used, so revoking alone is not enough. Use a new seed if the seed may have been typed or shown anywhere.
+2. Move the remaining assets to an address that never interacted with the site. Some signatures stay invisible until used, so revoking alone is not enough. Use a new seed phrase if the seed phrase may have been typed or shown anywhere.
 3. If moving takes time, revoke the visible approvals from a trusted path in the meantime.
 4. Do not keep sending fee tokens to a compromised address: automated scripts can take them instantly.
 5. Do not trust anyone offering to recover the funds.

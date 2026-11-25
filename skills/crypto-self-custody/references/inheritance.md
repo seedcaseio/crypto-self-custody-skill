@@ -9,7 +9,7 @@ This file gives general principles. Inheritance law, tax and the role of profess
 Three things, which should not all be in the same place:
 
 1. **To know the funds exist.** Many heirs only vaguely know there was "some crypto".
-2. **To know how to reach the backup.** Where the seed, the shares, the passphrase are.
+2. **To know how to reach the backup.** Where the seed phrase, the shares, the passphrase are.
 3. **To know what to do with it.** Which wallet or tool, in which order, who can help.
 
 The wallet map (`wallet-map.md`) covers the first and third, and points to the second only in general terms. Details of where the secrets are should never all sit in one document, unless a professional holds it.
@@ -30,7 +30,7 @@ The wallet map (`wallet-map.md`) covers the first and third, and points to the s
 
 - **Splitting with guardians** (`backups.md`): shares given to people or places, with a threshold. Guardians can be passive: they only have to keep an envelope and hand it over.
 - **Instruction letter:** a plain-language document for the heirs, kept separately from the secrets. It explains what exists, where the pieces are, how to proceed, and who to call. Template in `inheritance-kit.md`, with a sheet for guardians.
-- **Sealed will:** some jurisdictions allow a will whose content stays unknown to the professional who holds it (in France, the "testament mystique", discussed by notaries for digital assets). It can carry instructions, not the seed itself.
+- **Sealed will:** some jurisdictions allow a will whose content stays unknown to the professional who holds it (in France, the "testament mystique", discussed by notaries for digital assets). It can carry instructions, not the seed phrase itself.
 - **Multisig with time conditions or collaborative custody** (`multisig.md`), for those at ease with technology.
 - **Inactivity-based services** ("dead man's switch") that release information after a period of silence. Weigh their reliability and the fact that they depend on a service running for decades.
 

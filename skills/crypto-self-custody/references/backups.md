@@ -7,7 +7,7 @@ Contents:
 1. What to back up
 2. Never digital
 3. Seed formats
-4. Splitting a seed
+4. Splitting a seed phrase
 5. Splitting standards
 6. Physical media
 7. Where to keep it
@@ -22,18 +22,18 @@ The seed phrase is the main secret, but it is often not enough on its own. A com
 
 | Item | Secret? | Why it matters |
 |---|---|---|
-| Seed phrase, or the shares of a split seed | Yes | Controls the funds |
-| Passphrase, if one is used | Yes | Without it, the seed opens a different, empty wallet (`passphrase.md`) |
+| Seed phrase, or the shares of a split seed phrase | Yes | Controls the funds |
+| Passphrase, if one is used | Yes | Without it, the seed phrase opens a different, empty wallet (`passphrase.md`) |
 | Which wallet created it, and which blockchains | No | A restore in another wallet may show zero (`fundamentals.md`) |
 | Multisig configuration (descriptor) | No, but private | Without it, enough keys may still not rebuild the wallet (`multisig.md`) |
 | For some blockchains, the wallet's creation date or "restore height" | No | Speeds up or allows a correct restore |
-| For Lightning, the channel backup file kept by the wallet | Private | The seed alone may not recover funds in channels (`lightning.md`) |
+| For Lightning, the channel backup file kept by the wallet | Private | The seed phrase alone may not recover funds in channels (`lightning.md`) |
 
 Secrets go on durable physical media, separated as described below. The non-secret items go in the wallet map (`wallet-map.md`).
 
 ## 2. Never digital
 
-Do not keep a seed phrase as a photo, a screenshot, a text file, a note in an app, an email, a message, or in cloud storage. Phones and computers sync, back up and get compromised. A seed that has been stored unencrypted on, or typed into, a connected device should be considered exposed. Encrypted copies are discussed below. A dedicated offline environment that never reconnects (see "Advanced") is the only accepted place to type a seed outside a hardware wallet; it still carries some risk, so moving the funds to a new seed afterwards remains the cautious choice for significant amounts.
+Do not keep a seed phrase as a photo, a screenshot, a text file, a note in an app, an email, a message, or in cloud storage. Phones and computers sync, back up and get compromised. A seed phrase that has been stored unencrypted on, or typed into, a connected device should be considered exposed. Encrypted copies are discussed below. A dedicated offline environment that never reconnects (see "Advanced") is the only accepted place to type a seed phrase outside a hardware wallet; it still carries some risk, so moving the funds to a new seed phrase afterwards remains the cautious choice for significant amounts.
 
 Encrypted digital copies (in a password manager or an encrypted file) are debated among specialists. Do not present them as a primary backup. If the user raises it, explain the trade-off: convenient, but one more place where the secret exists, protected only by software and a password.
 
@@ -45,14 +45,14 @@ Most wallets use BIP39, but not all. The same number of words does not mean the 
 |---|---|---|
 | BIP39 | 12 to 24 (most often 12 or 24) | The dominant standard. Words from a list of 2,048. The last word includes a checksum. Lists exist in several languages, but many wallets accept only the English one |
 | Electrum seed format | Usually 12 | Same English word list as BIP39, but a different scheme with a version number. It cannot be told apart by eye. A BIP39 wallet may reject it, or occasionally accept it and show an empty wallet |
-| Monero seeds | 25 | Own scheme and word lists, not BIP39. A restore height (the date or block when the wallet was created) helps the wallet find its funds |
+| Monero seed phrases | 25 | Own scheme and word lists, not BIP39. A restore height (the date or block when the wallet was created) helps the wallet find its funds |
 | Polyseed | 16 | Used by some Monero wallets. Uses the BIP39 word lists but is not BIP39. Includes the creation date |
-| Some Lightning node seeds | 24 | Same word list and word count as BIP39, different scheme, with its own creation date and optional passphrase |
+| Some Lightning node seed phrases | 24 | Same word list and word count as BIP39, different scheme, with its own creation date and optional passphrase |
 | SLIP39 | 20 or 33 per share | Shamir shares, see section 5. Not BIP39 words. A 20 or 33-word backup is SLIP39 even when it is not split: some devices create a single 20-word SLIP39 backup by default |
 
 When a user is unsure which format they have, the wallet that created it is the reference. Record it in the wallet map.
 
-## 4. Splitting a seed
+## 4. Splitting a seed phrase
 
 Splitting means turning one secret into several pieces, so that no single piece gives access, while a defined set of pieces can rebuild it.
 
@@ -60,8 +60,8 @@ Splitting means turning one secret into several pieces, so that no single piece 
 
 The most common approach is to cut the word list into parts: 12 words here, 12 words there, or 24 words in four groups of six. It looks like splitting. It is not.
 
-- **Each part reveals real information.** Every piece is a portion of the actual seed. Whoever holds some pieces needs to guess less. Half of a 12-word seed leaves far less than the intended security margin, and a holder missing only two or three words can find them with an ordinary computer.
-- **Every part is required.** Lose one part and the seed is gone. This is worse than a single backup: more places where loss can happen.
+- **Each part reveals real information.** Every piece is a portion of the actual seed phrase. Whoever holds some pieces needs to guess less. Half of a 12-word seed phrase leaves far less than the intended security margin, and a holder missing only two or three words can find them with an ordinary computer.
+- **Every part is required.** Lose one part and the seed phrase is gone. This is worse than a single backup: more places where loss can happen.
 - **Overlapping parts** (each holder gets two thirds of the words, for example) reduce the risk of loss but make guessing even easier.
 
 When a user describes manual cutting, explain this clearly and without judgement. It is still widely taught.
@@ -88,7 +88,7 @@ What Shamir does not do:
 
 ### The moment of reconstruction
 
-When shares are combined, the full seed exists again in one place. That moment is the weakest point of the whole system.
+When shares are combined, the full seed phrase exists again in one place. That moment is the weakest point of the whole system.
 
 - Combine on a trusted device, offline if possible, never on a website.
 - After reconstruction for a real need (inheritance, lost device), consider moving the funds to a new wallet and making a new set of shares.
@@ -104,9 +104,9 @@ Use a published standard, implemented by more than one independent tool. A home-
 | Standard | Type | Shares look like | What it splits | Support |
 |---|---|---|---|---|
 | SLIP39 | Shamir, M of N, with optional groups | 20 or 33 words from its own list of 1,024 | A master secret, see below | Native on a small number of hardware wallets, plus some open-source tools |
-| SSKR | Shamir, M of N, with optional groups | Words from a byte word list, or QR codes | The seed's entropy, so a BIP39 phrase can be rebuilt. No passphrase | Mostly tools from the same open-source community |
+| SSKR | Shamir, M of N, with optional groups | Words from a byte word list, or QR codes | The seed phrase's entropy, so a BIP39 phrase can be rebuilt. No passphrase | Mostly tools from the same open-source community |
 | codex32 | Shamir, M of N, designed to work by hand | Short character strings | A master seed, not BIP39 words | Few wallets so far |
-| Seed XOR | All parts needed (N of N), no threshold | Each part is itself a valid BIP39 phrase | A BIP39 seed | Few devices. The XOR can be done on paper, but the last word's checksum needs a device or an offline tool |
+| Seed XOR | All parts needed (N of N), no threshold | Each part is itself a valid BIP39 phrase | A BIP39 seed phrase | Few devices. The XOR can be done on paper, but the last word's checksum needs a device or an offline tool |
 
 ### SLIP39 in detail
 
@@ -116,7 +116,7 @@ SLIP39 is the most widespread Shamir standard for wallets. It was created by a h
 - **Groups:** shares can be organised into groups with their own thresholds.
 - **A built-in passphrase option** protects the secret, with the same risk as any passphrase: forget it and the funds are gone.
 - **Native support is limited.** Only a few hardware wallets create and restore SLIP39 shares natively. For a horizon of decades, check that an independent, open-source tool can read the shares, in case the device or its maker disappears.
-- **There is no official website**, and none is needed. Online pages that split or combine SLIP39 shares exist: never use them with a real seed. If such code is used at all, it is a downloaded, verified copy run on an offline device (see "Advanced").
+- **There is no official website**, and none is needed. Online pages that split or combine SLIP39 shares exist: never use them with a real seed phrase. If such code is used at all, it is a downloaded, verified copy run on an offline device (see "Advanced").
 - **An existing BIP39 wallet does not "become" SLIP39.** A hardware wallet that creates SLIP39 shares natively generates a new wallet whose master secret is split directly: there is no BIP39 phrase at all. Moving to it means creating the new wallet and moving the funds.
 - **Re-splitting an existing SLIP39 wallet** into new shares without moving funds is possible on some devices. The previous backup then remains valid, and must be retired or destroyed.
 
@@ -128,7 +128,7 @@ Never tell a user that shares made with one tool can be read by another unless b
 
 ### Seed XOR, briefly
 
-The seed is split into parts that are all needed. Each part is a valid BIP39 phrase on its own, which can even hold a small decoy amount. Simple, and the XOR can be done on paper, but the last word's checksum needs a device or an offline tool. Losing any part loses everything. Suited to keeping parts in separate places held by one person, less to inheritance with several guardians.
+The seed phrase is split into parts that are all needed. Each part is a valid BIP39 phrase on its own, which can even hold a small decoy amount. Simple, and the XOR can be done on paper, but the last word's checksum needs a device or an offline tool. Losing any part loses everything. Suited to keeping parts in separate places held by one person, less to inheritance with several guardians.
 
 ## 6. Physical media
 
@@ -151,7 +151,7 @@ About metal:
 - **Check independent tests**, not only the manufacturer's claims. No product is fireproof in every case: letters can deform, tiles can fuse, frames can open.
 - **Store the plate away from direct crushing** and from corrosive products.
 
-Never use a "brain wallet": a wallet created from a sentence the user invents. Human-chosen phrases are guessed by automated attacks. This is different from memorising a seed generated by a wallet, which is unreliable but not insecure by itself.
+Never use a "brain wallet": a wallet created from a sentence the user invents. Human-chosen phrases are guessed by automated attacks. This is different from memorising a seed phrase generated by a wallet, which is unreliable but not insecure by itself.
 
 ## 7. Where to keep it
 
@@ -161,7 +161,7 @@ Never use a "brain wallet": a wallet created from a sentence the user invents. H
 | Home safe | Some protection against casual theft and fire | Targeted by burglars. A safe signals there is something to steal |
 | Bank safe deposit box | Strong physical security | Opening hours. Access may be restricted after the holder's death until the estate is settled |
 | With a trusted person | Off-site copy | Depends on that person's honesty, discretion and life events |
-| With a professional | Durable and neutral | Most professionals will refuse to hold a seed in clear. They can hold a share (`inheritance.md`) |
+| With a professional | Durable and neutral | Most professionals will refuse to hold a seed phrase in clear. They can hold a share (`inheritance.md`) |
 
 Hiding a backup in plain sight (inside a book, an object) only works as long as nobody throws the object away. If used, the wallet map should say where to look, in general terms.
 
@@ -169,14 +169,14 @@ Hiding a backup in plain sight (inside a book, an object) only works as long as 
 
 More copies reduce the risk of loss and increase the risk of theft. A single copy in a single place is a single point of failure. Two full copies in two places protect against fire, but double the places where theft is possible.
 
-Several approaches reduce this trade-off, each with its own costs: a passphrase backed up separately (`passphrase.md`), splitting the seed (section 4), or multisig (`multisig.md`).
+Several approaches reduce this trade-off, each with its own costs: a passphrase backed up separately (`passphrase.md`), splitting the seed phrase (section 4), or multisig (`multisig.md`).
 
 ## 9. Practical points and labelling
 
 - **First four letters.** In the English BIP39 list, every word is uniquely identified by its first four letters. On metal, stamping only those four letters is enough and saves space. This does not apply to other formats without checking. If only four letters are written, note it in the wallet map, so that heirs know to complete the words from the list.
 - **Number the words.** Order matters. Write the position of each word.
 - **Check the spelling against the official list** before writing on metal. A typo on metal is hard to fix.
-- **No label.** Do not write "Bitcoin", "seed" or "wallet" on the backup or its envelope. Keep any label neutral.
+- **No label.** Do not write "Bitcoin", "seed phrase" or "wallet" on the backup or its envelope. Keep any label neutral.
 - **Record which wallet and format created it**, separately, in the wallet map (`wallet-map.md`).
 - **Do not forget the passphrase**, if there is one. It must be backed up too, and separately (`passphrase.md`).
 
@@ -190,24 +190,24 @@ A neutral label and a separate instruction letter work better than writing every
 
 ## 10. Testing
 
-A backup that has never been restored is a hope. Test right after creating it, before sending significant funds, then periodically. The method, which never exposes the seed, is in `lifecycle.md`. In short:
+A backup that has never been restored is a hope. Test right after creating it, before sending significant funds, then periodically. The method, which never exposes the seed phrase, is in `lifecycle.md`. In short:
 
 - note the first receiving address, restore on a spare device (or on the same device reset before any funds are sent), check that the address is identical;
 - for shares, test several different subsets (for 2 of 3: A+B, A+C, B+C), not only one, before handing them out;
-- never type the seed into an internet-connected computer or phone for a test.
+- never type the seed phrase into an internet-connected computer or phone for a test.
 
 ## Advanced
 
 For technically confident users only (see "Adapting to the user's level" in `SKILL.md`).
 
-### Generating a seed with dice
+### Generating a seed phrase with dice
 
 Some hardware wallets accept dice rolls as a source of randomness, to avoid trusting the device's random number generator alone.
 
 - Use enough rolls: about 50 rolls of a six-sided die give 128 bits of randomness, about 100 give 256 bits.
 - Casino-grade dice reduce bias. Rolls must be recorded faithfully: skipped or "corrected" rolls reduce randomness.
-- Computing the last word needs SHA-256, so in practice a device or an offline computer. A wrong checksum makes the seed unusable in most wallets.
-- A device that mixes dice rolls with its own randomness protects against biased dice. Dice alone let the user recompute the seed on a second offline tool and check that the device did not cheat. Each choice has its trade-off.
+- Computing the last word needs SHA-256, so in practice a device or an offline computer. A wrong checksum makes the seed phrase unusable in most wallets.
+- A device that mixes dice rolls with its own randomness protects against biased dice. Dice alone let the user recompute the seed phrase on a second offline tool and check that the device did not cheat. Each choice has its trade-off.
 
 ### Checking a backup's checksum
 

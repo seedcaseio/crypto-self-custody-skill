@@ -4,9 +4,9 @@ The seed phrase alone is often not enough for heirs, or for the holder years lat
 
 ## What it contains
 
-- **Wallets used:** the name of each wallet app or hardware wallet, and which seed belongs to which wallet.
+- **Wallets used:** the name of each wallet app or hardware wallet, and which seed phrase belongs to which wallet.
 - **Blockchains and types of assets:** in general terms. Amounts are not needed and can be left out.
-- **Passphrase:** whether one is used. Never the passphrase itself, and not where it is kept: that goes in a separate note, or is known only to the professional. A single document showing where both the seed and the passphrase are undoes the protection of the passphrase.
+- **Passphrase:** whether one is used. Never the passphrase itself, and not where it is kept: that goes in a separate note, or is known only to the professional. A single document showing where both the seed phrase and the passphrase are undoes the protection of the passphrase.
 - **Splitting:** the standard or tool used, the threshold, how many shares, and in general terms where they are ("one abroad, one with a professional"). Names and exact places are given in person, or kept by the professional.
 - **Multisig:** the threshold, the cosigners, and where the configuration file is backed up.
 - **Exchange and app accounts:** the platform names, so heirs know where to make a claim. Never the passwords or two-factor codes.
@@ -31,7 +31,7 @@ The cost is privacy: whoever reads the map can see every balance and transaction
 
 - Separately from the secrets.
 - Sealed, preferably with the professional, or with the instruction letter. Not inside an ordinary will, which may be read aloud or become public (`inheritance.md`).
-- Locations stay general. No single document should show where the seed, the shares and the passphrase all are, unless the professional holds it.
+- Locations stay general. No single document should show where the seed phrase, the shares and the passphrase all are, unless the professional holds it.
 - Updated when something changes (see `lifecycle.md`).
 
 ## Simple template

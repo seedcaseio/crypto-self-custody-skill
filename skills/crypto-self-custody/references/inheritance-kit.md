@@ -158,8 +158,8 @@ For someone who has lost a relative and is dealing with their crypto. Go gently:
 
 ### Finally, settle
 
-- Move the assets to new wallets of the heirs, each with their own new seed, as agreed for the estate. Do not share out the deceased's seed or shares among heirs.
-- An heir who does not want to manage a seed can choose a regulated platform (level 0 in `SKILL.md`).
+- Move the assets to new wallets of the heirs, each with their own new seed phrase, as agreed for the estate. Do not share out the deceased's seed phrase or shares among heirs.
+- An heir who does not want to manage a seed phrase can choose a regulated platform (level 0 in `SKILL.md`).
 - Before retiring the old backups, check every blockchain and account listed in the wallet map. Then retire them.
 - Declarations and taxes: with the notary, lawyer or tax adviser. Outside this skill's scope.
 
@@ -179,4 +179,4 @@ Illness or an accident can leave the holder unable to act. Then the person legal
 - No upfront fee for a guaranteed result. No promise to "hack" or "unlock" anything.
 - Works in front of the heirs or the professional, and never takes papers, devices or copies away.
 - Never asks for words, shares or codes to be sent remotely.
-- Some assets may never be recoverable without the seed. Say so honestly, without false hope, and without pushing toward paid "recovery" offers.
+- Some assets may never be recoverable without the seed phrase. Say so honestly, without false hope, and without pushing toward paid "recovery" offers.

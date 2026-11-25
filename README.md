@@ -9,15 +9,16 @@ It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` 
 ## What it covers
 
 - What a seed phrase is, and common misconceptions
+- Everyday analogies to explain the key ideas to beginners
 - What to back up, and seed formats beyond BIP39
 - Paper, metal and other media: durability and risks
 - The optional passphrase
-- Splitting a seed: manual cutting, Shamir's Secret Sharing, SLIP39, SSKR, codex32, Seed XOR
+- Splitting a seed phrase: manual cutting, Shamir's Secret Sharing, SLIP39, SSKR, codex32, Seed XOR
 - Multisig, and how it differs from splitting
 - Choosing a type of wallet, from phone apps to self-built signing devices
 - How to assess a specific tool, without endorsing any
 - Inheritance, wills, notaries and other professionals
-- What heirs need beyond the seed: the wallet map
+- What heirs need beyond the seed phrase: the wallet map
 - Templates: an instruction letter for heirs, a sheet for guardians, and a step-by-step path for heirs
 - Signing safely: approvals, permits, blind signing
 - Threats and scams, from phishing to physical coercion
@@ -26,7 +27,7 @@ It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` 
 - Exchanges, ETFs, recovery services and seedless wallets
 - Lightning backups, and timelocked recovery for inheritance
 
-Out of scope: investing, trading, prices, tax calculations, legal advice.
+Out of scope: investing, trading, prices, tax rules, figures or calculations, legal advice.
 
 ## Principles
 
@@ -56,7 +57,7 @@ Whether or not you use this skill, these rules apply to any conversation with an
 - the exact place where a backup is hidden;
 - the names of the people holding your backups.
 
-A conversation with an AI is stored on the provider's servers. Something typed there should be considered written down somewhere you do not control. If you have already shared a seed phrase, treat it as compromised: create a new wallet with a new seed on a trusted device and move your funds.
+A conversation with an AI is stored on the provider's servers. Something typed there should be considered written down somewhere you do not control. If you have already shared a seed phrase, treat it as compromised: create a new wallet with a new seed phrase on a trusted device and move your funds.
 
 **What is enough:**
 
@@ -119,7 +120,7 @@ Corrections and suggestions are welcome through issues and pull requests. Read `
 
 ## Author and reviewers
 
-Published by [seedcase.io](https://seedcase.io), which develops a seed-splitting tool. To keep this skill neutral, it does not name or recommend any product, including ours.
+Published by [seedcase.io](https://seedcase.io), which develops a seed phrase splitting tool. To keep this skill neutral, it does not name or recommend any product, including ours.
 
 Reviewers: <!-- TODO: list independent reviewers once the review is done -->
 

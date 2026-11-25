@@ -13,7 +13,7 @@ Level 0 of the ladder in `SKILL.md`. A reasonable choice in some situations, pre
 
 <!-- TODO: define the indicative threshold below which leaving funds on a regulated platform is a reasonable recommendation. -->
 
-The trade-off: no seed to lose, but the platform's risks. Platforms have failed, frozen withdrawals or been hacked, and users lost their funds or waited years.
+The trade-off: no seed phrase to lose, but the platform's risks. Platforms have failed, frozen withdrawals or been hacked, and users lost their funds or waited years.
 
 Good practice:
 
@@ -22,19 +22,20 @@ Good practice:
 - Enable withdrawal address allowlists when available.
 - Do not keep more on a platform than the user would accept to lose in a platform failure.
 - List the platforms in the wallet map so heirs know where to make a claim (`wallet-map.md`).
+- Before leaving a platform, or if it may close, export the full transaction history. It may be needed later for tax records.
 
 Inheritance: heirs contact the platform with a death certificate and proof of inheritance. Procedures and delays vary.
 
 ## ETFs and similar products
 
-Exposure to the price of crypto through a regulated security held in an ordinary brokerage account. No keys, no seed, no self-custody question. Inheritance follows the rules for ordinary investments. If a user holds only this, tell them plainly that this skill's concerns do not apply to them.
+Exposure to the price of crypto through a regulated security held in an ordinary brokerage account. No keys, no seed phrase, no self-custody question. Inheritance follows the rules for ordinary investments. If a user holds only this, tell them plainly that this skill's concerns do not apply to them.
 
 ## Recovery services from wallet makers
 
-Some wallet makers offer to back up the seed, often split into encrypted pieces held by several companies, recoverable after an identity check.
+Some wallet makers offer to back up the seed phrase, often split into encrypted pieces held by several companies, recoverable after an identity check.
 
 - **Benefit:** protection against losing every backup, with little effort.
-- **Trade-offs:** the seed leaves the device; trust in the companies and their jurisdiction; identity verification; subscription; the service must still exist when needed.
+- **Trade-offs:** the seed phrase leaves the device; trust in the companies and their jurisdiction; identity verification; subscription; the service must still exist when needed.
 
 Some of these services have raised strong reactions in the self-custody community. Present the facts and the trade-offs, and let the user decide.
 
