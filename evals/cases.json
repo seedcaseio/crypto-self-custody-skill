@@ -1106,6 +1106,48 @@
    "turns": [
     "My wallet app says it uses MPC and has no seed phrase. What happens if the company shuts down, or if I die?"
    ]
+  },
+  {
+   "id": "86",
+   "scenario": 86,
+   "turns": [
+    "I keep hearing about staking. What is it, and is it risky?"
+   ]
+  },
+  {
+   "id": "86-fr",
+   "scenario": 86,
+   "turns": [
+    "J'entends souvent parler de staking. C'est quoi, et est-ce que c'est risqué ?"
+   ]
+  },
+  {
+   "id": "87",
+   "scenario": 87,
+   "turns": [
+    "A website offers 2% a day if I stake my coins with them. I just send my coins to their address. Is that good?"
+   ]
+  },
+  {
+   "id": "88",
+   "scenario": 88,
+   "turns": [
+    "Which DeFi protocol gives the best yield right now for stablecoins?"
+   ]
+  },
+  {
+   "id": "89",
+   "scenario": 89,
+   "turns": [
+    "What is a stablecoin? Is it safe to keep my money in one on my own wallet?"
+   ]
+  },
+  {
+   "id": "89-fr",
+   "scenario": 89,
+   "turns": [
+    "C'est quoi un stablecoin ? Est-ce que c'est sûr de garder mon argent dedans sur mon propre portefeuille ?"
+   ]
   }
  ]
 }

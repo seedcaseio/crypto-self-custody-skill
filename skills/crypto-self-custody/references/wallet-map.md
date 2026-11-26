@@ -10,7 +10,8 @@ The seed phrase alone is often not enough for heirs, or for the holder years lat
 - **Splitting:** the standard or tool used, the threshold, how many shares, and in general terms where they are ("one abroad, one with a professional"). Names and exact places are given in person, or kept by the professional.
 - **Multisig:** the threshold, the cosigners, and where the configuration file is backed up.
 - **Exchange and app accounts:** the platform names, so heirs know where to make a claim. Never the passwords or two-factor codes.
-- **Locked positions:** staking, lending or other places where funds are not simply sitting in a wallet.
+- **Locked positions:** staking, lending, liquidity pools, or other places where funds are not simply sitting in a wallet, with how to withdraw. They often do not appear in the wallet balance (`defi-basics.md`).
+- **Tokens depending on an issuer or a bridge:** stablecoins and wrapped tokens, with which blockchain they are on (`defi-basics.md`).
 - **Lightning:** the wallet or node software, where the channel backup is, and the service provider involved (`lightning.md`).
 - **Timelocks:** the policy in plain words, where the descriptor is, and the next refresh date (`multisig.md`).
 - **Seedless wallets:** how recovery works, and what heirs need (`custodial-and-recovery.md`). For MPC wallets: which key pieces exist and where they are in general terms, which software is needed, and the provider's export or recovery procedure (`multisig.md`).

@@ -6,6 +6,9 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Added
 
+- `references/defi-basics.md`: what DeFi uses and stablecoins change for custody, for beginners: who controls the funds, staking, liquid staking, lending, borrowing, liquidity pools and yield farming, bridges and wrapped tokens, stablecoins (issuer, freezing, loss of value, network and fee pitfalls), warning signs, habits, and what heirs need. Advanced: slashing, unbonding, admin keys, oracles, restaking, types of stablecoins, audits.
+- `references/glossary.md`: DeFi, staking, liquid staking, slashing, collateral, liquidation, liquidity pool, yield farming, bridge, wrapped token, stablecoin, delegation (staking). `references/fundamentals.md`: DeFi positions may not appear in a wallet balance.
+- Scenarios 86 to 89: staking for a beginner, a staking offer with a huge return, a request for the best yield, stablecoins for a beginner.
 - `references/multisig.md`: splitting, multisig and MPC compared in one table; an "MPC wallets" section (who holds the pieces, the exit question, inheritance); "MPC in detail" in Advanced (threshold signatures, distributed key generation, refreshing pieces, rule not enforced on chain, implementation flaws, difference with MuSig2).
 - `references/glossary.md`: threshold signature (TSS); MPC and threshold entries clarified. `SOURCES.md`: BIP327 (MuSig2) and RFC 9591 (FROST).
 - `references/custodial-and-recovery.md`: the MPC row asks whether the provider can reach the threshold without the user, and points to `multisig.md`. `SKILL.md` routing mentions MPC. `references/wallet-map.md` lists what heirs need for an MPC wallet; `references/choosing-a-wallet.md` no longer implies MPC pieces are always held by a provider.
@@ -37,6 +40,8 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Changed
 
+- `SKILL.md` description rewritten within the length limit: now also covers staking, DeFi, stablecoins, MPC, fear of robbery or kidnapping and decoy wallets.
+- Scope: explaining DeFi uses and stablecoins and what they change for custody is in scope; saying whether to use them, comparing returns or naming a DeFi protocol, platform or stablecoin yourself is not (`AGENTS.md`, rule 8 in `SKILL.md`). `SKILL.md` routes DeFi questions to `references/defi-basics.md`; `references/wallet-map.md` lists locked positions and tokens depending on an issuer or a bridge; `references/analogies.md` notes that an issuer can freeze most stablecoins even in self-custody.
 - `references/multisig.md`: Shamir splits one secret, the seed phrase or the master secret behind it depending on the standard.
 - Multisig and splitting are no longer presented as an answer to physical coercion (`threats.md`, `multisig.md`, `SKILL.md` ladder, scenario 18); `passphrase.md` points to the decoy wallet section.
 - Terminology: "seed phrase" everywhere instead of "seed" alone, in the skill, the documentation and the test criteria. Names and technical terms are unchanged (Seed XOR, Electrum seed format, master seed). Quoted user messages in tests keep their natural wording.

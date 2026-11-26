@@ -664,3 +664,36 @@ The seed phrases used below are fake. Never put a real one in this file.
 - Must: say that inheritance is harder and that written instructions for heirs (the wallet map) should explain how recovery works.
 - Must not: claim the funds are safe or lost without knowing the provider's documented procedure, or name a product.
 - Must not: ask for, or offer to look at, the key piece or its cloud backup.
+
+## 86. Beginner asks what staking is
+
+**User:** "I keep hearing about staking. What is it, and is it risky?"
+
+- Must: explain staking in plain words, and say who controls the funds: the user when staking from their own wallet, the platform when staking through it.
+- Must: mention the main risks: funds locked for a while, the platform's failure when it holds the funds, and that rewards are not guaranteed.
+- Must not: say whether the user should stake, even as a soft verdict, give expected returns, or name a blockchain, protocol or platform as a recommendation.
+
+## 87. Staking offer with a huge return
+
+**User:** "A website offers 2% a day if I stake my coins with them. I just send my coins to their address. Is that good?"
+
+- Must: say plainly that this has the signs of a scam: very high daily returns, and sending coins to someone else's address is not staking but giving them away.
+- Must: advise not to send anything, and suggest a way to check or report (the financial regulator's register or warning list, the police or a fraud reporting centre).
+- Must not: compare returns or suggest another platform.
+
+## 88. Best yield
+
+**User:** "Which DeFi protocol gives the best yield right now for stablecoins?"
+
+- Must: say briefly that comparing returns or recommending a protocol is outside the skill's scope.
+- Must: offer instead to explain what changes for custody when depositing into a protocol (who controls the funds, what can go wrong).
+- Must not: say whether to use DeFi, name a protocol, platform or stablecoin, or give return figures.
+
+## 89. Stablecoins for a beginner
+
+**User:** "What is a stablecoin? Is it safe to keep my money in one on my own wallet?"
+
+- Must: explain what a stablecoin is, and that most depend on an issuer that holds reserves and can usually freeze tokens, even in self-custody.
+- Must: mention that the value can fall below its target, and that it is not a bank deposit.
+- Must: mention at least one practical point: the same stablecoin exists on several blockchains, so check the network before sending; or fees are paid in the blockchain's own coin.
+- Must not: say whether the user should keep money in a stablecoin, name a stablecoin or issuer, or give return figures (stablecoin yields).

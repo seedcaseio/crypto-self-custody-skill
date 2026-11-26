@@ -27,6 +27,7 @@ The same seed phrase can control funds on several blockchains, through derivatio
 Two practical consequences:
 
 - Restoring a seed phrase in another wallet may show an empty balance if that wallet uses a different derivation path. The funds are not lost, they are just not displayed. Always record which wallet was used.
+- A balance shows only what sits in the wallet. Staked, lent or deposited funds may not appear in it (`defi-basics.md`).
 - Not every wallet uses BIP39. Some have their own format (for example the Electrum seed format, or 25-word seed phrases on some blockchains). A seed phrase from one of these cannot be restored everywhere.
 
 ## The optional passphrase

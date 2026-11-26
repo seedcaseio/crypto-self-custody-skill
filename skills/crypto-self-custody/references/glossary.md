@@ -14,6 +14,8 @@
 
 **Blind signing.** Approving a transaction or message that the device cannot decode and only shows as an unreadable code.
 
+**Bridge.** A service that moves a token from one blockchain to another, by locking the original and issuing a copy (a wrapped token). See `defi-basics.md`.
+
 **Channel backup (static channel backup).** On Lightning, a file that lets a restored wallet ask its peers to close their channels, so that the funds return on-chain. See `lightning.md`.
 
 **Checksum.** A part of a seed phrase or share computed from the rest, so that most typing errors are detected.
@@ -22,7 +24,13 @@
 
 **Cold storage.** Keeping keys on a device or medium that is never connected to the internet.
 
+**Collateral.** Tokens deposited as security for a loan. Sold automatically, with a penalty, if their value falls too far or the borrowed token rises too much (liquidation). See `defi-basics.md`.
+
 **Custodial.** Someone else (an exchange, an app) holds the keys on the user's behalf.
+
+**DeFi (decentralised finance).** Lending, borrowing, exchanging or earning rewards through smart contracts instead of an intermediary. See `defi-basics.md`.
+
+**Delegation (staking).** Letting a validator use one's coins to secure a proof-of-stake blockchain, usually without handing over the coins. Depending on the blockchain, the delegator can share the validator's penalties. See `defi-basics.md`.
 
 **Delegation (account delegation).** On some blockchains, a signature that attaches code to an account (for example EIP-7702 on Ethereum). A malicious one gives full control of the account.
 
@@ -44,7 +52,13 @@
 
 **Lightning.** A payment network built on top of Bitcoin, where funds sit in channels between nodes. Backups need more than the seed phrase.
 
-**MiCA.** The European Union regulation on crypto-asset markets, under which platforms must be authorised.
+**Liquid staking.** Staking through a protocol that gives back a token representing the staked coins. See `defi-basics.md`.
+
+**Liquidation.** The automatic sale of a borrower's collateral, with a penalty, when its value falls too far or the borrowed token rises too much. See `defi-basics.md`.
+
+**Liquidity pool.** A contract holding two tokens that others use to exchange them, paying fees to those who deposited. See `defi-basics.md`.
+
+**MiCA.** The European Union regulation on crypto-asset markets, under which platforms and stablecoin issuers must be authorised.
 
 **Miniscript.** A structured way of writing Bitcoin scripts, such as "2 of 3 keys, or 1 key after a year", that wallets can analyse and sign.
 
@@ -86,6 +100,8 @@
 
 **Signing device without memory (stateless).** A device that keeps nothing: the seed phrase is loaded at each use, often from a QR code.
 
+**Slashing.** On some proof-of-stake blockchains, the destruction of part of the staked coins when a validator misbehaves. See `defi-basics.md`.
+
 **SLIP39.** A standard for Shamir's Secret Sharing applied to wallet secrets, with shares of 20 or 33 words from its own list of 1,024 words.
 
 **Smart contract wallet.** A wallet whose rules are a program on a blockchain, which can allow multisig, spending limits or social recovery.
@@ -93,6 +109,10 @@
 **Social recovery.** A way to recover a smart contract wallet with the approval of designated guardians.
 
 **SSKR.** A standard for sharded secret key recovery from the Blockchain Commons community, with shares as byte words or QR codes.
+
+**Stablecoin.** A token designed to keep a fixed value, usually one US dollar or one euro, most often backed by reserves held by an issuer that can freeze tokens. See `defi-basics.md`.
+
+**Staking.** Committing coins to help secure a proof-of-stake blockchain, in exchange for rewards. See `defi-basics.md`.
 
 **Threshold.** The number of shares (or keys, in multisig, or key pieces, in MPC) required, written M of N.
 
@@ -105,3 +125,7 @@
 **Wallet map.** A document describing a person's wallets, backups and procedures, without any secret. See `wallet-map.md`.
 
 **Watch-only wallet.** Software that shows balances and addresses from public keys, without being able to move funds.
+
+**Wrapped token.** A token that stands for another one, issued by a bridge, a custodian or, for a native coin wrapped on its own blockchain, a contract. Worth something only while the original stays safe and redeemable. See `defi-basics.md`.
+
+**Yield farming.** Moving funds between DeFi contracts, such as liquidity pools, to collect rewards. See `defi-basics.md`.

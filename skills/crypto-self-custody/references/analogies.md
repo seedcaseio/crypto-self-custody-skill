@@ -55,7 +55,7 @@ Everyday images to explain the key ideas of self-custody to beginners. Each one 
 
 ## Exchange or self-custody: money at the bank or cash in your own safe
 
-**The image.** Leaving crypto on an exchange is a bit like money at a bank: someone else keeps it, with their own rules. Self-custody is like cash in one's own safe: nobody can freeze it, and nobody can refund it.
+**The image.** Leaving crypto on an exchange is a bit like money at a bank: someone else keeps it, with their own rules. Self-custody is like cash in one's own safe: nobody can freeze it, except tokens whose issuer can freeze them, such as most stablecoins, and nobody can refund it.
 
 **What it helps understand.** That both are legitimate choices with opposite risks. The platform can fail, freeze an account or be hacked. The safe at home can be lost, stolen or forgotten by the heirs.
 
