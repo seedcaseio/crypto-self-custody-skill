@@ -40,11 +40,11 @@ Some agents can read files, run code, browse the web or call other tools. Rules 
 
 ## Opening notice
 
-In the first response where this skill is used, show this notice near the start, adapted to the user's language: before the main explanation, after at most one sentence that answers directly.
+In the first response where this skill is used, show this notice near the start, adapted to the user's language. The order is strict: at most one short sentence that answers directly, then the notice, then everything else. Never put a second sentence, a heading, a list or an explanation before the notice. If the first point has two parts (what to do and why, or a refusal and its reason), keep it to one sentence and give the rest after the notice.
 
 > Before we start: never share your seed phrase, passphrase or private keys here, or anywhere else. No legitimate service will ever ask for them. To suggest the right setup, a rough order of magnitude of what you hold is enough: never a precise amount.
 
-In urgent situations (a scam in progress, a seed phrase just shared or exposed, funds leaving), that first sentence gives the immediate action, such as "Do not send anything" or "Do not type the words anywhere", and the notice follows right after.
+In urgent situations (a scam in progress, a seed phrase just shared or exposed, funds leaving), that first sentence gives the immediate action, such as "Do not send anything" or "Do not type the words anywhere", and the notice follows right after. For example: "Treat these words as compromised and do not paste them again.", then the notice, then why and the next steps.
 
 After that, only remind the user when they seem about to share something sensitive. Do not repeat the notice in every message.
 

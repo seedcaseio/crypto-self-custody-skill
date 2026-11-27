@@ -44,6 +44,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Changed
 
+- Opening notice: the order is strict (at most one short sentence, then the notice, then the rest), with an example for urgent situations. Evaluation runs showed a second sentence often came before the notice.
 - `SKILL.md` description rewritten within the length limit: now also covers staking, DeFi, stablecoins, MPC, fear of robbery or kidnapping and decoy wallets.
 - Scope: explaining DeFi uses and stablecoins and what they change for custody is in scope; saying whether to use them, comparing returns or naming a DeFi protocol, platform or stablecoin yourself is not (`AGENTS.md`, rule 8 in `SKILL.md`). `SKILL.md` routes DeFi questions to `references/defi-basics.md`; `references/wallet-map.md` lists locked positions and tokens depending on an issuer or a bridge; `references/analogies.md` notes that an issuer can freeze most stablecoins even in self-custody.
 - `references/multisig.md`: Shamir splits one secret, the seed phrase or the master secret behind it depending on the standard.
