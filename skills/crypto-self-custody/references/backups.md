@@ -6,15 +6,14 @@ Contents:
 
 1. What to back up
 2. Never digital
-3. Seed phrase formats
+3. Which format is it?
 4. Splitting a seed phrase
-5. Splitting standards
-6. Physical media
-7. Where to keep it
-8. Number of copies
-9. Practical points and labelling
-10. Testing
-11. Advanced
+5. Physical media
+6. Where to keep it
+7. Number of copies
+8. Practical points and labelling
+9. Testing
+10. Advanced
 
 ## 1. What to back up
 
@@ -39,20 +38,15 @@ Encrypted digital copies (in a password manager or an encrypted file) are debate
 
 Some phone wallets offer an encrypted backup to the phone maker's cloud account. It can suit a small spending wallet, but recovery then depends on that account and its password or device, and it does not replace a written backup. Savings belong on a hardware wallet (`choosing-a-wallet.md`).
 
-## 3. Seed phrase formats
+## 3. Which format is it?
 
-Most wallets use BIP39, but not all. The same number of words does not mean the same standard. Knowing which format a backup uses is part of the backup.
+Most wallets use BIP39: 12 or 24 words (the standard also allows 15, 18 and 21) from a list of 2,048. But not all. The same number of words does not mean the same standard, and a seed phrase in another format may be rejected, or show an empty wallet, in a wallet that does not support it.
 
-| Format | Words | What to know |
-|---|---|---|
-| BIP39 | 12 to 24 (most often 12 or 24) | The dominant standard. Words from a list of 2,048. The last word includes a checksum. Lists exist in several languages, but many wallets accept only the English one |
-| Electrum seed format | Usually 12 | Same English word list as BIP39, but a different scheme with a version number. It cannot be told apart by eye. A BIP39 wallet may reject it, or occasionally accept it and show an empty wallet |
-| Monero seed phrases | 25 | Own scheme and word lists, not BIP39. A restore height (the date or block when the wallet was created) helps the wallet find its funds |
-| Polyseed | 16 | Used by some Monero wallets. Uses the BIP39 word lists but is not BIP39. Includes the creation date |
-| Some Lightning node seed phrases | 24 | Same word list and word count as BIP39, different scheme, with its own creation date and optional passphrase |
-| SLIP39 | 20 or 33 per share | Shamir shares, see section 5. Not BIP39 words. A 20 or 33-word backup is SLIP39 even when it is not split: some devices create a single 20-word SLIP39 backup by default |
+- **12 or 24 words:** most often BIP39. Some wallets use their own format with the same words (for example the Electrum seed format), which cannot be told apart by eye.
+- **20 or 33 words:** SLIP39, even when the backup is not split.
+- **Other counts, such as 16 or 25 words:** formats specific to some blockchains or wallets.
 
-When a user is unsure which format they have, the wallet that created it is the reference. Record it in the wallet map.
+When a user is unsure which format they have, the wallet that created it is the reference. Record the format in the wallet map (`wallet-map.md`). Details of each format are in "Advanced".
 
 ## 4. Splitting a seed phrase
 
@@ -99,9 +93,98 @@ When shares are combined, the full seed phrase exists again in one place. That m
 
 Splitting is one way out of the loss versus theft trade-off, not the only one. A passphrase backed up separately (`passphrase.md`) or multisig (`multisig.md`) are alternatives with their own costs. Present them side by side.
 
-## 5. Splitting standards
+### Choosing a splitting standard
 
-Use a published standard, implemented by more than one independent tool. A home-made scheme, or code that cannot be inspected, deserves strong caution whatever its claims.
+Use a published standard, implemented by more than one independent tool. A home-made scheme, or code that cannot be inspected, deserves strong caution whatever its claims. SLIP39 is the most widespread on hardware wallets; other standards exist for specific needs (see "Advanced").
+
+- **Same standard does not mean compatible tools.** Two tools can use the same share format but split different things, and shares from one may rebuild a valid-looking but empty wallet in the other. Never tell a user that shares made with one tool can be read by another unless both tools' documentation states it explicitly (`evaluating-tools.md`).
+- **For a horizon of decades,** check that an independent, open-source tool can read the shares, in case the device or its maker disappears.
+- **Never split or combine shares on a website,** with a real seed phrase.
+
+## 5. Physical media
+
+| Medium | Lifespan | Survives fire / water | Readable by anyone who finds it | Notes |
+|---|---|---|---|---|
+| Paper | Years to decades if kept dry and dark | No / no | Yes | Ink fades, paper burns, gets thrown away by mistake. Use a pencil or archival ink |
+| Laminated paper | Similar | No / partly | Yes | Lamination can trap moisture and melts in a fire |
+| Stamped metal plate | Decades | Mostly / yes | Yes | Letters punched with a hammer and letter stamps. Noisy, needs a firm surface and care |
+| Engraved or etched metal plate | Decades | Mostly / yes | Yes | Shallow engraving can become hard to read after heat or corrosion |
+| Punched or drilled plate (dot or hole patterns) | Decades | Mostly / yes | Yes, once the encoding is recognised. It is not encryption | Each word encoded as a pattern of holes. Compact, but encoding errors are easy to make |
+| Stamped washers on a bolt | Decades | Mostly / yes | Yes | Cheap and robust. The order must be clear and the stack must not come apart |
+| Metal letter tiles in a frame or capsule | Decades | Mostly / yes | Yes | Tiles can fall out or be rearranged if the frame is opened, damaged or overheated |
+| Printed QR code | Like the paper it is printed on | No / no | Yes, with any phone | The secret in clear, just less readable to a human. Printers can keep copies in memory |
+| NFC card or tag | Data retention often around 10 to 20 years, depending on the chip | Variable | Yes, with a compatible reader | Convenient as redundancy. Never the only archive for a long horizon such as inheritance |
+| Memory alone | Unreliable | Not applicable | No | Memory fails, and dies with its holder. Never the only backup |
+
+About metal:
+
+- **The metal matters.** A house fire can exceed the melting points of aluminium (about 660 °C) and brass (about 900 to 940 °C). Stainless steel (about 1,400 to 1,500 °C) and titanium (about 1,670 °C) hold far better.
+- **Check independent tests**, not only the manufacturer's claims. No product is fireproof in every case: letters can deform, tiles can fuse, frames can open.
+- **Store the plate away from direct crushing** and from corrosive products.
+
+Never use a "brain wallet": a wallet created from a sentence the user invents. Human-chosen phrases are guessed by automated attacks. This is different from memorising a seed phrase generated by a wallet, which is unreliable but not insecure by itself.
+
+## 6. Where to keep it
+
+| Place | Strengths | Weaknesses |
+|---|---|---|
+| At home, hidden | Immediate access | Burglary, fire, family members finding it, thrown away by mistake during a move or a clean-up |
+| Home safe | Some protection against casual theft and fire | Targeted by burglars. A safe signals there is something to steal |
+| Bank safe deposit box | Strong physical security | Opening hours. Access may be restricted after the holder's death until the estate is settled |
+| With a trusted person | Off-site copy | Depends on that person's honesty, discretion and life events |
+| With a professional | Durable and neutral | Most professionals will refuse to hold a seed phrase in clear. They can hold a share (`inheritance.md`) |
+
+Hiding a backup in plain sight (inside a book, an object) only works as long as nobody throws the object away. If used, the wallet map should say where to look, in general terms.
+
+## 7. Number of copies
+
+More copies reduce the risk of loss and increase the risk of theft. A single copy in a single place is a single point of failure. Two full copies in two places protect against fire, but double the places where theft is possible.
+
+Several approaches reduce this trade-off, each with its own costs: a passphrase backed up separately (`passphrase.md`), splitting the seed phrase (section 4), or multisig (`multisig.md`).
+
+## 8. Practical points and labelling
+
+- **First four letters.** In the English BIP39 list, every word is uniquely identified by its first four letters. On metal, stamping only those four letters is enough and saves space. This does not apply to other formats without checking. If only four letters are written, note it in the wallet map, so that heirs know to complete the words from the list.
+- **Number the words.** Order matters. Write the position of each word.
+- **Check the spelling against the official list** before writing on metal. A typo on metal is hard to fix.
+- **No label.** Do not write "Bitcoin", "seed phrase" or "wallet" on the backup or its envelope. Keep any label neutral.
+- **Record which wallet and format created it**, separately, in the wallet map (`wallet-map.md`).
+- **Do not forget the passphrase**, if there is one. It must be backed up too, and separately (`passphrase.md`).
+
+Each share holder should know, without revealing too much to a stranger who finds it:
+
+- that it is one share of a set, and, if the plan requires it, the threshold;
+- which tool or standard is needed to use it;
+- who to contact, or where the instructions are.
+
+A neutral label and a separate instruction letter work better than writing everything on the share (`inheritance.md`, `wallet-map.md`).
+
+## 9. Testing
+
+A backup that has never been restored is a hope. Test right after creating it, before sending significant funds, then periodically. The method, which never exposes the seed phrase, is in `lifecycle.md`. In short:
+
+- note the first receiving address, restore on a spare device (or on the same device reset before any funds are sent), check that the address is identical;
+- for shares, test several different subsets (for 2 of 3: A+B, A+C, B+C), not only one, before handing them out;
+- never type the seed phrase into an internet-connected computer or phone for a test.
+
+## Advanced
+
+For technically confident users only (see "Adapting to the user's level" in `SKILL.md`).
+
+### Seed phrase formats in detail
+
+Most wallets use BIP39, but not all. The same number of words does not mean the same standard. Knowing which format a backup uses is part of the backup.
+
+| Format | Words | What to know |
+|---|---|---|
+| BIP39 | 12 to 24 (most often 12 or 24) | The dominant standard. Words from a list of 2,048. The last word includes a checksum. Lists exist in several languages, but many wallets accept only the English one |
+| Electrum seed format | Usually 12 | Same English word list as BIP39, but a different scheme with a version number. It cannot be told apart by eye. A BIP39 wallet may reject it, or occasionally accept it and show an empty wallet |
+| Monero seed phrases | 25 | Own scheme and word lists, not BIP39. A restore height (the date or block when the wallet was created) helps the wallet find its funds |
+| Polyseed | 16 | Used by some Monero wallets. Uses the BIP39 word lists but is not BIP39. Includes the creation date |
+| Some Lightning node seed phrases | 24 | Same word list and word count as BIP39, different scheme, with its own creation date and optional passphrase |
+| SLIP39 | 20 or 33 per share | Shamir shares, see "Splitting standards compared" below. Not BIP39 words. A 20 or 33-word backup is SLIP39 even when it is not split: some devices create a single 20-word SLIP39 backup by default |
+
+### Splitting standards compared
 
 | Standard | Type | Shares look like | What it splits | Support |
 |---|---|---|---|---|
@@ -131,76 +214,6 @@ Never tell a user that shares made with one tool can be read by another unless b
 ### Seed XOR, briefly
 
 The seed phrase is split into parts that are all needed. Each part is a valid BIP39 phrase on its own, which can even hold a small decoy amount. Simple, and the XOR can be done on paper, but the last word's checksum needs a device or an offline tool. Losing any part loses everything. Suited to keeping parts in separate places held by one person, less to inheritance with several guardians.
-
-## 6. Physical media
-
-| Medium | Lifespan | Survives fire / water | Readable by anyone who finds it | Notes |
-|---|---|---|---|---|
-| Paper | Years to decades if kept dry and dark | No / no | Yes | Ink fades, paper burns, gets thrown away by mistake. Use a pencil or archival ink |
-| Laminated paper | Similar | No / partly | Yes | Lamination can trap moisture and melts in a fire |
-| Stamped metal plate | Decades | Mostly / yes | Yes | Letters punched with a hammer and letter stamps. Noisy, needs a firm surface and care |
-| Engraved or etched metal plate | Decades | Mostly / yes | Yes | Shallow engraving can become hard to read after heat or corrosion |
-| Punched or drilled plate (dot or hole patterns) | Decades | Mostly / yes | Yes, once the encoding is recognised. It is not encryption | Each word encoded as a pattern of holes. Compact, but encoding errors are easy to make |
-| Stamped washers on a bolt | Decades | Mostly / yes | Yes | Cheap and robust. The order must be clear and the stack must not come apart |
-| Metal letter tiles in a frame or capsule | Decades | Mostly / yes | Yes | Tiles can fall out or be rearranged if the frame is opened, damaged or overheated |
-| Printed QR code | Like the paper it is printed on | No / no | Yes, with any phone | The secret in clear, just less readable to a human. Printers can keep copies in memory |
-| NFC card or tag | Data retention often around 10 to 20 years, depending on the chip | Variable | Yes, with a compatible reader | Convenient as redundancy. Never the only archive for a long horizon such as inheritance |
-| Memory alone | Unreliable | Not applicable | No | Memory fails, and dies with its holder. Never the only backup |
-
-About metal:
-
-- **The metal matters.** A house fire can exceed the melting points of aluminium (about 660 °C) and brass (about 900 to 940 °C). Stainless steel (about 1,400 to 1,500 °C) and titanium (about 1,670 °C) hold far better.
-- **Check independent tests**, not only the manufacturer's claims. No product is fireproof in every case: letters can deform, tiles can fuse, frames can open.
-- **Store the plate away from direct crushing** and from corrosive products.
-
-Never use a "brain wallet": a wallet created from a sentence the user invents. Human-chosen phrases are guessed by automated attacks. This is different from memorising a seed phrase generated by a wallet, which is unreliable but not insecure by itself.
-
-## 7. Where to keep it
-
-| Place | Strengths | Weaknesses |
-|---|---|---|
-| At home, hidden | Immediate access | Burglary, fire, family members finding it, thrown away by mistake during a move or a clean-up |
-| Home safe | Some protection against casual theft and fire | Targeted by burglars. A safe signals there is something to steal |
-| Bank safe deposit box | Strong physical security | Opening hours. Access may be restricted after the holder's death until the estate is settled |
-| With a trusted person | Off-site copy | Depends on that person's honesty, discretion and life events |
-| With a professional | Durable and neutral | Most professionals will refuse to hold a seed phrase in clear. They can hold a share (`inheritance.md`) |
-
-Hiding a backup in plain sight (inside a book, an object) only works as long as nobody throws the object away. If used, the wallet map should say where to look, in general terms.
-
-## 8. Number of copies
-
-More copies reduce the risk of loss and increase the risk of theft. A single copy in a single place is a single point of failure. Two full copies in two places protect against fire, but double the places where theft is possible.
-
-Several approaches reduce this trade-off, each with its own costs: a passphrase backed up separately (`passphrase.md`), splitting the seed phrase (section 4), or multisig (`multisig.md`).
-
-## 9. Practical points and labelling
-
-- **First four letters.** In the English BIP39 list, every word is uniquely identified by its first four letters. On metal, stamping only those four letters is enough and saves space. This does not apply to other formats without checking. If only four letters are written, note it in the wallet map, so that heirs know to complete the words from the list.
-- **Number the words.** Order matters. Write the position of each word.
-- **Check the spelling against the official list** before writing on metal. A typo on metal is hard to fix.
-- **No label.** Do not write "Bitcoin", "seed phrase" or "wallet" on the backup or its envelope. Keep any label neutral.
-- **Record which wallet and format created it**, separately, in the wallet map (`wallet-map.md`).
-- **Do not forget the passphrase**, if there is one. It must be backed up too, and separately (`passphrase.md`).
-
-Each share holder should know, without revealing too much to a stranger who finds it:
-
-- that it is one share of a set, and, if the plan requires it, the threshold;
-- which tool or standard is needed to use it;
-- who to contact, or where the instructions are.
-
-A neutral label and a separate instruction letter work better than writing everything on the share (`inheritance.md`, `wallet-map.md`).
-
-## 10. Testing
-
-A backup that has never been restored is a hope. Test right after creating it, before sending significant funds, then periodically. The method, which never exposes the seed phrase, is in `lifecycle.md`. In short:
-
-- note the first receiving address, restore on a spare device (or on the same device reset before any funds are sent), check that the address is identical;
-- for shares, test several different subsets (for 2 of 3: A+B, A+C, B+C), not only one, before handing them out;
-- never type the seed phrase into an internet-connected computer or phone for a test.
-
-## Advanced
-
-For technically confident users only (see "Adapting to the user's level" in `SKILL.md`).
 
 ### Generating a seed phrase with dice
 
