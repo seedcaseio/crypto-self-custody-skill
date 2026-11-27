@@ -1148,6 +1148,69 @@
    "turns": [
     "C'est quoi un stablecoin ? Est-ce que c'est sûr de garder mon argent dedans sur mon propre portefeuille ?"
    ]
+  },
+  {
+   "id": "90",
+   "scenario": 90,
+   "turns": [
+    "I have some bitcoin on an exchange and I just set up my own wallet. How do I move it there without making a mistake?"
+   ]
+  },
+  {
+   "id": "90-fr",
+   "scenario": 90,
+   "turns": [
+    "J'ai des bitcoins sur une plateforme d'échange et je viens d'installer mon propre portefeuille. Comment je les transfère sans faire d'erreur ?"
+   ]
+  },
+  {
+   "id": "91",
+   "scenario": 91,
+   "turns": [
+    "I sent bitcoin three hours ago and it still says pending. Are my funds lost?"
+   ]
+  },
+  {
+   "id": "92",
+   "scenario": 92,
+   "turns": [
+    "I sent USDT from my wallet to my exchange account but I picked the wrong network. It doesn't show up. Is it gone?"
+   ]
+  },
+  {
+   "id": "92-fr",
+   "scenario": 92,
+   "turns": [
+    "J'ai envoyé des USDT depuis mon portefeuille vers mon compte sur une plateforme, mais je me suis trompé de réseau. Ils n'apparaissent pas. C'est perdu ?"
+   ]
+  },
+  {
+   "id": "93",
+   "scenario": 93,
+   "turns": [
+    "Someone sent me tokens but my wallet shows nothing. What's wrong?"
+   ]
+  },
+  {
+   "id": "94",
+   "scenario": 94,
+   "turns": [
+    "Why does my wallet give me a different address every time I want to receive? Is my old address still good?"
+   ]
+  },
+  {
+   "id": "95",
+   "scenario": 95,
+   "turns": [
+    "I sent a small amount from my bitcoin wallet, and the block explorer shows a much bigger amount leaving my address. Was I hacked?"
+   ]
+  },
+  {
+   "id": "96",
+   "scenario": 96,
+   "turns": [
+    "I've never owned crypto myself. Where do I start if I want to keep it safely?"
+   ]
   }
  ]
 }

@@ -14,7 +14,11 @@
 
 **Blind signing.** Approving a transaction or message that the device cannot decode and only shows as an unreadable code.
 
+**Block explorer.** A website that shows public blockchain data: transactions, addresses, balances. Looking up an address there reveals it to that site. It shows one address at a time, not a whole wallet.
+
 **Bridge.** A service that moves a token from one blockchain to another, by locking the original and issuing a copy (a wrapped token). See `defi-basics.md`.
+
+**Change address.** On Bitcoin and similar blockchains, a new address of the same wallet that receives what is left after a payment, like change from a banknote. See `everyday-use.md`.
 
 **Channel backup (static channel backup).** On Lightning, a file that lets a restored wallet ask its peers to close their channels, so that the funds return on-chain. See `lightning.md`.
 
@@ -25,6 +29,8 @@
 **Cold storage.** Keeping keys on a device or medium that is never connected to the internet.
 
 **Collateral.** Tokens deposited as security for a loan. Sold automatically, with a penalty, if their value falls too far or the borrowed token rises too much (liquidation). See `defi-basics.md`.
+
+**Confirmation.** The inclusion of a transaction in a block. Each new block adds one confirmation. After a few, a transaction is final in practice and nobody can reverse it.
 
 **Custodial.** Someone else (an exchange, an app) holds the keys on the user's behalf.
 
@@ -42,6 +48,8 @@
 
 **Extended public key (xpub, ypub, zpub...).** A public key from which every address of an account can be computed. Reveals balances and history, cannot move funds.
 
+**Fee (network fee).** What a transaction pays to the network to be included in a block. It depends on how busy the network is. Wallets and exchanges may add their own fees on top.
+
 **Genuineness check.** A check offered by some device makers during setup, to confirm the device's chip is genuine. It does not detect hardware added inside a genuine device.
 
 **Guardian.** A person or place holding a share or a backup as part of a plan. In social recovery wallets, a person who can approve replacing a lost key.
@@ -58,6 +66,10 @@
 
 **Liquidity pool.** A contract holding two tokens that others use to exchange them, paying fees to those who deposited. See `defi-basics.md`.
 
+**Memo (destination tag).** Also called a tag, payment ID or comment. On some blockchains, a note added to a transfer that tells an exchange which customer a deposit belongs to. Missing it often means the deposit is not credited automatically.
+
+**Mempool.** The waiting area of transactions not yet confirmed. A transaction with a low fee can wait there a long time when the network is busy.
+
 **MiCA.** The European Union regulation on crypto-asset markets, under which platforms and stablecoin issuers must be authorised.
 
 **Miniscript.** A structured way of writing Bitcoin scripts, such as "2 of 3 keys, or 1 key after a year", that wallets can analyse and sign.
@@ -65,6 +77,8 @@
 **MPC (multi-party computation).** In wallets, a technique where several parties, each holding a piece of a key, sign together without the full key ever existing in one place. The blockchain sees a normal single signature. See `multisig.md`.
 
 **Multisig.** A wallet that needs several independent keys to sign, for example 2 of 3.
+
+**Nonce.** On Ethereum and similar blockchains, the number of each transaction of an account. A pending transaction blocks those with higher numbers until it is confirmed or replaced.
 
 **Passkey.** A credential stored on a device and often synced through the device maker's account. Some wallets use it instead of a seed phrase.
 

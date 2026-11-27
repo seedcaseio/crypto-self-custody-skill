@@ -171,6 +171,16 @@ Everyday images to explain the key ideas of self-custody to beginners. Each one 
 
 **When to use it.** A restore that shows zero.
 
+## Change address: paying with a banknote
+
+**The image.** Paying for a coffee with a banknote. The whole note leaves the wallet, and the change comes back into it.
+
+**What it helps understand.** Why a block explorer can show more leaving an address than was sent. On Bitcoin and similar blockchains, a payment spends whole amounts received earlier, and what is left comes back to a new address of the same wallet.
+
+**Where it breaks.** The change does not come back to the same pocket: it goes to a new address, which the wallet counts in its balance but an explorer shows separately. And Ethereum and similar blockchains work like a bank balance, with no change at all.
+
+**When to use it.** "More left my address than I sent", "my wallet uses a new address for the rest".
+
 ## Testing a backup: a fire drill
 
 **The image.** A fire drill checks that the exits work before a real fire, not during it.

@@ -62,7 +62,7 @@ Unusual setups (self-built devices, devices without memory, several makers, memo
 - Install the companion software only from the official website, typed by hand, or from the official app store listing, never from a QR code or leaflet in the box. Fake apps and search ads imitating wallet makers are common.
 - Choose a PIN.
 - Write the backup on durable media (`backups.md`), then test it (`lifecycle.md`) before sending significant funds.
-- Send a small test amount first, checking the receiving address on the device screen.
+- Send a small test amount first, checking the receiving address on the device screen. Moving funds off an exchange step by step: `everyday-use.md`.
 - Never type the savings seed phrase into a phone or computer, including during an "update", a "sync" or a "recovery". A request to do so is a scam (`threats.md`).
 - Before a firmware update, have the backup at hand and tested. Update only through the official app or website, never through a link received by message.
 

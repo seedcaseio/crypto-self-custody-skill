@@ -49,6 +49,7 @@ Before panicking:
 - Is it the same wallet software, or one using the same derivation path? See `fundamentals.md`.
 - Is it the right blockchain and the right account?
 - For shares: were they made with the same tool? See `backups.md`.
+- Were funds received on addresses far beyond the last used one? See the gap limit in `everyday-use.md`, Advanced.
 
 ## Forgotten passphrase or partly lost seed phrase
 
@@ -69,6 +70,42 @@ The user signed something on a website or application, and tokens disappeared or
 4. **If moving everything takes time**, revoke the visible approvals in the meantime, with a checking tool reached through a trusted path. Check each revocation on the device.
 5. **Fees and automated theft.** Moving tokens needs the blockchain's fee token in the old account. If the seed phrase may be exposed, or a malicious delegation is active, fee tokens sent to it can be taken instantly by automated scripts. Do not keep topping it up. Look for help only through official channels, never from people who make contact first.
 6. Keep records, report, and beware of recovery offers (below).
+
+## Transaction pending for a long time
+
+Usually not lost. A pending transaction is waiting because its fee is low compared with others, or the network is busy.
+
+- **Waiting is often enough.** Do not send the same payment again: both could end up confirmed.
+- **Speeding it up** is possible if the wallet offers it ("bump fee", "speed up"). See `everyday-use.md`, Advanced.
+- **If it is never confirmed,** nodes may eventually drop it and the funds show again in the wallet. It is not cancelled: the same transaction can still be broadcast and confirmed later. Only a confirmed replacement that spends the same funds cancels it for sure. Check the wallet's official documentation before sending again.
+- **A withdrawal shown as pending or processing on an exchange** may not have been sent yet: there is no transaction on the blockchain. Check its status in the official app, and contact support only from there.
+- **Anyone offering to "unblock" a transaction** for a fee, or asking for the seed phrase, is a scammer. Never import the seed phrase into a "tool" to fix it.
+
+## Sent on the wrong network or to a wrong address
+
+Stay calm, and do not send more to "test" or to "push" it. What can be done depends on where the funds went:
+
+- **To an address the user controls, on another network:** on Ethereum and similar blockchains, the same seed phrase often controls the same address on compatible networks. Adding that network in the same wallet usually shows the funds. Add the network only from the wallet's built-in list or its official documentation, never from a link or a website that offers to add it. For a smart contract wallet (some multisig or smart accounts), the address on another network may not belong to the user: check the wallet's official documentation before doing anything.
+- **To a platform, on a network it does not support, or without the required memo or tag:** only the platform can help, and not always. Contact its support only through its official app or website, never through a contact found in a search, a comment or a message received. Some platforms charge their own fee for this, inside their official app or website. A fee demanded by anyone else, or through a message, is a scam.
+- **To someone else's address, a mistyped or look-alike one:** the transfer cannot be reversed. If the address belongs to a platform, its support may sometimes be able to help. A look-alike address planted in the history (address poisoning) is theft: see "Funds stolen" for reporting.
+- **Never promise recovery.** "Recovery services" that make contact first or ask for a fee upfront are a common scam (below).
+- **Always end with the habit for next time,** once the immediate steps are given: check the network on both sides before sending, and send a small test amount first (`everyday-use.md`).
+
+## Received token does not appear
+
+- **Is the wallet on the right network?** The token is only visible on the network it was sent on.
+- **Is it confirmed?** It may still be pending.
+- **Does the token need to be added** to the display? Add it only with details from an official source, never from a link received.
+- **Unknown tokens that appear on their own** are often a lure: do not interact with them (`signing.md`).
+- **Ask the sender** which network and which address they used.
+- **Beware of fake proofs of payment:** screenshots, or tokens shown as "pending", sent by someone who claims to have paid.
+- Do not import the seed phrase into another wallet to "find" the token. With a hardware wallet, never type its seed phrase into an app: connect the device to another established app instead. For a phone wallet, ask first on the wallet's official support pages; if another wallet is ever needed, use only an established one from its official source.
+
+## Withdrawal refused or delayed by a platform
+
+- **Normal reasons:** identity or ownership checks (`threats.md`, "Wallet ownership checks"), a security delay after a password or two-factor change, an address not yet on the allowlist, maintenance of a network. The platform explains them in its official app or website.
+- **Warning signs:** fees, "taxes" or a deposit demanded before a withdrawal, pressure, contact through messages. The funds are probably already lost: do not pay (`threats.md`).
+- A platform that freezes all withdrawals for a long time may be in difficulty: follow official announcements and the regulator's communications only.
 
 ## Recovery scams
 

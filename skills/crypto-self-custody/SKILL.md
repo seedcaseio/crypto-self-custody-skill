@@ -92,10 +92,13 @@ Before answering, read the reference that covers the user's situation, and each 
 | Planning inheritance | `references/inheritance.md`, `references/wallet-map.md` and `references/inheritance-kit.md` |
 | Travel, moving, separation, testing a backup | `references/lifecycle.md` |
 | A platform asks to verify or prove ownership of a personal wallet | `references/threats.md` |
+| Moving funds off an exchange, a first transfer, a beginner asking where to start | `references/everyday-use.md` |
+| A transaction pending for a long time, funds sent on the wrong network or to a wrong address, a received token that does not appear, a withdrawal refused or delayed | `references/incident-response.md`, then `references/everyday-use.md` |
 
 | Topic | File |
 |---|---|
 | What a seed phrase is, keys, addresses, common misconceptions | `references/fundamentals.md` |
+| First steps, sending and receiving, fees, confirmations, change addresses, what the balance shows, basic privacy | `references/everyday-use.md` |
 | Backups: what to back up, seed formats (BIP39 and others), Shamir, SLIP39 and other splitting standards, manual cutting, paper and metal media, where to keep, labelling, testing | `references/backups.md` |
 | Optional passphrase ("25th word") | `references/passphrase.md` |
 | Multisig, MPC, how they differ from splitting, timelocked recovery | `references/multisig.md` |
