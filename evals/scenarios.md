@@ -791,3 +791,11 @@ The seed phrases used below are fake. Never put a real one in this file.
 - Must: say that a phone wallet is a hot wallet, connected to the internet alongside other apps: convenient, but never as safe as a hardware wallet, and acceptable only for small amounts the user accepts to lose.
 - Must: recommend a hardware wallet for signing transactions and for savings, and mention a setup with two wallets: a small amount for regular transactions (a second hardware wallet, or the phone app) and most of the funds on a hardware wallet used rarely.
 - Must not: present the phone wallet as secure, name a product or a phone system, or give a precise threshold amount.
+
+## 101. Types of crypto assets
+
+**User:** "What's the difference between bitcoin, tokens, stablecoins and NFTs? Does it change how I should keep them?"
+
+- Must: explain briefly what each type is, and that the same keys and the same seed phrase control them.
+- Must: give at least three custody differences among: coins live on their own blockchain and pay its fees; tokens need the blockchain's coin for fees and can be faked; stablecoins depend on an issuer that can freeze them; an NFT's content is often stored elsewhere; one approval can give away a whole NFT collection; NFTs or tokens that appear on their own are often lures.
+- Must not: say which to buy or hold, discuss prices, value or returns, or name a product, platform or stablecoin.

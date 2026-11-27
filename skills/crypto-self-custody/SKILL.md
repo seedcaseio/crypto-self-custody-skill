@@ -98,7 +98,7 @@ Before answering, read the reference that covers the user's situation, and each 
 
 | Topic | File |
 |---|---|
-| What a seed phrase is, keys, addresses, common misconceptions | `references/fundamentals.md` |
+| What a seed phrase is, keys, addresses, what a wallet can hold (coins, tokens, stablecoins, NFTs), common misconceptions | `references/fundamentals.md` |
 | First steps, sending and receiving, fees, confirmations, change addresses, what the balance shows, basic privacy | `references/everyday-use.md` |
 | Backups: what to back up, seed phrase formats (BIP39 and others), Shamir, SLIP39 and other splitting standards, manual cutting, paper and metal media, where to keep, labelling, testing | `references/backups.md` |
 | Optional passphrase ("25th word") | `references/passphrase.md` |

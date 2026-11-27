@@ -6,7 +6,7 @@ The seed phrase alone is often not enough for heirs, or for the holder years lat
 
 - **Wallets used:** the name of each wallet app or hardware wallet, and which seed phrase belongs to which wallet.
 - **Format and derivation:** the backup format (BIP39 with 12 or 24 words, SLIP39, Electrum seed format...), the derivation path or account type if it is not the wallet's default, and, for blockchains that need it, the creation date or restore height (`backups.md`, `fundamentals.md`).
-- **Blockchains and types of assets:** in general terms. Amounts are not needed and can be left out.
+- **Blockchains and types of assets:** in general terms, including NFTs, which may not show in the balance. Amounts are not needed and can be left out.
 - **Passphrase:** whether one is used. Never the passphrase itself, and not where it is kept: that goes in a separate note, or is known only to the professional. A single document showing where both the seed phrase and the passphrase are undoes the protection of the passphrase.
 - **Splitting:** the standard or tool used, the threshold, how many shares, and in general terms where they are ("one abroad, one with a professional"). Names and exact places are given in person, or kept by the professional.
 - **Multisig:** the threshold, the cosigners, and where the configuration file is backed up.

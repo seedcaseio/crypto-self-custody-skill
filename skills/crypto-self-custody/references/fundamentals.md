@@ -30,6 +30,19 @@ Practical consequences:
 - A balance shows only what sits in the wallet. Staked, lent or deposited funds may not appear in it (`defi-basics.md`).
 - Not every wallet uses BIP39. Some have their own format (for example the Electrum seed format, or 25-word seed phrases on some blockchains). A seed phrase from one of these cannot be restored everywhere.
 
+## What a wallet can hold
+
+Several kinds of assets are recorded on blockchains. The same keys control them, but they do not behave the same way. This is about custody only, never about their value or whether to hold them (rule 8 in `SKILL.md`).
+
+| Type | What it is | What it changes for custody |
+|---|---|---|
+| Coins | The asset of a blockchain itself: bitcoin on Bitcoin, ether on Ethereum, and others on their own blockchains | Each blockchain has its own addresses: sending a coin on the wrong network can lose it (`everyday-use.md`). Fees are paid in the coin. Bitcoin has no approvals that let an application spend funds later; on Ethereum and similar blockchains, approvals and signatures matter (`signing.md`) |
+| Tokens | Assets created by a smart contract on a blockchain such as Ethereum: project tokens, receipt tokens from DeFi, wrapped tokens and others | Sending them needs a little of the blockchain's coin for fees. They may need to be added to the wallet's display. Anyone can create a token with any name: look-alike copies and tokens that appear on their own are common lures (`signing.md`). The same token can exist on several networks |
+| Stablecoins | Tokens meant to keep a fixed value, usually one US dollar or one euro | Their value depends on an issuer, which can usually freeze them (`defi-basics.md`) |
+| NFTs (non-fungible tokens) | Unique tokens, each one different, often standing for an image, a ticket, a membership or a game item | The token is on the blockchain, but the image or content it points to is often stored elsewhere and can disappear. One approval can give an application a whole collection (`signing.md`). Free NFTs that appear on their own are often lures to a draining site. Wallets do not always show them in the balance, so heirs need to know they exist (`wallet-map.md`) |
+
+A hardware wallet protects tokens and NFTs as well as coins, as long as what is signed is read on its own screen.
+
 ## The optional passphrase
 
 Some wallets allow an extra word or phrase on top of the seed phrase. It creates a completely different wallet: same 24 words, different passphrase, different funds. It protects against someone finding the seed phrase, but if the passphrase is forgotten, the funds are gone. Details in `passphrase.md`.

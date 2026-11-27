@@ -6,6 +6,8 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Added
 
+- `references/fundamentals.md`: what a wallet can hold (coins, tokens, stablecoins, NFTs) and what each changes for custody, without value or investment advice. `references/glossary.md`: coin, token. `SKILL.md` routes it; `references/wallet-map.md` mentions NFTs.
+- Scenario 101: the types of crypto assets for a beginner.
 - `references/incident-response.md`: a forgotten device PIN; a wallet maker announcing a flaw or a customer data leak; an old wallet file with a forgotten password. `SKILL.md` routes them, and a device bought second-hand or from an unlisted seller.
 - `references/wallet-map.md`: the template records the backup format, a non-default derivation path, the creation date or restore height, and the multisig configuration.
 - `references/evaluating-tools.md`: how releases are signed and checked.

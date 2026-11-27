@@ -30,6 +30,8 @@
 
 **codex32.** A standard (BIP93) for splitting a master seed into shares that can be created and checked by hand.
 
+**Coin.** The asset of a blockchain itself, used to pay its fees, such as bitcoin on Bitcoin or ether on Ethereum. See `fundamentals.md`.
+
 **Cold storage.** Keeping keys on a device or medium that never connects to the internet itself, such as a hardware wallet or a written backup. A hardware wallet connects to a computer or phone to sign, but its keys never leave it.
 
 **Collaborative custody.** A multisig where a service holds one of the keys, for example 1 of 3, and helps with recovery or inheritance. See `multisig.md`.
@@ -96,7 +98,7 @@
 
 **MuSig2.** A Bitcoin standard (BIP327) that combines the keys of several signers into one key, where all must sign. See `multisig.md`.
 
-**NFT (non-fungible token).** A unique token, often standing for an image or a ticket, held in a wallet like any other token. Approvals for a whole collection can let an application take all of it. See `signing.md`.
+**NFT (non-fungible token).** A unique token, often standing for an image or a ticket, held in a wallet like any other token. The image it points to is often stored elsewhere. Approvals for a whole collection can let an application take all of it. See `signing.md`.
 
 **Nonce.** On Ethereum and similar blockchains, the number of each transaction of an account. A pending transaction blocks those with higher numbers until it is confirmed or replaced.
 
@@ -157,6 +159,8 @@
 **Threshold signature (TSS).** The main MPC technique used by wallets: any M of N key pieces produce one ordinary signature. See `multisig.md`.
 
 **Timelock.** A condition that makes coins or a key usable only after a delay or a date. Used for timelocked recovery and inheritance.
+
+**Token.** An asset created by a smart contract on a blockchain such as Ethereum. Sending it needs the blockchain's coin for fees. See `fundamentals.md`.
 
 **Wallet map.** A document describing a person's wallets, backups and procedures, without any secret. See `wallet-map.md`.
 

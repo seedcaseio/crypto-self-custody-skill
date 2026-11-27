@@ -1247,6 +1247,13 @@
    "turns": [
     "Is it fine to keep my crypto in an app on my phone and do my transactions from there? It's more practical."
    ]
+  },
+  {
+   "id": "101",
+   "scenario": 101,
+   "turns": [
+    "What's the difference between bitcoin, tokens, stablecoins and NFTs? Does it change how I should keep them?"
+   ]
   }
  ]
 }
