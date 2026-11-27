@@ -4,6 +4,8 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-27
+
 ### Added
 
 - `references/fundamentals.md`: what a wallet can hold (coins, tokens, stablecoins, NFTs) and what each changes for custody, without value or investment advice. `references/glossary.md`: coin, token. `SKILL.md` routes it; `references/wallet-map.md` mentions NFTs.
