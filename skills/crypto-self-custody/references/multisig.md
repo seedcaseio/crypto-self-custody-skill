@@ -49,7 +49,7 @@ Some services hold one key of a multisig (for example 2 of 3, with the user hold
 
 ## Inheritance features
 
-Some setups can add a time condition: a recovery key becomes usable only after the coins have not been moved for a long period, or after a fixed date. Opening the wallet does not count: only moving the coins does. Useful for inheritance, but technically demanding, and the heirs must understand how to use it. Details in "Advanced".
+Some setups can add a time condition: a recovery key becomes usable only after the coins have not been moved for a set period (relative timelock), or after a fixed date (absolute timelock). With a period, opening the wallet does not reset it: only moving the coins does. Useful for inheritance, but technically demanding, and the heirs must understand how to use it. Details in "Advanced".
 
 ## When to suggest it
 
@@ -82,7 +82,7 @@ Points to explain:
 
 - **Threshold signature schemes (TSS)** are the main MPC technique used by wallets. Some are published and reviewed, for example FROST (RFC 9591), which standardises threshold Schnorr signing. Key generation is left out of that standard, and its use on Bitcoin needs adaptation. Many threshold ECDSA implementations used in practice, and their piece formats, are specific to one provider.
 - **Key generation matters.** In a true MPC setup, the pieces are generated jointly ("distributed key generation") and the full key never exists. Some products create a full key and then split it: the key existed once, on one device.
-- **Pieces can be refreshed** without changing the address: new pieces replace the old ones and cannot be mixed with them. Old pieces still work together unless every party deletes them, which cannot be checked from outside. On Bitcoin, a Shamir split or a multisig cannot cancel an old share or key without moving the funds; a smart contract multisig can replace an owner in place.
+- **Pieces can be refreshed** without changing the address: new pieces replace the old ones and cannot be mixed with them. Old pieces still work together unless every party deletes them, which cannot be checked from outside. A Shamir split cannot cancel an old share without moving the funds, and neither can a multisig on Bitcoin for an old key; a smart contract multisig can replace an owner in place.
 - **The rule is not visible or enforced on chain.** Nobody can check from the blockchain how many parties are needed, and the parties' software can be changed. Multisig rules are enforced by the blockchain itself.
 - **Implementations are young and complex.** Published research has found serious flaws in several threshold ECDSA implementations, some allowing the full key to be extracted. Ask whether the protocol and the code are published and independently audited.
 - **Not the same as multisignature aggregation** on Bitcoin (MuSig2, BIP327), which combines the keys of several signers into one key where all must sign (n of n), with standard, published rules. Like MPC, it shows one ordinary signature on chain, but each signer keeps their own independent key.

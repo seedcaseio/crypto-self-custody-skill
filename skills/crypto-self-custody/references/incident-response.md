@@ -8,8 +8,8 @@ Examples: typed on a website, photographed, saved unencrypted in a file or note 
 
 1. **Treat it as compromised.** There is no way to know if someone copied it.
 2. **Create a new wallet with a new seed phrase**, on a trusted device. Do not reuse the old seed phrase with a new passphrase as a fix.
-3. **Move all funds to the new wallet**, starting with the largest. Think of every blockchain and every type of asset the old seed phrase controlled, and of positions that are locked (staking) and must be released.
-4. **Back up the new seed phrase properly** before considering the matter closed.
+3. **Write down the new seed phrase before moving anything.** It takes a few minutes, and once the funds are on the new wallet, a device failure without a backup would lose them. Durable copies and a full test can follow once the funds are safe (`backups.md`, `lifecycle.md`).
+4. **Move all funds to the new wallet**, starting with the largest. Think of every blockchain and every type of asset the old seed phrase controlled, and of positions that are locked (staking) and must be released.
 5. If funds have already left, see "Funds stolen" below.
 
 If the seed phrase was in a file, note or photo: deleting it does not remove copies already synced, backed up or indexed (cloud, phone backups, trash, other devices). Move the funds first, then delete. Deletion is never the fix by itself.
@@ -23,6 +23,13 @@ An encrypted digital copy (password manager, encrypted file) is not recommended,
 - Restore the wallet on a new device from the seed phrase (and passphrase, if any).
 - If the device was stolen, its PIN protects it for a while. Move the funds to a new seed phrase by default, especially if the device has no secure element and no passphrase is used: keys can be extracted from such devices with physical access.
 
+## Forgotten device PIN
+
+- **The seed phrase is the way back.** A forgotten PIN is not a loss of funds if the backup is safe: reset the device, or take a new one, and restore from the seed phrase (and the passphrase, if any). Many hardware wallets erase themselves after a few wrong attempts, which is harmless in that case.
+- **Find the backup before trying more codes.** If it is not at hand or not certain, stop guessing.
+- **Without a backup,** the remaining attempts are the only chance: try only codes the user may really have chosen, and stop before the last one to think. The maker cannot reset the PIN or read the keys. On some devices, specialists can extract keys with physical access, but most people offering to "unlock" a device, especially after making contact first, are scammers: look for help only through a trusted path (`inheritance-kit.md`, "Choosing a specialist").
+- **Phone wallet:** the app's PIN or password is not the phone's. If it is forgotten, restoring the seed phrase in a fresh install of the same app, from its official source, usually resets it. Check the app's official documentation first.
+
 ## Doubtful device
 
 The device was bought from a marketplace seller, a reseller the maker does not list, second-hand, or at an unusually low price, or the user has heard of tampered devices from the same source.
@@ -34,11 +41,11 @@ The device was bought from a marketplace seller, a reseller the maker does not l
 ## Seed phrase lost, device still working
 
 - The funds are still accessible, but one failure away from being lost.
-- Do not just write the old seed phrase again from the device if you can avoid it: the lost copy may be in someone's hands. Create a new wallet, move the funds, back up the new seed phrase.
+- Do not just write the old seed phrase again from the device if you can avoid it: the lost copy may be in someone's hands. Create a new wallet, back up its seed phrase, then move the funds.
 
 ## A share is lost or in the wrong hands
 
-- Below the threshold, the remaining shares still work. The secret is not exposed by one share.
+- If the remaining shares still reach the threshold, they still work. A single share, or any number below the threshold, does not expose the secret.
 - But the margin is smaller, and a share in unknown hands brings an attacker closer to the threshold. Consider moving the funds to a new seed phrase and making a new set of shares. Old and new shares cannot be mixed.
 
 ## Restore shows an empty wallet
@@ -56,9 +63,17 @@ Before panicking:
 - Only the holder can try their own likely candidates, offline, with open-source tools, on a trusted device.
 - No one can recover a seed phrase or passphrase from the blockchain.
 - **One missing BIP39 word is a small search:** 2,048 candidates, fewer once the checksum is applied (for the last word of a 12-word seed phrase, about 128 remain). Several candidates are valid, so a known address of the wallet (from an old transaction, an exchange withdrawal record or the wallet map) is needed to tell which one is right, along with the wallet's derivation path or script type and any passphrase. The user runs an established, open-source tool on a trusted offline device; never write or run such a script for them, and never take the remaining words.
-- Anyone offering to recover the missing words, especially if they ask for the remaining ones, is almost certainly running a scam.
+- Anyone asking for the remaining words is running a scam. Anyone else offering to recover them, especially after making contact first or for an upfront fee, almost certainly is.
 - If the original device still works, use it to move the funds to a new wallet, rather than searching.
+- **An old wallet file with a forgotten password:** keep the file and every copy of it. Never upload it to a website or send it to anyone offering to crack it. Only the holder tries their own candidates, offline, with an established open-source tool. If the seed phrase of that wallet is found, the file is no longer needed.
 - Typing the seed phrase on a connected computer exposes it: once access is back, move the funds to a new seed phrase. Even on an offline computer, moving to a new seed phrase afterwards remains the cautious choice for significant amounts (`backups.md`).
+
+## The wallet maker announces a flaw or a data leak
+
+- **Check the news through official channels only:** the maker's website typed by hand, or its official app. Fake "security alerts" by email, message or post are a common phishing pattern, especially right after a real leak. A real alert never asks for the seed phrase.
+- **A security flaw in devices or software:** follow the maker's official instructions, usually an update through the official app. If the maker or independent researchers say that keys or seed phrases may be weak or extractable on the affected devices, create a new seed phrase on a device that is not affected, write it down, then move the funds.
+- **A leak of customer data** (names, emails, postal addresses): the seed phrase is not in such databases, and the funds are not exposed by it. Expect targeted phishing, fake devices or letters sent by post, and in rare cases physical threats. Do not answer messages about it, and review discretion (`threats.md`, "Physical threats").
+- **A wallet or app discontinued:** not an emergency. Check that the backup works with an independent tool, then migrate calmly (`lifecycle.md`).
 
 ## Malicious signature or approval
 
@@ -109,12 +124,12 @@ Stay calm, and do not send more to "test" or to "push" it. What can be done depe
 
 ## Recovery scams
 
-People who lose access are prime targets. "Recovery services", "hackers who can get your funds back", "blockchain investigators" who ask for an upfront fee or for the seed phrase are almost always scams, particularly when they make contact first. Say it plainly.
+People who lose access are prime targets. "Recovery services", "hackers who can get your funds back", "blockchain investigators": any of them who asks for the seed phrase is a scammer, always. Those who ask for an upfront fee are almost always scams too, particularly when they make contact first. Say it plainly.
 
 ## Funds stolen
 
 - Transactions cannot be reversed.
-- Move any remaining funds to a new seed phrase immediately.
+- Move any remaining funds immediately: to a new seed phrase if it may be exposed or the cause is unknown. After a malicious signature alone, an address that never interacted with the site can be enough (see "Malicious signature or approval").
 - Report to the police. If the funds went to an exchange, contact it quickly: regulated exchanges can sometimes freeze funds.
 - Report to the national bodies that handle online fraud. In the United States, for example, the FBI's Internet Crime Complaint Center and the Federal Trade Commission; elsewhere, the police and the financial regulator. When unsure, point the user to the police, who can redirect.
 - Official bodies never charge a fee to recover funds and do not reach out through social media. Scammers impersonate them, including fraud reporting centres. Type their address by hand.

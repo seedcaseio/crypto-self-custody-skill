@@ -8,7 +8,7 @@ Test right after creating or changing a backup, then periodically.
 
 - **Before sending funds**, note the first receiving address of the new wallet.
 - **Restore on a spare device, or reset the device only before any funds are sent**, from the written backup (and the passphrase, if any), and check that the first receiving address is identical. Never reset the only device of a funded wallet to test a backup: if the backup has an error, the funds are lost. Some devices offer a backup check that does not erase them.
-- **Do it offline or on the hardware wallet itself.** Never type the seed phrase into a computer or phone connected to the internet for a test.
+- **Do it on the hardware wallet itself, or on a spare one.** A dedicated offline device is an option for technically confident users (`choosing-a-wallet.md`, "Entering a seed phrase into a device"). Never type the seed phrase into a computer or phone connected to the internet for a test.
 - **For shares**, test reconstruction with several different subsets (for 2 of 3: A+B, A+C, B+C), not only one.
 - **For multisig**, test that the configuration file plus the required keys rebuild the same wallet.
 
@@ -20,7 +20,7 @@ Once a year is a reasonable rhythm. Check that:
 - the guardians are still reachable, willing, and know their role;
 - the wallet map and instruction letter are up to date;
 - the wallet software and the splitting tool are still maintained, or there is a plan if not;
-- the passphrase backup is still where the map says;
+- the passphrase backup is still where the separate note says (`wallet-map.md`);
 - timelocked coins are refreshed well before their deadline;
 - a Lightning node's channel backup has been copied after the last channel change.
 
@@ -32,6 +32,7 @@ Once a year is a reasonable rhythm. Check that:
 - **Birth, marriage, new heirs:** the plan may no longer match the wishes.
 - **Significant change in the amount held:** the right level on the ladder may change (`SKILL.md`).
 - **A wallet or tool is discontinued:** check that backups remain usable with an independent, open-source tool, or migrate.
+- **Shared holdings (a couple, partners, a small company):** decide who can act alone, and what happens if one of them leaves or dies. A multisig with one key each is one option (`multisig.md`); for a company, get professional advice.
 - **Any suspicion of exposure:** see `incident-response.md`.
 
 ## Long absence or travel
@@ -52,7 +53,7 @@ Whatever the choice: test the setup before leaving, and update the wallet map so
 - After a reconstruction done for a real need.
 - When migrating to a different splitting scheme or multisig setup.
 
-Starting over means: new wallet, new seed phrase, move funds, new backups, update the wallet map, then retire the old backups.
+Starting over means: new wallet, new seed phrase, new backups written (and tested before significant amounts), move funds, update the wallet map, then retire the old backups.
 
 ## Informing guardians
 

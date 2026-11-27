@@ -27,7 +27,7 @@ The passphrase is combined with the seed phrase to produce the wallet. Same seed
 - **Back it up, separately from the seed phrase.** Not in the same envelope, not in the same place. Otherwise it adds nothing.
 - **Write it exactly**, with capitals, spaces and special characters as typed.
 - **Choose something long rather than complex.** Several random words, picked by the user themselves (for example with dice and a word list), are easier to write down correctly than a short string of symbols. Never suggest passphrase words: rule 2 of `SKILL.md` applies. Avoid personal information (birthdays, names, addresses).
-- **Note its existence in the wallet map** (`wallet-map.md`), without the passphrase itself: "this wallet uses a passphrase, stored at place B".
+- **Note its existence in the wallet map** (`wallet-map.md`), without the passphrase itself and without where it is kept: that goes in a separate note, or is known only to the professional.
 - **Test it**: after setting it up, check that the expected wallet (with its known first receiving address) opens with the written copy.
 - **Check wallet support.** Most hardware wallets and many software wallets support it, but not all, and not always in the same way.
 

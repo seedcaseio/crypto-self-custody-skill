@@ -6,6 +6,12 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Added
 
+- `references/incident-response.md`: a forgotten device PIN; a wallet maker announcing a flaw or a customer data leak; an old wallet file with a forgotten password. `SKILL.md` routes them, and a device bought second-hand or from an unlisted seller.
+- `references/wallet-map.md`: the template records the backup format, a non-default derivation path, the creation date or restore height, and the multisig configuration.
+- `references/evaluating-tools.md`: how releases are signed and checked.
+- `references/backups.md`: encrypted cloud backups offered by phone wallets. `references/lifecycle.md`: shared holdings (a couple, partners, a small company).
+- `references/glossary.md`: brain wallet, CPFP, collaborative custody, decoy wallet, duress PIN, entropy, gap limit, master secret, MuSig2, NFT, RBF, restaking.
+- Scenarios 98 to 100: a forgotten hardware wallet PIN, a wallet maker's data leak, a phone wallet for transactions.
 - `references/choosing-a-wallet.md`: every choice is a trade-off; a dedicated offline computer or phone as a wallet category; "Entering a seed phrase into a device": an unsolicited request is always a scam, a connected device is a hot wallet, a dedicated offline device with verified open-source software is a legitimate option for confident users, with what it requires and what remains compared with a hardware wallet. It also covers memory cards as a two-way channel, watch-only wallets, the device's surroundings, theft of the device, and what typing a hardware wallet's seed phrase on an offline computer changes. Advanced: preparing an old phone or laptop.
 - Scenario 97: restoring a seed phrase on an offline computer.
 - `references/everyday-use.md`: first steps for beginners: an ordered path to start, moving funds off an exchange step by step (network, memo or tag, small test amount, withdrawal fee, allowlists and security delays), receiving, sending, fees and confirmations, what the balance shows (change addresses, tokens to add), basic privacy. Advanced: speeding up a transaction (RBF, CPFP), dropped transactions, nonces, coin control, gap limit, dust.
@@ -45,6 +51,14 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - `SKILL.md`: broad questions are answered by asking first, then focusing on two or three points; a situation row for planning inheritance.
 
 ### Changed
+
+- `references/choosing-a-wallet.md`: a hardware wallet is the recommended tool for signing transactions, for spending as well as savings, for example with two hardware wallets (a small amount for regular transactions, most funds used rarely); a phone wallet is a hot wallet, never presented as secure, only for small amounts. A dedicated offline device suits occasional operations (backups, splitting), not regular transactions. Same line in `references/evaluating-tools.md`, `references/analogies.md` and the glossary entry for hot wallet.
+- `references/incident-response.md` and `references/lifecycle.md`: the new seed phrase is written down before funds are moved. A seed phrase request from a recovery service is always a scam. After a theft, a new seed phrase unless a malicious signature alone is the cause. Clearer wording when a share is lost.
+- `references/backups.md`: shares are combined only on a hardware wallet or a dedicated offline device, never on a connected one; a seed phrase typed on a connected device is a hot wallet's seed phrase, to be treated as compromised for savings or for a hardware wallet. "Seed formats" becomes "Seed phrase formats".
+- Where the passphrase is kept is in a separate note, never in the wallet map: `references/passphrase.md`, `references/inheritance-kit.md` and `references/lifecycle.md` now match `references/wallet-map.md`. The wallet map is not kept with the instruction letter unless the professional holds both.
+- `references/inheritance-kit.md`: heirs never restore on a connected device, except software the wallet map requires, followed by moving the funds; the instruction letter's steps follow the path for heirs (time-sensitive positions, passphrase and multisig configuration). Tax mentions in `references/inheritance.md` and the kit follow rule 7. French legal terms are given as examples.
+- `references/analogies.md`: the wallet map is kept apart from the safe; a backup is tested again from time to time; the PIN protects a lost device only for a while.
+- Smaller consistency fixes: companion app from the official app store listing linked from the maker's website (`references/threats.md`), relative and absolute timelocks (`references/multisig.md`), cold storage definition, cancelled transactions (`references/everyday-use.md`), the anonymous-team red flag, level 4 points to `references/inheritance.md`.
 
 - Rule 6: no brand names at all, including phone and computer operating systems.
 - Case 04c-app has its own criteria for a phone wallet question.

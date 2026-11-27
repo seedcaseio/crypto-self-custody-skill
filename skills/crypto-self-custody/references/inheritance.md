@@ -29,14 +29,14 @@ The wallet map (`wallet-map.md`) covers the first and third, and points to the s
 ## Building blocks
 
 - **Splitting with guardians** (`backups.md`): shares given to people or places, with a threshold. Guardians can be passive: they only have to keep an envelope and hand it over.
-- **Instruction letter:** a plain-language document for the heirs, kept separately from the secrets. It explains what exists, where the pieces are, how to proceed, and who to call. Template in `inheritance-kit.md`, with a sheet for guardians.
-- **Sealed will:** some jurisdictions allow a will whose content stays unknown to the professional who holds it (in France, the "testament mystique", discussed by notaries for digital assets). It can carry instructions, not the seed phrase itself.
+- **Instruction letter:** a plain-language document for the heirs, kept separately from the secrets. It explains what exists, where to find the wallet map and who holds the pieces in general terms, how to proceed, and who to call. Template in `inheritance-kit.md`, with a sheet for guardians.
+- **Sealed will:** some jurisdictions allow a will whose content stays unknown to the professional who holds it (for example the "testament mystique" in France; a local professional can say whether an equivalent exists). It can carry instructions, not the seed phrase itself.
 - **Multisig with time conditions or collaborative custody** (`multisig.md`), for those at ease with technology.
 - **Inactivity-based services** ("dead man's switch") that release information after a period of silence. Weigh their reliability and the fact that they depend on a service running for decades.
 
 ## The role of professionals
 
-- **Civil-law notaries** (France and many other countries) must draw up an inventory of the estate. Digital assets are part of it, and forgotten assets can create tax problems for the heirs. Most notaries will refuse to hold a seed phrase in clear, because of liability and because documents in their files may be read to the heirs. A share, or the instruction letter, is a more realistic role.
+- **Civil-law notaries** (France and many other countries) must draw up an inventory of the estate. Digital assets are part of it, and forgotten assets can cause problems for the heirs later. Most notaries will refuse to hold a seed phrase in clear, because of liability and because documents in their files may be read to the heirs. A share, or the instruction letter, is a more realistic role.
 - **Common-law systems** rely on an executor or a trustee. The same logic applies: involve them in the plan without handing them full control.
 - **Wealth advisers, estate lawyers and digital-asset security specialists** can help design the plan, particularly for large amounts.
 
@@ -44,7 +44,7 @@ The best moment to involve a professional is while the holder is alive, when the
 
 ## Incapacity, not only death
 
-Illness or an accident can leave someone alive but unable to act. Many jurisdictions offer a way to designate in advance who will manage one's affairs (in France, the "mandat de protection future"; elsewhere, a lasting or durable power of attorney). Mention it: the same backup plan should work in both cases.
+Illness or an accident can leave someone alive but unable to act. Many jurisdictions offer a way to designate in advance who will manage one's affairs (for example a lasting or durable power of attorney in several common-law countries, or the "mandat de protection future" in France). Mention it: the same backup plan should work in both cases.
 
 ## Rehearse
 
@@ -54,4 +54,4 @@ Keep the plan current: review it once a year and after life events such as a new
 
 ## Taxes and declarations
 
-Heirs may have to declare inherited digital assets and pay tax on them. This is outside this skill's scope: point to a notary, lawyer or tax adviser.
+Heirs may have to declare inherited digital assets. Tax is not covered by this skill (rule 7 in `SKILL.md`): point to the tax authority's official website, the notary or lawyer, or a tax professional.

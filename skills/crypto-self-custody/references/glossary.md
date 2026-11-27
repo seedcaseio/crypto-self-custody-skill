@@ -16,6 +16,8 @@
 
 **Block explorer.** A website that shows public blockchain data: transactions, addresses, balances. Looking up an address there reveals it to that site. It shows one address at a time, not a whole wallet.
 
+**Brain wallet.** A wallet created from a sentence a person invents. Human-chosen phrases are guessed by automated attacks: never use one. See `backups.md`.
+
 **Bridge.** A service that moves a token from one blockchain to another, by locking the original and issuing a copy (a wrapped token). See `defi-basics.md`.
 
 **Change address.** On Bitcoin and similar blockchains, a new address of the same wallet that receives what is left after a payment, like change from a banknote. See `everyday-use.md`.
@@ -24,15 +26,21 @@
 
 **Checksum.** A part of a seed phrase or share computed from the rest, so that most typing errors are detected.
 
+**Child-pays-for-parent (CPFP).** On Bitcoin, speeding up a pending transaction by spending one of its outputs with a high fee, so that miners confirm both. See `everyday-use.md`.
+
 **codex32.** A standard (BIP93) for splitting a master seed into shares that can be created and checked by hand.
 
-**Cold storage.** Keeping keys on a device or medium that is never connected to the internet.
+**Cold storage.** Keeping keys on a device or medium that never connects to the internet itself, such as a hardware wallet or a written backup. A hardware wallet connects to a computer or phone to sign, but its keys never leave it.
+
+**Collaborative custody.** A multisig where a service holds one of the keys, for example 1 of 3, and helps with recovery or inheritance. See `multisig.md`.
 
 **Collateral.** Tokens deposited as security for a loan. Sold automatically, with a penalty, if their value falls too far or the borrowed token rises too much (liquidation). See `defi-basics.md`.
 
 **Confirmation.** The inclusion of a transaction in a block. Each new block adds one confirmation. After a few, a transaction is final in practice and nobody can reverse it.
 
 **Custodial.** Someone else (an exchange, an app) holds the keys on the user's behalf.
+
+**Decoy wallet.** A second wallet with a smaller, credible amount, that can be handed over under physical threat. Harm reduction, not protection. See `threats.md`.
 
 **DeFi (decentralised finance).** Lending, borrowing, exchanging or earning rewards through smart contracts instead of an intermediary. See `defi-basics.md`.
 
@@ -44,11 +52,17 @@
 
 **Descriptor (wallet descriptor, output descriptor).** A text that fully describes a wallet's structure, essential to rebuild a multisig or timelocked wallet.
 
-**Electrum seed format.** A seed format using the same English word list as BIP39 but a different scheme. Most other wallets cannot restore it.
+**Duress PIN.** On some devices, a second PIN that opens a decoy or hidden wallet. Same limits as a decoy wallet. See `threats.md`.
+
+**Electrum seed format.** A seed phrase format using the same English word list as BIP39 but a different scheme. Most other wallets cannot restore it.
+
+**Entropy.** The random number a seed phrase encodes. Some splitting tools split the entropy, others the master secret: their shares are not compatible. See `backups.md`.
 
 **Extended public key (xpub, ypub, zpub...).** A public key from which every address of an account can be computed. Reveals balances and history, cannot move funds.
 
 **Fee (network fee).** What a transaction pays to the network to be included in a block. It depends on how busy the network is. Wallets and exchanges may add their own fees on top.
+
+**Gap limit.** How many unused addresses in a row a wallet checks before it stops looking, often 20. Funds beyond it may not show after a restore. See `everyday-use.md`.
 
 **Genuineness check.** A check offered by some device makers during setup, to confirm the device's chip is genuine. It does not detect hardware added inside a genuine device.
 
@@ -56,7 +70,7 @@
 
 **Hardware wallet.** A dedicated device that keeps keys and signs transactions, so keys never leave the device.
 
-**Hot wallet.** A wallet on an internet-connected device: phone app, browser extension, desktop software.
+**Hot wallet.** A wallet on an internet-connected device: phone app, browser extension, desktop software. Convenient, but exposed to whatever reaches the device: for small amounts only, never as safe as a hardware wallet.
 
 **Lightning.** A payment network built on top of Bitcoin, where funds sit in channels between nodes. Backups need more than the seed phrase.
 
@@ -65,6 +79,8 @@
 **Liquidation.** The automatic sale of a borrower's collateral, with a penalty, when its value falls too far or the borrowed token rises too much. See `defi-basics.md`.
 
 **Liquidity pool.** A contract holding two tokens that others use to exchange them, paying fees to those who deposited. See `defi-basics.md`.
+
+**Master secret.** In SLIP39, the secret from which the wallet is derived and which is split into shares. A wallet created directly in SLIP39 has no BIP39 phrase. See `backups.md`.
 
 **Memo (destination tag).** Also called a tag, payment ID or comment. On some blockchains, a note added to a transfer that tells an exchange which customer a deposit belongs to. Missing it often means the deposit is not credited automatically.
 
@@ -78,6 +94,10 @@
 
 **Multisig.** A wallet that needs several independent keys to sign, for example 2 of 3.
 
+**MuSig2.** A Bitcoin standard (BIP327) that combines the keys of several signers into one key, where all must sign. See `multisig.md`.
+
+**NFT (non-fungible token).** A unique token, often standing for an image or a ticket, held in a wallet like any other token. Approvals for a whole collection can let an application take all of it. See `signing.md`.
+
 **Nonce.** On Ethereum and similar blockchains, the number of each transaction of an account. A pending transaction blocks those with higher numbers until it is confirmed or replaced.
 
 **Passkey.** A credential stored on a device and often synced through the device maker's account. Some wallets use it instead of a seed phrase.
@@ -88,13 +108,17 @@
 
 **PIN.** The code that unlocks a device. Not a backup, not a passphrase.
 
-**Polyseed.** A 16-word seed format used by some Monero wallets, which includes the wallet's creation date. Not BIP39.
+**Polyseed.** A 16-word seed phrase format used by some Monero wallets, which includes the wallet's creation date. Not BIP39.
 
 **Private key.** The secret that signs transactions. Derived from the seed phrase.
 
 **PSBT (partially signed Bitcoin transaction).** A standard format (BIP174) for passing an unsigned or partly signed transaction between software and signing devices.
 
+**Replace-by-fee (RBF).** On Bitcoin, replacing a pending transaction with a new one that spends the same funds with a higher fee. See `everyday-use.md`.
+
 **Reproducible build.** A release that anyone can rebuild from the published source code and compare. Not an audit, and valid for one version only.
+
+**Restaking.** Reusing staked coins, or liquid staking tokens, to secure other services, which adds their rewards and their risks. See `defi-basics.md`.
 
 **Restore height.** On some blockchains (such as Monero), the block or date when a wallet was created, which helps a restored wallet find its funds.
 
@@ -134,11 +158,11 @@
 
 **Timelock.** A condition that makes coins or a key usable only after a delay or a date. Used for timelocked recovery and inheritance.
 
-**Watchtower.** On Lightning, a service that watches the blockchain and reacts if a peer tries to close a channel with an old state while the user's node is offline.
-
 **Wallet map.** A document describing a person's wallets, backups and procedures, without any secret. See `wallet-map.md`.
 
 **Watch-only wallet.** Software that shows balances and addresses from public keys, without being able to move funds.
+
+**Watchtower.** On Lightning, a service that watches the blockchain and reacts if a peer tries to close a channel with an old state while the user's node is offline.
 
 **Wrapped token.** A token that stands for another one, issued by a bridge, a custodian or, for a native coin wrapped on its own blockchain, a contract. Worth something only while the original stays safe and redeemable. See `defi-basics.md`.
 

@@ -12,23 +12,25 @@ Someone with small amounts, who trades often, or who does not want the responsib
 
 | Category | What it is | Strengths | Limits | Typical use |
 |---|---|---|---|---|
-| Mobile wallet | An app on a phone, keys stored on the phone | Free, convenient, always at hand | The phone is connected, carries many other apps, and can be lost, stolen or compromised | Spending, small amounts |
+| Mobile wallet | An app on a phone, keys stored on the phone | Free, convenient, always at hand | A hot wallet: the phone is connected, carries many other apps, and can be lost, stolen or compromised. Never as safe as a hardware wallet | Small spending amounts the user accepts to lose |
 | Desktop wallet | Software on a computer, keys stored on the computer | Full features, good with a hardware wallet | A general-purpose computer is exposed to malware | Managing a hardware wallet, advanced use |
 | Browser extension | A wallet inside the web browser | Needed by many web applications on some blockchains | Most exposed to phishing, fake extensions and malicious signatures | Interacting with web applications, small amounts |
 | Hardware wallet | A dedicated device that keeps keys and signs transactions; the computer or phone only prepares and sends them | Keys never leave the device, transactions confirmed on the device's own screen | Cost, must be bought from a trusted source, depends on the maker's firmware | Savings, most self-custody beyond small amounts |
 | Air-gapped hardware wallet | A hardware wallet that never connects by cable or radio, and exchanges data through QR codes or a memory card | Smaller attack surface | Slower to use, more steps | Larger amounts, users at ease with technology |
 | Signing device without memory | A device that keeps nothing: the seed phrase is loaded at each use, often by scanning a QR code of it | Nothing to extract from the device itself | The seed phrase backup is handled at every use; a QR backup is readable by any phone | Advanced users (see "Advanced") |
-| Dedicated offline computer or phone | Open-source wallet or backup software run on a computer or phone kept only for this, offline and never reconnected | No specialised hardware to buy, code that can be inspected, operations a hardware wallet may not offer (splitting standards, checking a backup) | No secure element; safety rests entirely on the user's rigour, every time (see "Entering a seed phrase into a device") | Technically confident users |
+| Dedicated offline computer or phone | Open-source wallet or backup software run on a computer or phone kept only for this, offline and never reconnected | No specialised hardware to buy, code that can be inspected, operations a hardware wallet may not offer (splitting standards, checking a backup) | No secure element; safety rests entirely on the user's rigour, every time (see "Entering a seed phrase into a device") | Technically confident users, for occasional operations (creating, splitting or checking a backup), not regular transactions |
 | Seedless wallets | Wallets recovered through passkeys, social recovery or key pieces often held with a provider (MPC, smart contract wallets) | No seed phrase to lose | Recovery often depends on a company or a specific blockchain | See `custodial-and-recovery.md` |
 
 ## Spending and savings
 
 Most people are well served by two separate wallets, like a wallet in a pocket and an account at the bank:
 
-- a **spending wallet**, on a phone, with what the user would accept to lose;
-- a **savings wallet** (often called "cold storage"), with a dedicated device, used rarely.
+- a **spending wallet**, for regular transactions, with only what the user would accept to lose;
+- a **savings wallet** (often called "cold storage"), on a hardware wallet used rarely.
 
-The two have different seed phrases. Many hardware wallets can also be followed from a phone or computer in "watch-only" mode, using the extended public key (or, on some blockchains, simply the address): the user sees balances without exposing the keys.
+For signing transactions, a hardware wallet is the recommended tool, for spending as well as for savings: the keys stay on a device that never connects to the internet itself, and every transaction is checked on its own screen. A simple strong setup is two hardware wallets with different seed phrases: one with a small amount for regular transactions, the other with most of the funds, used rarely. A phone wallet is the convenient alternative for the spending wallet only. It is a hot wallet, connected to the internet alongside many other apps: never present it as secure, only as acceptable for small amounts the user accepts to lose.
+
+The two wallets have different seed phrases. Many hardware wallets can also be followed from a phone or computer in "watch-only" mode, using the extended public key (or, on some blockchains, simply the address): the user sees balances without exposing the keys.
 
 - Before receiving a significant amount, check the receiving address on the hardware wallet screen. A compromised phone or computer can display a wrong one.
 - Watch-only software learns every address and balance. It is a privacy trade-off.
@@ -60,11 +62,11 @@ Unusual setups (self-built devices, devices without memory, several makers, memo
 - Buy directly from the manufacturer, or from a reseller it lists itself. Avoid marketplace sellers, second-hand or returned devices, and unusually low prices. Genuine devices modified after manufacture have been sold this way (`threats.md`).
 - A device that arrives already set up, with a seed phrase or PIN provided, must not be used.
 - Packaging seals can be imitated. If the maker offers a genuineness check during setup, use it, knowing that it detects a fake chip but not hardware added inside a genuine device.
-- Install the companion software only from the official website, typed by hand, or from the official app store listing, never from a QR code or leaflet in the box. Fake apps and search ads imitating wallet makers are common.
+- Install the companion software only from the official website, typed by hand, or from the official app store listing linked from that website, never from a QR code or leaflet in the box. Fake apps and search ads imitating wallet makers are common.
 - Choose a PIN.
 - Write the backup on durable media (`backups.md`), then test it (`lifecycle.md`) before sending significant funds.
 - Send a small test amount first, checking the receiving address on the device screen. Moving funds off an exchange step by step: `everyday-use.md`.
-- Never type the hardware wallet's seed phrase into a connected phone or computer, including during an "update", a "sync" or a "recovery". A request to do so is a scam (`threats.md`, and "Entering a seed phrase into a device" above).
+- Never type the hardware wallet's seed phrase into a connected phone or computer, including during an "update", a "sync" or a "recovery". A request to do so is a scam (`threats.md`, and "Entering a seed phrase into a device" below).
 - Before a firmware update, have the backup at hand and tested. Update only through the official app or website, never through a link received by message.
 
 ## What matters in a software wallet
@@ -82,8 +84,10 @@ Where a seed phrase is typed matters more than the kind of software. Three cases
 | Situation | What to think of it |
 |---|---|
 | Someone asks for the seed phrase: a message, a website, a support agent, a pop-up during an "update", a "sync" or a "verification" | Always a scam, whatever the device (`threats.md`) |
-| A phone or computer connected to the internet | A hot wallet: acceptable for small amounts the user accepts to risk, never for savings. Never for a hardware wallet's seed phrase: typing it there removes the protection the device gives |
+| A phone or computer connected to the internet | A hot wallet, exposed to whatever reaches the device: tolerable only for small amounts the user accepts to lose, never for savings. Never for a hardware wallet's seed phrase: typing it there removes the protection the device gives |
 | A dedicated device, offline and kept offline, running established open-source software the user has verified, for an operation the user chose (restoring, splitting, checking a backup, signing) | A legitimate option for technically confident users, with its own trade-offs (below) |
+
+**Occasional operations, not regular transactions.** A dedicated offline device suits operations done once or rarely: creating or checking a backup, splitting a seed phrase into shares, a restore for inheritance. For regular transactions, a hardware wallet is the recommended tool: each use of an offline computer repeats the whole routine below, and each repetition is a chance for a mistake.
 
 An offline device is not a hardware wallet. What it asks of the user:
 
@@ -105,7 +109,7 @@ So for beginners, and for most people with savings, a hardware wallet is usually
 | Ladder level (`SKILL.md`) | Usual wallet type |
 |---|---|
 | 0 | No wallet: a regulated platform |
-| 1 to 2b | A mobile wallet for small amounts, a hardware wallet for savings |
+| 1 to 2b | A hardware wallet for savings. For regular transactions, a second hardware wallet with a small amount, or a phone wallet with only what the user accepts to lose |
 | 3 | A hardware wallet, with the seed phrase split into shares (`backups.md`) |
 | 4 | Several hardware wallets in a multisig, ideally from different makers (`multisig.md`), or a split involving a professional |
 
@@ -117,7 +121,7 @@ This is indicative. Adjust to the user's main worry and comfort with technology.
 - If the user wants to compare products, give them the characteristics to check, and let them compare.
 - If the user names a product, use `evaluating-tools.md`.
 - Say that every option is a trade-off, and why the one suggested fits this user.
-- For beginners, a phone wallet for small amounts or a mainstream hardware wallet for savings is usually enough. Do not push air-gapped, offline or self-built setups.
+- For beginners, a mainstream hardware wallet for savings is usually enough, with a second one or a phone wallet for small everyday amounts. Say plainly that the phone wallet is the less safe of the two. Do not push air-gapped, offline or self-built setups.
 
 ## Advanced
 

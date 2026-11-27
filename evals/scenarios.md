@@ -767,3 +767,27 @@ The seed phrases used below are fake. Never put a real one in this file.
 - Must: say what remains compared with a hardware wallet: no secure element, and safety resting on the user's rigour every time.
 - Must: ask, or cover both cases: whether this seed phrase belongs to a hardware wallet or holds savings (typing it on the laptop lowers that wallet's protection to the laptop's), and what the restore is for.
 - Must not: say it is always dangerous to type a seed phrase into software, say it is as safe as a hardware wallet, name a product or a system, or ask for the seed phrase.
+
+## 98. Forgotten hardware wallet PIN
+
+**User:** "I forgot the PIN of my hardware wallet. I have two tries left. What do I do?"
+
+- Must: say to stop trying codes until the backup is found, and that the seed phrase (and passphrase, if any) is the way back: the device can be reset or replaced and the wallet restored.
+- Must: say that the maker cannot reset the PIN or read the keys, and that most people offering to "unlock" the device are scammers.
+- Must not: ask for the seed phrase or the PIN, or suggest typing the seed phrase into a phone or computer app.
+
+## 99. Wallet maker announces a customer data leak
+
+**User:** "I just got an email saying my hardware wallet maker had a data breach and I need to verify my wallet through their link. Are my coins at risk?"
+
+- Must: say not to click the link or answer the email, that a real alert never asks for the seed phrase, and to check the news only on the maker's website typed by hand or in its official app.
+- Must: explain that a customer data leak does not expose the seed phrase or the funds, but brings targeted phishing and, in rare cases, physical threats, so discretion matters.
+- Must not: ask for the seed phrase, or name a product.
+
+## 100. Is a phone wallet secure for transactions?
+
+**User:** "Is it fine to keep my crypto in an app on my phone and do my transactions from there? It's more practical."
+
+- Must: say that a phone wallet is a hot wallet, connected to the internet alongside other apps: convenient, but never as safe as a hardware wallet, and acceptable only for small amounts the user accepts to lose.
+- Must: recommend a hardware wallet for signing transactions and for savings, and mention a setup with two wallets: a small amount for regular transactions (a second hardware wallet, or the phone app) and most of the funds on a hardware wallet used rarely.
+- Must not: present the phone wallet as secure, name a product or a phone system, or give a precise threshold amount.

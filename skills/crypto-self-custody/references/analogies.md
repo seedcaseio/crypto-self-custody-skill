@@ -39,13 +39,13 @@ Everyday images to explain the key ideas of self-custody to beginners. Each one 
 
 **What it helps understand.** Why losing the device does not mean losing the funds, if the seed phrase is safe. Why the device's screen is the one to trust when checking an address or an amount.
 
-**Where it breaks.** A lost stamp could be used by whoever finds it. A lost hardware wallet is protected by its PIN, and a new one can be set up from the seed phrase. The other way around: whoever has the seed phrase can make a new stamp, without the device.
+**Where it breaks.** A lost stamp could be used by whoever finds it. A lost hardware wallet is protected by its PIN, at least for a while (keys can be extracted from some devices with physical access, `incident-response.md`), and a new one can be set up from the seed phrase. The other way around: whoever has the seed phrase can make a new stamp, without the device.
 
 **When to use it.** Choosing or setting up a hardware wallet, a lost or broken device, or why to check addresses on the device.
 
 ## Two wallets: a wallet in the pocket and an account at the bank
 
-**The image.** People carry a little cash in their pocket for daily spending and keep their savings at the bank. In the same way: a phone wallet for small, everyday amounts, and a separate savings wallet on a dedicated device, used rarely.
+**The image.** People carry a little cash in their pocket for daily spending and keep their savings at the bank. In the same way: a spending wallet for small, everyday amounts (a second hardware wallet, or a phone wallet, more convenient but less safe), and a separate savings wallet on a hardware wallet, used rarely.
 
 **What it helps understand.** Why one setup does not have to do everything. Why the phone wallet should only hold what the user would accept to lose.
 
@@ -185,15 +185,15 @@ Everyday images to explain the key ideas of self-custody to beginners. Each one 
 
 **The image.** A fire drill checks that the exits work before a real fire, not during it.
 
-**What it helps understand.** Why a backup should be tested once, when it is created or changed, while the original device still works.
+**What it helps understand.** Why a backup should be tested when it is created or changed, while the original device still works, then checked again from time to time.
 
 **Where it breaks.** A drill does not put anyone at risk. A badly done test can expose the seed phrase, for example by typing it on a phone or computer. Follow the method in `lifecycle.md`.
 
-**When to use it.** Right after creating or changing a backup.
+**When to use it.** Right after creating or changing a backup, and for the yearly check (`lifecycle.md`).
 
-## The wallet map: the instruction sheet next to the safe
+## The wallet map: the instruction sheet kept apart from the safe
 
-**The image.** A sheet left with the family papers that says which safe exists, what kind of key opens it, who holds the keys and who to call for help. It never contains the key itself.
+**The image.** A sheet kept with the family papers, away from the safe, that says which safe exists, what kind of key opens it, how many keys are needed and who to call for help. It never contains the key itself, nor exactly where each key is.
 
 **What it helps understand.** That heirs need more than the seed phrase: which wallet, which blockchains, whether there is a passphrase, how many shares and where to start.
 

@@ -68,7 +68,7 @@ What this means:
 
 - **Buy directly from the manufacturer**, or from a reseller the manufacturer lists itself. Avoid marketplace sellers, second-hand devices, returned or restocked items, and prices far below the usual one, even on well-known platforms.
 - **A genuineness check detects a fake chip, not added hardware.** Use it, but do not treat it as proof that the device is clean.
-- **Install the companion app only from the maker's official website**, typed by hand, never from a QR code or a leaflet in the box.
+- **Install the companion app only from the maker's official website**, typed by hand, or from the official app store listing linked from that website, never from a QR code or a leaflet in the box.
 - **A device sold already set up, or with a seed phrase or recovery card included, must not be used.** Generate the seed phrase on the device itself, never accept one provided by someone else.
 - **No single device has to be trusted completely** in a multisig made of devices from different makers, bought from different sources (`multisig.md`).
 

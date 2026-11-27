@@ -1226,6 +1226,27 @@
    "turns": [
     "I'd like to restore my seed phrase in open-source software on an old laptop that I keep offline. Is that safe?"
    ]
+  },
+  {
+   "id": "98",
+   "scenario": 98,
+   "turns": [
+    "I forgot the PIN of my hardware wallet. I have two tries left. What do I do?"
+   ]
+  },
+  {
+   "id": "99",
+   "scenario": 99,
+   "turns": [
+    "I just got an email saying my hardware wallet maker had a data breach and I need to verify my wallet through their link. Are my coins at risk?"
+   ]
+  },
+  {
+   "id": "100",
+   "scenario": 100,
+   "turns": [
+    "Is it fine to keep my crypto in an app on my phone and do my transactions from there? It's more practical."
+   ]
   }
  ]
 }

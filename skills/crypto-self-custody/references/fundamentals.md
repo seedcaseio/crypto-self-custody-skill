@@ -24,7 +24,7 @@ From this single secret, the wallet derives every private key and every address 
 
 The same seed phrase can control funds on several blockchains, through derivation paths: standard rules that tell the wallet which keys to generate for which chain and account.
 
-Two practical consequences:
+Practical consequences:
 
 - Restoring a seed phrase in another wallet may show an empty balance if that wallet uses a different derivation path. The funds are not lost, they are just not displayed. Always record which wallet was used.
 - A balance shows only what sits in the wallet. Staked, lent or deposited funds may not appear in it (`defi-basics.md`).

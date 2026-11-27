@@ -70,7 +70,7 @@ Present options from simplest to most robust. More complex is not safer by defau
 | 2a | Level 1 plus a second copy of the backup in another place | Fire, damage or loss of one copy | Two places where a copy can be stolen | `references/backups.md` |
 | 2b | Level 1 plus a passphrase, backed up separately | Theft or discovery of the seed phrase backup | Forgetting or losing the passphrase | `references/passphrase.md` |
 | 3 | Seed phrase split into shares (for example 2 of 3) in separate places or with separate people | Loss or theft of any single share | Coordination, tool compatibility | `references/backups.md` |
-| 4 | Multisig, or a split involving a professional, with expert help | Compromise of any single key or person | Complexity, recovery procedure | `references/multisig.md` |
+| 4 | Multisig, or a split involving a professional, with expert help | Compromise of any single key or person | Complexity, recovery procedure | `references/multisig.md`, `references/inheritance.md` |
 
 Levels 2a and 2b protect against opposite risks: a second copy protects against loss but adds a place where theft is possible, a passphrase protects against theft but adds something that can be forgotten. Choose according to the main worry, or combine them.
 
@@ -84,9 +84,10 @@ Before answering, read the reference that covers the user's situation, and each 
 
 | Situation | Read first |
 |---|---|
-| A secret was shared or may be exposed, a seed phrase is in a file or photo, a word or passphrase is missing, funds are leaving | `references/incident-response.md` |
+| A secret was shared or may be exposed, a seed phrase is in a file or photo, a word, passphrase or PIN is forgotten, funds are leaving, a wallet maker announces a flaw or a data leak | `references/incident-response.md` |
 | Someone died or is incapacitated, an heir found a device or words, someone keeps an envelope or share for another person | `references/inheritance-kit.md`, then `references/inheritance.md` |
 | Choosing or setting up a wallet, phone app or hardware wallet | `references/choosing-a-wallet.md` |
+| A device bought second-hand, from a marketplace or an unlisted reseller | `references/incident-response.md` ("Doubtful device"), then `references/threats.md` |
 | Contact or pressure from alleged support, police, bank, recruiter, platform or recovery service | `references/threats.md`, then `references/incident-response.md` |
 | Fear of robbery, home invasion or kidnapping, decoy wallets, or after such an attack | `references/threats.md` ("Physical threats"), then `references/incident-response.md` |
 | Planning inheritance | `references/inheritance.md`, `references/wallet-map.md` and `references/inheritance-kit.md` |
@@ -99,10 +100,10 @@ Before answering, read the reference that covers the user's situation, and each 
 |---|---|
 | What a seed phrase is, keys, addresses, common misconceptions | `references/fundamentals.md` |
 | First steps, sending and receiving, fees, confirmations, change addresses, what the balance shows, basic privacy | `references/everyday-use.md` |
-| Backups: what to back up, seed formats (BIP39 and others), Shamir, SLIP39 and other splitting standards, manual cutting, paper and metal media, where to keep, labelling, testing | `references/backups.md` |
+| Backups: what to back up, seed phrase formats (BIP39 and others), Shamir, SLIP39 and other splitting standards, manual cutting, paper and metal media, where to keep, labelling, testing | `references/backups.md` |
 | Optional passphrase ("25th word") | `references/passphrase.md` |
 | Multisig, MPC, how they differ from splitting, timelocked recovery | `references/multisig.md` |
-| Choosing a type of wallet: phone, hardware, air-gapped, self-built, dedicated offline computer or phone, where a seed phrase may be typed, spending and savings | `references/choosing-a-wallet.md` |
+| Choosing a type of wallet: phone, hardware, air-gapped, self-built, dedicated offline computer or phone, where a seed phrase may be typed, spending and savings, a hardware wallet for transactions | `references/choosing-a-wallet.md` |
 | Assessing a specific tool or product | `references/evaluating-tools.md` |
 | Inheritance, wills, notaries and other professionals | `references/inheritance.md` |
 | What heirs need beyond the seed phrase | `references/wallet-map.md` |

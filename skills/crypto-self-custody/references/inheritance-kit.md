@@ -37,7 +37,9 @@ To: [heirs, executor or professional, in general terms]
 3. What not to do
    - Do not give or show any word, piece of a backup or code to
      anyone, in person, by phone, by message or online.
-   - Do not type any words into a phone or a computer.
+   - Do not type any words into a phone or a computer, unless the
+     wallet map says specific software is needed; then only with the
+     trusted helper.
    - Do not post about these assets on social media or forums.
    - Do not rush. The assets stay where they are while you organise.
    - Do not try to guess a device PIN: devices may erase themselves.
@@ -47,20 +49,27 @@ To: [heirs, executor or professional, in general terms]
 4. How the backup is organised
    - The backup is: [single backup / split into N shares, M needed /
      multisig].
-   - Where each piece is, and whether anything else is needed, is
-     written in the wallet map, or known to [professional].
+   - Where each piece is, in general terms, and whether anything else
+     is needed, is in the wallet map. Exact places, and where the
+     passphrase is if there is one, are known to [professional] or in
+     a separate note.
 
 5. How to proceed
    Suggested steps:
    a. Gather this letter, the wallet map and the professional's advice.
       Ask the professional who is entitled to act before gathering
       anything.
-   b. Get a new device of the type listed in the wallet map, bought
+   b. Check first, with the professional, anything the wallet map
+      lists as time-sensitive (loans, staking, Lightning, timelocks).
+   c. Get a new device of the type listed in the wallet map, bought
       directly from its manufacturer.
-   c. Collect the backup or enough shares, following the wallet map.
-   d. Restore on the new device, and check that the first address
+   d. Collect the backup or enough shares, following the wallet map,
+      and, if the map says they exist, the multisig configuration and
+      the passphrase (its location is in a separate note or with the
+      professional).
+   e. Restore on the new device, and check that the first address
       matches the one in the wallet map.
-   e. Move the assets to new wallets of the heirs, as agreed for the
+   f. Move the assets to new wallets of the heirs, as agreed for the
       estate, then retire the old backups.
 
 6. Platforms
@@ -151,9 +160,9 @@ For someone who has lost a relative and is dealing with their crypto. Go gently:
 - Follow the instruction letter. If there is none, a trusted person comfortable with technology, or a reputable specialist found through the professional, can help. Never someone who made contact first.
 - Restore with at least two people present. The helper never takes papers or devices away, never photographs them and keeps no copy.
 - Never send a share or backup by post, courier or photo, including to heirs abroad. Carry it in person, or restore where the pieces are.
-- Restore on a new device bought directly from its manufacturer, never on a phone or computer, unless the wallet map says otherwise (some Lightning or non-BIP39 wallets need specific software).
+- Restore on a new device bought directly from its manufacturer, never on a phone or computer connected to the internet. If the wallet map says specific software is needed (some Lightning or non-BIP39 wallets), follow it with the trusted helper, preferably on a dedicated offline device if the software allows it (`choosing-a-wallet.md`). If a connected device is unavoidable, move the funds promptly to the heirs' new wallets, already created and backed up: a seed phrase typed on a connected device is exposed.
 - Check that the restored wallet matches the wallet map (first address, or balance seen by the professional).
-- For shares, gather enough of them as the letter describes. For a multisig, the configuration (descriptor) is also needed (`multisig.md`). For a passphrase, the letter or the map should say where it is. Type it on the device itself, exactly as written: an empty wallet usually means a missing or mistyped passphrase.
+- For shares, gather enough of them as the letter describes. For a multisig, the configuration (descriptor) is also needed (`multisig.md`). For a passphrase, the map says whether one exists, and a separate note or the professional says where it is. Type it on the device itself, exactly as written: an empty wallet usually means a missing or mistyped passphrase.
 - If something does not match, see `incident-response.md` ("Restore shows an empty wallet").
 
 ### Finally, settle
@@ -161,7 +170,7 @@ For someone who has lost a relative and is dealing with their crypto. Go gently:
 - Move the assets to new wallets of the heirs, each with their own new seed phrase, as agreed for the estate. Do not share out the deceased's seed phrase or shares among heirs.
 - An heir who does not want to manage a seed phrase can choose a regulated platform (level 0 in `SKILL.md`).
 - Before retiring the old backups, check every blockchain and account listed in the wallet map. Then retire them.
-- Declarations and taxes: with the notary, lawyer or tax adviser. Outside this skill's scope.
+- Declarations and taxes are not covered by this skill: check the tax authority's official website, or ask the notary, a lawyer or a tax professional.
 
 ### If the holder is alive but cannot act
 

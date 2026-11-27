@@ -6,7 +6,7 @@ Contents:
 
 1. What to back up
 2. Never digital
-3. Seed formats
+3. Seed phrase formats
 4. Splitting a seed phrase
 5. Splitting standards
 6. Physical media
@@ -27,17 +27,19 @@ The seed phrase is the main secret, but it is often not enough on its own. A com
 | Which wallet created it, and which blockchains | No | A restore in another wallet may show zero (`fundamentals.md`) |
 | Multisig configuration (descriptor) | No, but private | Without it, enough keys may still not rebuild the wallet (`multisig.md`) |
 | For some blockchains, the wallet's creation date or "restore height" | No | Speeds up or allows a correct restore |
-| For Lightning, the channel backup file kept by the wallet | Private | The seed phrase alone may not recover funds in channels (`lightning.md`) |
+| For Lightning, the channel backup file kept by the wallet | No, but private | The seed phrase alone may not recover funds in channels (`lightning.md`) |
 
 Secrets go on durable physical media, separated as described below. The non-secret items go in the wallet map (`wallet-map.md`).
 
 ## 2. Never digital
 
-Do not keep a seed phrase as a photo, a screenshot, a text file, a note in an app, an email, a message, or in cloud storage. Phones and computers sync, back up and get compromised. A seed phrase that has been stored unencrypted on, or typed into, a connected device should be considered exposed: at best it is a hot wallet's seed phrase, never for savings. Encrypted copies are discussed below. Where a seed phrase may be typed is covered in `choosing-a-wallet.md`, "Entering a seed phrase into a device". Even a dedicated offline environment that never reconnects (see "Advanced") carries some risk, so moving the funds to a new seed phrase afterwards remains the cautious choice for significant amounts.
+Do not keep a seed phrase as a photo, a screenshot, a text file, a note in an app, an email, a message, or in cloud storage. Phones and computers sync, back up and get compromised. A seed phrase that has been stored unencrypted on, or typed into, a connected device is exposed to whatever reaches that device. For a phone or computer wallet, that is simply how a hot wallet works: acceptable only for small amounts the user accepts to lose. For savings, or for a hardware wallet's seed phrase, treat it as compromised and move the funds (`incident-response.md`). Encrypted copies are discussed below. Where a seed phrase may be typed is covered in `choosing-a-wallet.md`, "Entering a seed phrase into a device". Even a dedicated offline environment that never reconnects (see "Advanced") carries some risk, so moving the funds to a new seed phrase afterwards remains the cautious choice for significant amounts.
 
 Encrypted digital copies (in a password manager or an encrypted file) are debated among specialists. Do not present them as a primary backup. If the user raises it, explain the trade-off: convenient, but one more place where the secret exists, protected only by software and a password.
 
-## 3. Seed formats
+Some phone wallets offer an encrypted backup to the phone maker's cloud account. It can suit a small spending wallet, but recovery then depends on that account and its password or device, and it does not replace a written backup. Savings belong on a hardware wallet (`choosing-a-wallet.md`).
+
+## 3. Seed phrase formats
 
 Most wallets use BIP39, but not all. The same number of words does not mean the same standard. Knowing which format a backup uses is part of the backup.
 
@@ -90,7 +92,7 @@ What Shamir does not do:
 
 When shares are combined, the full seed phrase exists again in one place. That moment is the weakest point of the whole system.
 
-- Combine on a trusted device, offline if possible, never on a website.
+- Combine on the hardware wallet that supports the standard, or on a dedicated offline device (`choosing-a-wallet.md`, "Entering a seed phrase into a device"). Never on a phone or computer connected to the internet, never on a website.
 - After reconstruction for a real need (inheritance, lost device), consider moving the funds to a new wallet and making a new set of shares.
 
 ### Splitting and other approaches
