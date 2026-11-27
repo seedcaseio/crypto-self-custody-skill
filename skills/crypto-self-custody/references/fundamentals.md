@@ -32,7 +32,7 @@ Practical consequences:
 
 ## What a wallet can hold
 
-Several kinds of assets are recorded on blockchains. The same keys control them, but they do not behave the same way. This is about custody only, never about their value or whether to hold them (rule 8 in `SKILL.md`).
+Several kinds of assets are recorded on blockchains. In a self-custody wallet, the same keys, and so the same seed phrase, control all of them: guarding the seed phrase protects them all, and losing it loses them all. But they do not behave the same way. This is about custody only, never about their value or whether to hold them (rule 8 in `SKILL.md`).
 
 | Type | What it is | What it changes for custody |
 |---|---|---|

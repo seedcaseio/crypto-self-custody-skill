@@ -78,7 +78,7 @@ If a device came from an unofficial source, see `incident-response.md`, section 
 
 Home invasions and kidnappings targeting crypto holders have been reported in several countries.
 
-There is no single answer: say so to the user. Start from their situation, offer a few options with their limits, and let them choose.
+There is no single answer: say so to the user in those terms, early in the reply. Start from their situation, offer a few options with their limits, and let them choose.
 
 - **Discretion first.** Do not tell people how much you hold. Do not show it on social media. Do not wear or display crypto branding that signals wealth. Ask close family to be discreet too, including children and partners who post online.
 - **No labelled backups.** Nothing that says "Bitcoin" on a box, an envelope or a safe.

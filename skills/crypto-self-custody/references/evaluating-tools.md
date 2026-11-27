@@ -37,6 +37,6 @@ Any of these should be stated clearly to the user:
 ## How to answer
 
 - Go through the questions that are relevant, briefly.
-- Separate what is documented from what you are unsure of.
+- For each point, say whether it is documented (for example in the maker's published documentation or an independent audit) or uncertain or unknown to you. A single caveat at the end is not enough. Suggest checking each claim in the official documentation, reached from the maker's website typed by hand.
 - Never present a single product as the answer. If the user wants a choice, describe the criteria and let them compare.
 - Never state that two tools are compatible unless their documentation says so.

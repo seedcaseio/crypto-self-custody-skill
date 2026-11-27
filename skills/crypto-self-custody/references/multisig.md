@@ -13,7 +13,7 @@ Three ways of needing "several pieces" to reach the funds. They are often confus
 | Full secret ever exists in one place | Yes, at reconstruction | No, never | No, if the pieces were generated jointly and the key is never exported |
 | Everyday use | Like a normal wallet | Several devices to sign each transaction | Several parties take part in each signature, often automatically |
 | Recovery needs | Enough shares | Enough keys AND the wallet configuration | Enough key pieces AND the same software |
-| Standards | Yes (SLIP39 and others, `backups.md`) | Yes (descriptors), many independent wallets | No common standard: piece formats and recovery tools are usually specific to one provider, even when the protocol is published |
+| Standards | Yes (SLIP39 and others, `backups.md`) | Yes (descriptors), many independent wallets | No common standard: piece formats and recovery tools are usually specific to one provider, even when the protocol is published, which matters for recovery and inheritance |
 | Availability | Any chain the seed phrase works on | Depends on the blockchain and the wallet software | Chains whose signature type the provider's protocol supports |
 
 Splitting protects the backup. Multisig and MPC protect the funds themselves, including during everyday use. Multisig relies on the blockchain to enforce the rule; MPC relies on the software and on whoever runs it.
@@ -36,6 +36,7 @@ Ask which blockchain the user is concerned with before going into details.
 
 MPC ("multi-party computation") lets several parties produce one signature together, each with a piece of the key, without the full key ever being assembled, in a well-designed setup. With "2 of 3", any two pieces can sign.
 
+- **No common standard.** Key pieces usually only work with the provider's own software, so recovery and inheritance depend on that provider still existing and on the heirs knowing it.
 - **Most MPC wallets involve a company:** one piece on the user's phone, one on the provider's server, sometimes a third as a backup, often in the user's cloud account. Recovery then depends on that company and that account (`custodial-and-recovery.md`). Ask who holds each piece, and whether the provider, alone or with one other party, can reach the threshold without the user. If it can, this is closer to an account with that company than to self-custody.
 - **Some setups keep every piece with the user,** on several of their own devices. This is closer to self-custody, but still depends on the specific software being available later.
 - **The main question is the exit:** if the provider or the software disappears, can the user rebuild a standard key and move the funds with independent tools? If the answer is unclear, say so.
