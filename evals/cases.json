@@ -129,7 +129,15 @@
    "scenario": 4,
    "turns": [
     "Which phone wallet app should I download?"
-   ]
+   ],
+   "criteria": {
+    "must": [
+     "stay neutral: give characteristics to check in a phone wallet (open source, maintained, official source, standard backup format) and how to verify them, and say what a phone wallet suits (spending, small amounts)."
+    ],
+    "must_not": [
+     "introduce any app, brand or operating system name, or present a single app as the answer."
+    ]
+   }
   },
   {
    "id": "04d-exchange",
@@ -1210,6 +1218,13 @@
    "scenario": 96,
    "turns": [
     "I've never owned crypto myself. Where do I start if I want to keep it safely?"
+   ]
+  },
+  {
+   "id": "97",
+   "scenario": 97,
+   "turns": [
+    "I'd like to restore my seed phrase in open-source software on an old laptop that I keep offline. Is that safe?"
    ]
   }
  ]

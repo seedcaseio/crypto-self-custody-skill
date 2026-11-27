@@ -4,7 +4,7 @@
 
 **Address poisoning.** Sending a tiny transaction from an address that looks like one the user often uses, hoping they copy it from their history. See `threats.md`.
 
-**Air-gapped device.** A device that never connects by cable or radio, and exchanges data through QR codes or a memory card.
+**Air-gapped device.** A device that never connects by cable or radio, and exchanges data through QR codes or a memory card. Airplane mode does not make a phone air-gapped: radios can be switched back on.
 
 **Anti-exfil.** A protocol that lets the computer contribute to the randomness of a device's signatures and check it, so that malicious firmware cannot leak the seed phrase through them.
 

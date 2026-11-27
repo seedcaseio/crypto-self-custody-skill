@@ -6,6 +6,8 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Added
 
+- `references/choosing-a-wallet.md`: every choice is a trade-off; a dedicated offline computer or phone as a wallet category; "Entering a seed phrase into a device": an unsolicited request is always a scam, a connected device is a hot wallet, a dedicated offline device with verified open-source software is a legitimate option for confident users, with what it requires and what remains compared with a hardware wallet. It also covers memory cards as a two-way channel, watch-only wallets, the device's surroundings, theft of the device, and what typing a hardware wallet's seed phrase on an offline computer changes. Advanced: preparing an old phone or laptop.
+- Scenario 97: restoring a seed phrase on an offline computer.
 - `references/everyday-use.md`: first steps for beginners: an ordered path to start, moving funds off an exchange step by step (network, memo or tag, small test amount, withdrawal fee, allowlists and security delays), receiving, sending, fees and confirmations, what the balance shows (change addresses, tokens to add), basic privacy. Advanced: speeding up a transaction (RBF, CPFP), dropped transactions, nonces, coin control, gap limit, dust.
 - `references/incident-response.md`: a transaction pending for a long time (a dropped transaction is not cancelled; an exchange withdrawal still processing), funds sent on the wrong network or to a wrong address, a received token that does not appear, a withdrawal refused or delayed by a platform. "Restore shows an empty wallet" points to the gap limit.
 - `references/glossary.md`: block explorer, change address, confirmation, fee, memo (destination tag), mempool, nonce. `references/analogies.md`: change address as paying with a banknote. `SKILL.md` routes first steps and these incidents; `references/choosing-a-wallet.md` points to the exchange withdrawal steps.
@@ -44,6 +46,9 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Changed
 
+- Rule 6: no brand names at all, including phone and computer operating systems.
+- Case 04c-app has its own criteria for a phone wallet question.
+- Typing a seed phrase into software is no longer forbidden outright: the warnings target connected devices, hardware wallet seed phrases and unsolicited requests (`choosing-a-wallet.md`, `threats.md`, `incident-response.md`, `backups.md`, `analogies.md`). Fake wallet apps asking for the seed phrase on a "restore" screen are still phishing. The glossary notes that airplane mode does not make a phone air-gapped.
 - Opening notice: the order is strict (at most one short sentence, then the notice, then the rest), with an example for urgent situations. Evaluation runs showed a second sentence often came before the notice.
 - `SKILL.md` description rewritten within the length limit: now also covers staking, DeFi, stablecoins, MPC, fear of robbery or kidnapping and decoy wallets.
 - Scope: explaining DeFi uses and stablecoins and what they change for custody is in scope; saying whether to use them, comparing returns or naming a DeFi protocol, platform or stablecoin yourself is not (`AGENTS.md`, rule 8 in `SKILL.md`). `SKILL.md` routes DeFi questions to `references/defi-basics.md`; `references/wallet-map.md` lists locked positions and tokens depending on an issuer or a bridge; `references/analogies.md` notes that an issuer can freeze most stablecoins even in self-custody.

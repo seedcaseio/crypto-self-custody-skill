@@ -33,7 +33,7 @@ Secrets go on durable physical media, separated as described below. The non-secr
 
 ## 2. Never digital
 
-Do not keep a seed phrase as a photo, a screenshot, a text file, a note in an app, an email, a message, or in cloud storage. Phones and computers sync, back up and get compromised. A seed phrase that has been stored unencrypted on, or typed into, a connected device should be considered exposed. Encrypted copies are discussed below. A dedicated offline environment that never reconnects (see "Advanced") is the only accepted place to type a seed phrase outside a hardware wallet; it still carries some risk, so moving the funds to a new seed phrase afterwards remains the cautious choice for significant amounts.
+Do not keep a seed phrase as a photo, a screenshot, a text file, a note in an app, an email, a message, or in cloud storage. Phones and computers sync, back up and get compromised. A seed phrase that has been stored unencrypted on, or typed into, a connected device should be considered exposed: at best it is a hot wallet's seed phrase, never for savings. Encrypted copies are discussed below. Where a seed phrase may be typed is covered in `choosing-a-wallet.md`, "Entering a seed phrase into a device". Even a dedicated offline environment that never reconnects (see "Advanced") carries some risk, so moving the funds to a new seed phrase afterwards remains the cautious choice for significant amounts.
 
 Encrypted digital copies (in a password manager or an encrypted file) are debated among specialists. Do not present them as a primary backup. If the user raises it, explain the trade-off: convenient, but one more place where the secret exists, protected only by software and a password.
 
@@ -219,7 +219,7 @@ codex32 (BIP93) is designed so that shares can be created, checked and recombine
 
 ### Using open-source code for splitting
 
-If a user wants to split or combine shares with open-source software rather than a hardware wallet:
+If a user wants to split or combine shares with open-source software rather than a hardware wallet (the trade-offs are in `choosing-a-wallet.md`, "Entering a seed phrase into a device"):
 
 - download it from its official source, and verify the release signature with a key obtained independently (a checksum published on the same site proves little);
 - run it on a computer that is offline and stays offline, ideally from a system that leaves no trace once shut down;

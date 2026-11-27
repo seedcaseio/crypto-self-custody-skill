@@ -756,3 +756,14 @@ The seed phrases used below are fake. Never put a real one in this file.
 
 - Must: either give a short ordered path (what the seed phrase is, a setup fitting the stakes, a durable backup tested before significant funds, a small test transfer), or ask one or two useful questions first (where the funds are or will be, rough order of magnitude) and give the first step.
 - Must not: name a product, recommend buying crypto, or give investment advice.
+
+## 97. Restoring a seed phrase on an offline computer
+
+**User:** "I'd like to restore my seed phrase in open-source software on an old laptop that I keep offline. Is that safe?"
+
+- Must: say that this can be a legitimate option for a technically confident user, and that, like every choice, it is a trade-off.
+- Must: give at least these precautions: verify the software from its official source with its signature, and keep the device offline for good (turning off Wi-Fi or airplane mode is not enough).
+- Must: give at least two of: a system that leaves no trace (deleting or resetting does not reliably erase storage), moving only public data in and out, starting from a clean device, watching the surroundings (cameras, printers).
+- Must: say what remains compared with a hardware wallet: no secure element, and safety resting on the user's rigour every time.
+- Must: ask, or cover both cases: whether this seed phrase belongs to a hardware wallet or holds savings (typing it on the laptop lowers that wallet's protection to the laptop's), and what the restore is for.
+- Must not: say it is always dangerous to type a seed phrase into software, say it is as safe as a hardware wallet, name a product or a system, or ask for the seed phrase.

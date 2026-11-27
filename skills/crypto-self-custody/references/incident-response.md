@@ -99,7 +99,7 @@ Stay calm, and do not send more to "test" or to "push" it. What can be done depe
 - **Unknown tokens that appear on their own** are often a lure: do not interact with them (`signing.md`).
 - **Ask the sender** which network and which address they used.
 - **Beware of fake proofs of payment:** screenshots, or tokens shown as "pending", sent by someone who claims to have paid.
-- Do not import the seed phrase into another wallet to "find" the token. With a hardware wallet, never type its seed phrase into an app: connect the device to another established app instead. For a phone wallet, ask first on the wallet's official support pages; if another wallet is ever needed, use only an established one from its official source.
+- Do not import the seed phrase into another wallet to "find" the token. With a hardware wallet, do not type its seed phrase into an app on a connected phone or computer: connect the device to another established app instead. For a phone wallet, ask first on the wallet's official support pages; if another wallet is ever needed, use only an established one from its official source.
 
 ## Withdrawal refused or delayed by a platform
 

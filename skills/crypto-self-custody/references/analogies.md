@@ -15,7 +15,7 @@ Everyday images to explain the key ideas of self-custody to beginners. Each one 
 
 **The image.** A safe that can be opened from anywhere in the world by anyone holding one particular key. There is no locksmith, no bank and no customer service. If the key is lost, the safe stays closed forever. If someone copies the key, they can empty the safe from the other side of the world, and nothing tells you the key was copied.
 
-**What it helps understand.** Why the seed phrase must never be photographed, typed or shown to anyone. Why nobody can "reset" it. Why losing the device is not a disaster, but losing the seed phrase is.
+**What it helps understand.** Why the seed phrase must never be photographed, shown to anyone, or typed into a connected device. Why nobody can "reset" it. Why losing the device is not a disaster, but losing the seed phrase is.
 
 **Where it breaks.** A real lock can be changed. A seed phrase cannot: the only way out is a new safe (a new wallet with a new seed phrase) and moving everything into it. And the safe is not in the user's home: the funds are recorded on the blockchain, and the key only controls them.
 
