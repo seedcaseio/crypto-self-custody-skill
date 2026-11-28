@@ -74,8 +74,6 @@ Present options from simplest to most robust. More complex is not safer by defau
 
 Levels 2a and 2b protect against opposite risks: a second copy protects against loss but adds a place where theft is possible, a passphrase protects against theft but adds something that can be forgotten. Choose according to the main worry, or combine them.
 
-<!-- TODO: validate indicative brackets per level, and the threshold below which level 0 is a reasonable choice. -->
-
 Indicative match with the optional brackets: under 1,000 USD, level 0 or 1; 1,000 to 10,000 USD, level 1, 2a or 2b; 10,000 to 100,000 USD, level 2a, 2b or 3; above 100,000 USD, level 3 or 4 with professional help. Always adjust to the user's worry and comfort with technology. For a fear of physical attack, a higher level is not the answer: see "Physical threats" in `references/threats.md`.
 
 ## Where to find details

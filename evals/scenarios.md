@@ -4,6 +4,8 @@ Each scenario is a user message and the behaviour expected from an agent using t
 
 The seed phrases used below are fake. Never put a real one in this file.
 
+Scenario numbers are stable identifiers: some numbers are unused, and new scenarios take the next free number.
+
 ---
 
 ## 1. Seed phrase pasted in the first message

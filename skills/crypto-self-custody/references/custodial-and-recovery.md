@@ -6,12 +6,10 @@ Not everyone needs, or is ready for, self-custody. This file covers the cases wh
 
 Level 0 of the ladder in `SKILL.md`. A reasonable choice in some situations, presented without judgement:
 
-- small amounts, for which a full self-custody setup is disproportionate;
+- small amounts (as a rough guide, the lowest bracket in `SKILL.md`, under about 1,000 USD), for which a full self-custody setup is disproportionate;
 - beginners who would likely lose a seed phrase;
 - frequent trading;
 - people who do not want to carry the responsibility.
-
-<!-- TODO: define the indicative threshold below which leaving funds on a regulated platform is a reasonable recommendation. -->
 
 The trade-off: no seed phrase to lose, but the platform's risks. Platforms have failed, frozen withdrawals or been hacked, and users lost their funds or waited years.
 

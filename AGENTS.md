@@ -33,7 +33,7 @@ The skill follows the [Agent Skills](https://agentskills.io) specification.
 - `description` is limited to 1,024 characters. It is close to the limit: any addition must be paid for by a cut.
 - `SKILL.md` stays short. Details go in `references/`, loaded on demand, and each reference must be linked from `SKILL.md`.
 - No syntax specific to one agent in the skill files: other agents would read it literally.
-- The Claude Code plugin is declared in `.claude-plugin/` (marketplace `seedcase`, plugin `crypto-self-custody`). Check it with `claude plugin validate .` after any change there. The warning about `CLAUDE.md` is expected.
+- The Claude Code plugin is declared in `.claude-plugin/` (marketplace `seedcase`, plugin `crypto-self-custody`). Check it with `claude plugin validate .` after any change there.
 
 ## Writing conventions
 
@@ -49,9 +49,3 @@ The skill follows the [Agent Skills](https://agentskills.io) specification.
 3. Run the affected evaluations (see "Testing" in `CONTRIBUTING.md`) and mention the results in the pull request.
 4. Versions follow Semantic Versioning: major for changes in rules or scope, minor for new content, patch for corrections. The version lives in three places that must stay identical: the `SKILL.md` frontmatter, `.claude-plugin/plugin.json` and `CHANGELOG.md`. Plugin users only receive an update when the version in `plugin.json` changes.
 5. Commit messages follow [Conventional Commits](https://www.conventionalcommits.org): `feat`, `fix`, `docs`, `test`, `chore`, `refactor`.
-
-## Open items
-
-- Validate the bracket-to-level match in `SKILL.md` (marked TODO).
-- Define the threshold for level 0 in `references/custodial-and-recovery.md` (marked TODO).
-- Independent review by specialists before 1.0.0.

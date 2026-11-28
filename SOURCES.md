@@ -34,8 +34,8 @@ No commercial product, brand or service is listed here as a recommendation. Publ
 
 | Authority | Named in | Last checked |
 |---|---|---|
-| FBI Internet Crime Complaint Center (IC3), https://www.ic3.gov | `references/incident-response.md` | 2026-11-03 |
-| US Federal Trade Commission, https://reportfraud.ftc.gov | `references/incident-response.md` | 2026-11-03 |
+| FBI Internet Crime Complaint Center (IC3), https://www.ic3.gov | `references/incident-response.md` | 2026-11-28 |
+| US Federal Trade Commission, https://reportfraud.ftc.gov | `references/incident-response.md` | 2026-11-28 |
 | MiCA regulation (EU) 2023/1114 and the ESMA register of crypto-asset service providers | `references/threats.md`, `references/custodial-and-recovery.md` | 2026-11-03 |
 | Transfer of funds regulation (EU) 2023/1113 (checks on personal wallets) | `references/threats.md` | 2026-11-06 |
 

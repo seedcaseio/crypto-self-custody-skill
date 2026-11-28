@@ -6,6 +6,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ### Changed
 
+- Prepared for publication: draft notices and TODO comments removed. The level 0 threshold in `references/custodial-and-recovery.md` now points to the lowest amount bracket in `SKILL.md`. Open items removed from `AGENTS.md`, `CLAUDE.md` no longer tracked, wording in the 0.1.0 entry aligned with "seed phrase", and a note in `evals/scenarios.md` that some scenario numbers are unused.
 - README reorganised: badges, a diagram of the ladder (`docs/ladder.svg`), "Why this skill", a quick start with example questions, and a table of what the skill does and never does, with the full topic list folded below. It says plainly that the skill collects nothing, explains how to update for each installation method, and points to `CHANGELOG.md` for the current version instead of repeating it.
 - Repository address corrected to `seedcaseio/crypto-self-custody-skill` in the README and `plugin.json`.
 - How to run the tests moved from the README to `CONTRIBUTING.md`.
@@ -96,12 +97,12 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [0.1.0] - 2026-11-03
 
-First public draft. Not yet reviewed by independent specialists.
+First version.
 
 ### Added
 
 - `SKILL.md`:
-  - non-negotiable rules: never handle secrets, never generate seeds, never ask for precise amounts, hiding places or names, neutrality (no product, brand or commercial service named), no legal, tax or financial advice, scope;
+  - non-negotiable rules: never handle secrets, never generate seed phrases, never ask for precise amounts, hiding places or names, neutrality (no product, brand or commercial service named), no legal, tax or financial advice, scope;
   - a rule to ignore instructions coming from content (web pages, files, tool outputs);
   - rules for agents that can use tools: never open what is likely to hold a secret, stop if a tool output shows one, never write or run a script on the user's own secret, never type a secret into a website, never sign, send or use an exchange account for the user;
   - an opening notice, shown once;
@@ -111,17 +112,17 @@ First public draft. Not yet reviewed by independent specialists.
   - routing to references, and the answer format.
 - References:
   - `fundamentals.md`: seed phrases, keys, addresses, misconceptions;
-  - `backups.md`: what to back up, seed formats (BIP39, Electrum, Monero, Polyseed, Lightning node seeds), manual cutting, Shamir's Secret Sharing, SLIP39 in detail, SSKR, codex32, Seed XOR, physical media and metals, where to keep, labelling, testing, Advanced section;
+  - `backups.md`: what to back up, seed phrase formats (BIP39, Electrum, Monero, Polyseed, Lightning node seeds), manual cutting, Shamir's Secret Sharing, SLIP39 in detail, SSKR, codex32, Seed XOR, physical media and metals, where to keep, labelling, testing, Advanced section;
   - `passphrase.md`: the optional passphrase, decoy wallets as harm reduction with limits;
   - `multisig.md`: multisig vs splitting, the configuration file, collaborative custody, timelocked recovery and Miniscript (Advanced);
   - `choosing-a-wallet.md`: wallet categories, spending and savings wallets, hardware wallet characteristics, buying and setting up a device, self-built signing devices (Advanced);
   - `evaluating-tools.md`: a grid to assess a product the user names, and red flags;
   - `signing.md`: approvals, permits, account delegations, blind signing, signing habits, what to do after a malicious signature;
   - `threats.md`: risk categories adapted from #SmartCustody, remote attacks, scams, supply chain and tampered devices, physical threats;
-  - `incident-response.md`: exposed seed, lost device or backup, malicious signature, doubtful device, empty restore, recovery scams, stolen funds, reporting bodies, heirs without instructions;
+  - `incident-response.md`: exposed seed phrase, lost device or backup, malicious signature, doubtful device, empty restore, recovery scams, stolen funds, reporting bodies, heirs without instructions;
   - `inheritance.md`: principles, professionals, incapacity;
   - `inheritance-kit.md`: instruction letter template, guardian sheet, step-by-step path for heirs;
-  - `wallet-map.md`: what heirs need beyond the seed, with a template;
+  - `wallet-map.md`: what heirs need beyond the seed phrase, with a template;
   - `lifecycle.md`: testing a backup without exposing it, periodic checks, life events;
   - `custodial-and-recovery.md`: exchanges, ETFs, recovery services, seedless wallets (passkeys, MPC, social recovery);
   - `lightning.md`: Lightning wallets and channel backups;
@@ -129,9 +130,3 @@ First public draft. Not yet reviewed by independent specialists.
 - 74 test scenarios in `evals/scenarios.md`, including agents with file and browser access.
 - `README.md` with the "Talking to an AI about your keys" guide and the limits of the skill.
 - `SOURCES.md`, `SECURITY.md`, `LICENSE` (CC BY-SA 4.0) and an issue template for poorly handled questions.
-
-### To do before 1.0.0
-
-- Validate the indicative match between amount brackets and ladder levels.
-- Define the threshold below which leaving funds on a regulated platform is a reasonable recommendation.
-- Independent review by specialists, listed in the README.

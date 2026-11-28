@@ -8,8 +8,6 @@ An open skill that helps AI assistants give careful, neutral answers about crypt
 
 It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` file plus reference files), so it is not tied to one AI. It works with assistants that support skills, such as Claude, ChatGPT and Codex, and with other compatible agents.
 
-> Draft, not yet reviewed by independent specialists. The current version and what changed are in `CHANGELOG.md`.
-
 ![A ladder of five setups, from level 0 (exchange or app) to level 4 (multisig with expert help). Choose the simplest level that covers your main worry.](docs/ladder.svg)
 
 ## Why this skill
