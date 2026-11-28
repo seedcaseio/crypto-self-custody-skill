@@ -4,6 +4,12 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+## [0.2.5] - 2026-11-28
+
+### Changed
+
+- Plugin manifest declares its icon (`.claude-plugin/icon.png`) for the plugin directory.
+
 ## [0.2.4] - 2026-11-28
 
 ### Changed

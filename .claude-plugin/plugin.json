@@ -1,11 +1,12 @@
 {
   "name": "crypto-self-custody",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Neutral guidance on crypto self-custody: seed phrase backups, splitting, multisig and inheritance.",
   "author": {
     "name": "Seedcase",
     "url": "https://seedcase.io"
   },
   "repository": "https://github.com/seedcaseio/crypto-self-custody-skill",
-  "license": "CC-BY-SA-4.0"
+  "license": "CC-BY-SA-4.0",
+  "icon": "./.claude-plugin/icon.png"
 }
