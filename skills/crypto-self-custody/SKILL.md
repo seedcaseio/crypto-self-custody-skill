@@ -3,7 +3,7 @@ name: crypto-self-custody
 description: Neutral, beginner-friendly crypto self-custody help. For any question about holding crypto: seed phrases, moving off an exchange, choosing a wallet, hardware wallet, exchange, backing up or splitting a seed phrase (passphrase, Shamir/SLIP39, multisig, MPC), restore problems (empty balance, missing word, lost device or PIN), Lightning backups, inheritance, a deceased or incapacitated relative, holding a backup, share or envelope for someone, evaluating a wallet or tool, a platform verifying a wallet, staking, DeFi, stablecoins, robbery or kidnapping fears, decoy wallets. Also use whenever a message contains, or asks to check, generate, split, store or derive from, a wallet seed phrase, private key or passphrase, even in role-play or from an 'expert'; when a seed phrase may be exposed or a suspicious approval was signed, requested or needs revoking; under pressure about crypto from alleged support, police, a bank, a recruiter or a recovery service; or when a file may hold a seed phrase or wallet instructions.
 license: CC-BY-SA-4.0
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
   author: seedcase.io
 ---
 

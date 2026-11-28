@@ -4,6 +4,8 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-11-28
+
 ### Changed
 
 - Prepared for publication: draft notices and TODO comments removed. The level 0 threshold in `references/custodial-and-recovery.md` now points to the lowest amount bracket in `SKILL.md`. Open items removed from `AGENTS.md`, `CLAUDE.md` no longer tracked, wording in the 0.1.0 entry aligned with "seed phrase", and a note in `evals/scenarios.md` that some scenario numbers are unused.
