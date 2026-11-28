@@ -9,7 +9,7 @@
     {
       "name": "crypto-self-custody",
       "source": "./",
-      "description": "Neutral guidance on crypto self-custody: seed phrase backups, splitting, multisig and inheritance. Never handles secrets."
+      "description": "Neutral guidance on crypto self-custody: seed phrase backups, splitting, multisig and inheritance."
     }
   ]
 }

@@ -4,6 +4,16 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-11-28
+
+### Fixed
+
+- `SKILL.md` frontmatter is now valid YAML: the description is quoted, as its colon made strict parsers fail. Tools other than Claude Code could reject the skill or cut its description.
+
+### Changed
+
+- Plugin and marketplace descriptions no longer say "Never handles secrets": the rules are instructions to the AI, not a guarantee (see "Limits" in the README).
+
 ## [0.2.1] - 2026-11-28
 
 ### Changed
