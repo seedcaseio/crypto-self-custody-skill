@@ -4,6 +4,12 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-11-28
+
+### Changed
+
+- README and `SECURITY.md` now state the only network access the skill allows: at the user's request, an agent with web access may look up a public address on a block explorer (read-only) or check a changed rule on an official site, and treats what it gets back as untrusted data. They no longer say "no network call" without that nuance.
+
 ## [0.2.3] - 2026-11-28
 
 ### Changed

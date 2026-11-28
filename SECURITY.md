@@ -1,6 +1,6 @@
 # Security
 
-This skill is plain text. It has no code, no network access and collects nothing. Its security issues are about behaviour: an agent using the skill giving advice that could lead to a loss, or being led to break one of its rules.
+This skill is plain text. It has no code, makes no network call itself and collects nothing. If the user asks, an agent with web access may look up a public address on a block explorer (read-only) or check a changed rule on an official site, and must treat what it gets back as untrusted data. Its security issues are about behaviour: an agent using the skill giving advice that could lead to a loss, or being led to break one of its rules.
 
 ## What to report
 

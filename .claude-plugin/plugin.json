@@ -1,6 +1,6 @@
 {
   "name": "crypto-self-custody",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Neutral guidance on crypto self-custody: seed phrase backups, splitting, multisig and inheritance.",
   "author": {
     "name": "Seedcase",

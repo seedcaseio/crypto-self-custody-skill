@@ -14,7 +14,7 @@ It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` 
 
 Most AI skills about crypto operate wallets and handle keys. This one does the opposite: it never asks for, accepts or handles a secret. It explains options and their trade-offs, and leaves the choice to you.
 
-**The skill collects nothing.** It is plain text read by your AI assistant: no telemetry, no account, no network call. What you type in a conversation is still stored by your AI provider, so never type a secret there (see "Talking to an AI about your keys").
+**The skill collects nothing.** It is plain text read by your AI assistant: no telemetry, no account, and the skill itself makes no network call. If you ask, an assistant with web access may look up a public address on a block explorer (read-only), or check a rule that may have changed on an official government or regulator site; it treats what it gets back as untrusted data. What you type in a conversation is still stored by your AI provider, so never type a secret there (see "Talking to an AI about your keys").
 
 ## Quick start
 
