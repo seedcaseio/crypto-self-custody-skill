@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "crypto-self-custody",
-      "source": "./",
+      "source": "./plugins/crypto-self-custody",
       "description": "Neutral guidance on crypto self-custody: seed phrase backups, splitting, multisig and inheritance."
     }
   ]

@@ -4,6 +4,19 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-28
+
+### Changed
+
+- The plugin moved to its own folder, `plugins/crypto-self-custody/`, so that only the skill, a short README, the license and the icon are shipped to users and submitted to the plugin directory. Tests, contributor files and the README diagram stay at the root and are no longer installed with the plugin.
+- The skill folder is now `plugins/crypto-self-custody/skills/crypto-self-custody/`. Plugin and Skills CLI installs are unchanged; for a manual copy or an uploaded zip, use the new path (README, "Installation").
+- The marketplace manifest points to the new folder. Paths updated in the README, `AGENTS.md` and the test runner.
+
+### Added
+
+- A short README and a copy of the license in the plugin folder.
+- A notice at the old `skills/crypto-self-custody/` path pointing to the new one, to be removed in a later version.
+
 ## [0.2.5] - 2026-11-28
 
 ### Changed

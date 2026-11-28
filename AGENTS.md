@@ -4,7 +4,7 @@ Rules for anyone changing this repository, people and AI agents alike. Read them
 
 ## What this repository is
 
-A public, neutral AI skill about crypto self-custody, published by seedcase.io. The skill itself is the `skills/crypto-self-custody/` folder. Everything else (README, CHANGELOG, SOURCES, SECURITY, evals, `.claude-plugin/`) is for humans and maintenance and is not loaded by agents that use the skill.
+A public, neutral AI skill about crypto self-custody, published by seedcase.io. The skill itself is the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder. Everything else (README, CHANGELOG, SOURCES, SECURITY, evals, `.claude-plugin/`) is for humans and maintenance and is not loaded by agents that use the skill.
 
 All repository content is in English.
 
@@ -33,7 +33,7 @@ The skill follows the [Agent Skills](https://agentskills.io) specification.
 - `description` is limited to 1,024 characters. It is close to the limit: any addition must be paid for by a cut.
 - `SKILL.md` stays short. Details go in `references/`, loaded on demand, and each reference must be linked from `SKILL.md`.
 - No syntax specific to one agent in the skill files: other agents would read it literally.
-- The Claude Code plugin is declared in `.claude-plugin/` (marketplace `seedcase`, plugin `crypto-self-custody`). Check it with `claude plugin validate .` after any change there.
+- The Claude Code plugin is the `plugins/crypto-self-custody/` folder (plugin `crypto-self-custody`), listed by the root `.claude-plugin/marketplace.json` (marketplace `seedcase`). Only that folder is shipped to users and submitted to the plugin directory: keep it to the skill, its short README, LICENSE and icon, with no scripts, no SVG and no other images, and no image file names in backticks in its text files. Check it with `claude plugin validate plugins/crypto-self-custody` and `claude plugin validate .` after any change.
 
 ## Writing conventions
 
@@ -47,5 +47,5 @@ The skill follows the [Agent Skills](https://agentskills.io) specification.
 1. Every change updates `CHANGELOG.md`, under `[Unreleased]`.
 2. When behaviour changes, add or update a scenario in `evals/scenarios.md` and the matching cases in `evals/cases.json`.
 3. Run the affected evaluations (see "Testing" in `CONTRIBUTING.md`) and mention the results in the pull request.
-4. Versions follow Semantic Versioning: major for changes in rules or scope, minor for new content, patch for corrections. The version lives in three places that must stay identical: the `SKILL.md` frontmatter, `.claude-plugin/plugin.json` and `CHANGELOG.md`. Plugin users only receive an update when the version in `plugin.json` changes.
+4. Versions follow Semantic Versioning: major for changes in rules or scope, minor for new content, patch for corrections. The version lives in three places that must stay identical: the `SKILL.md` frontmatter, `plugins/crypto-self-custody/.claude-plugin/plugin.json` and `CHANGELOG.md`. Plugin users only receive an update when the version in `plugin.json` changes.
 5. Commit messages follow [Conventional Commits](https://www.conventionalcommits.org): `feat`, `fix`, `docs`, `test`, `chore`, `refactor`.

@@ -103,7 +103,7 @@ A conversation with an AI is stored on the provider's servers. Something typed t
 
 ## Installation
 
-The skill is the `skills/crypto-self-custody/` folder. It works the same way in every assistant that supports Agent Skills. Choose the method that fits yours.
+The skill is the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder. It works the same way in every assistant that supports Agent Skills. Choose the method that fits yours.
 
 **Claude Code plugin**, the simplest, with easy updates. Inside Claude Code:
 
@@ -118,7 +118,7 @@ The skill is the `skills/crypto-self-custody/` folder. It works the same way in 
 npx skills add seedcaseio/crypto-self-custody-skill
 ```
 
-**Manual copy.** Copy the `skills/crypto-self-custody/` folder to your assistant's skills directory. Examples:
+**Manual copy.** Copy the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder to your assistant's skills directory. Examples:
 
 | Assistant | User skills directory |
 |---|---|
@@ -126,7 +126,7 @@ npx skills add seedcaseio/crypto-self-custody-skill
 | Claude Code | `~/.claude/skills/crypto-self-custody/` |
 | Other agents | See their documentation on Agent Skills |
 
-**Apps with a skills settings page**, such as the ChatGPT desktop app or claude.ai: add the skill from their skills settings. Where an upload is asked for, zip the `skills/crypto-self-custody/` folder itself, not the whole repository. Check the app's documentation, as the steps differ between apps and plans.
+**Apps with a skills settings page**, such as the ChatGPT desktop app or claude.ai: add the skill from their skills settings. Where an upload is asked for, zip the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder itself, not the whole repository. Check the app's documentation, as the steps differ between apps and plans.
 
 ## Updating
 
