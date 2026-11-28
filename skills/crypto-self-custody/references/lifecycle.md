@@ -7,7 +7,7 @@ A backup is not set up once and forgotten. Lives change, people move, devices an
 Test right after creating or changing a backup, then periodically.
 
 - **Before sending funds**, note the first receiving address of the new wallet.
-- **Restore on a spare device, or reset the device only before any funds are sent**, from the written backup (and the passphrase, if any), and check that the first receiving address is identical. Never reset the only device of a funded wallet to test a backup: if the backup has an error, the funds are lost. Some devices offer a backup check that does not erase them.
+- **Restore on a spare device, or reset the device only before any funds are sent**, from the written backup (and the passphrase, if any), and check that the first receiving address is identical. Afterwards, reset the spare device, or protect it like the main one: it now holds the keys. Never reset the only device of a funded wallet to test a backup: if the backup has an error, the funds are lost. Some devices offer a backup check that does not erase them.
 - **Do it on the hardware wallet itself, or on a spare one.** A dedicated offline device is an option for technically confident users (`choosing-a-wallet.md`, "Entering a seed phrase into a device"). Never type the seed phrase into a computer or phone connected to the internet for a test.
 - **For shares**, test reconstruction with several different subsets (for 2 of 3: A+B, A+C, B+C), not only one.
 - **For multisig**, test that the configuration file plus the required keys rebuild the same wallet.
@@ -28,7 +28,7 @@ Once a year is a reasonable rhythm. Check that:
 
 - **Moving house:** backups at the old address, guardians farther away.
 - **Separation or divorce:** a former partner may hold a share or know where backups are.
-- **A guardian dies, falls out with the holder, or moves far away:** replace their share. Depending on the threshold and the risk, make a new set.
+- **A guardian dies, falls out with the holder, or moves far away:** their share stays valid, and old and new shares cannot be mixed. If it may be lost or misused, make a new set and, depending on the threshold and the risk, move the funds to a new seed phrase first.
 - **Birth, marriage, new heirs:** the plan may no longer match the wishes.
 - **Significant change in the amount held:** the right level on the ladder may change (`SKILL.md`).
 - **A wallet or tool is discontinued:** check that backups remain usable with an independent, open-source tool, or migrate.

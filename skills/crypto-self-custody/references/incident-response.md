@@ -21,7 +21,7 @@ An encrypted digital copy (password manager, encrypted file) is not recommended,
 ## Device lost, broken or stolen, seed phrase safe
 
 - Restore the wallet on a new device from the seed phrase (and passphrase, if any).
-- If the device was stolen, its PIN protects it for a while. Move the funds to a new seed phrase by default, especially if the device has no secure element and no passphrase is used: keys can be extracted from such devices with physical access.
+- If the device was stolen, its PIN protects it for a while. Move the funds to a new seed phrase by default, written down before anything is moved, especially if the device has no secure element and no passphrase is used: keys can be extracted from such devices with physical access.
 
 ## Forgotten device PIN
 
@@ -35,7 +35,7 @@ An encrypted digital copy (password manager, encrypted file) is not recommended,
 The device was bought from a marketplace seller, a reseller the maker does not list, second-hand, or at an unusually low price, or the user has heard of tampered devices from the same source.
 
 - **Not set up yet:** do not set it up. Contact the manufacturer through its official website.
-- **Already set up and funded:** treat the seed phrase as possibly captured. Buy a new device directly from the manufacturer, create a new seed phrase on it, and move the funds. Do not reuse the old seed phrase on the new device.
+- **Already set up and funded:** treat the seed phrase as possibly captured. Buy a new device directly from the manufacturer, create a new seed phrase on it, write it down, then move the funds. Do not reuse the old seed phrase on the new device.
 - A passphrase typed on the suspect device does not help: the device could capture it too.
 
 ## Seed phrase lost, device still working
@@ -46,7 +46,7 @@ The device was bought from a marketplace seller, a reseller the maker does not l
 ## A share is lost or in the wrong hands
 
 - If the remaining shares still reach the threshold, they still work. A single share, or any number below the threshold, does not expose the secret.
-- But the margin is smaller, and a share in unknown hands brings an attacker closer to the threshold. Consider moving the funds to a new seed phrase and making a new set of shares. Old and new shares cannot be mixed.
+- But the margin is smaller, and a share in unknown hands brings an attacker closer to the threshold. Consider making a new seed phrase, writing it down, moving the funds to it and making a new set of shares. Old and new shares cannot be mixed.
 
 ## Restore shows an empty wallet
 
@@ -80,9 +80,9 @@ Before panicking:
 The user signed something on a website or application, and tokens disappeared or may disappear. See `signing.md` for background.
 
 1. **Stop interacting** with the site or application.
-2. **Move the remaining assets to an address that never interacted with the site**: a wallet the user already keeps safe, or a new one. Some signatures cannot be seen until they are used (off-chain permits), and a malicious delegation is not shown by most approval-checking tools and is hard to remove, so treat the old address as compromised.
+2. **Move the remaining assets to an address that never interacted with the site**: a wallet the user already keeps safe, or a new one. Some signatures cannot be seen until they are used (off-chain permits), and a malicious delegation is not shown by most approval-checking tools and can only be cleared by a new authorization signed with the key, often raced by automated scripts, so treat the old address as compromised.
 3. **Use a new seed phrase if there is any doubt** that the seed phrase or key was typed, imported or shown anywhere (see "The seed phrase may have been exposed"). Approvals, permits and delegations are tied to one address, not to the seed phrase, so a malicious signature alone does not expose the seed phrase.
-4. **If moving everything takes time**, revoke the visible approvals in the meantime, with a checking tool reached through a trusted path. Check each revocation on the device.
+4. **If moving everything takes time**, revoke the visible approvals in the meantime, with a checking tool reached through a trusted path. Check each revocation on the device. This does not help against an active malicious delegation: moving the assets comes first.
 5. **Fees and automated theft.** Moving tokens needs the blockchain's fee token in the old account. If the seed phrase may be exposed, or a malicious delegation is active, fee tokens sent to it can be taken instantly by automated scripts. Do not keep topping it up. Look for help only through official channels, never from people who make contact first.
 6. Keep records, report, and beware of recovery offers (below).
 
@@ -140,7 +140,7 @@ People who lose access are prime targets. "Recovery services", "hackers who can 
 
 - **Safety first.** Get to safety and get medical help if needed. Funds come second.
 - **Report to the police** as soon as possible.
-- **Treat everything revealed as compromised:** the decoy, any seed phrase the attacker saw, photographed or took, any passphrase given, and devices taken or handled. Move the funds from every wallet whose seed phrase, device or passphrase was revealed, including a savings wallet protected only by a passphrase on a seed phrase or device the attacker had. Use a new wallet with a new seed phrase, created on a new device bought directly from the manufacturer.
+- **Treat everything revealed as compromised:** the decoy, any seed phrase the attacker saw, photographed or took, any passphrase given, and devices taken or handled. Move the funds from every wallet whose seed phrase, device or passphrase was revealed, including a savings wallet protected only by a passphrase on a seed phrase or device the attacker had. Use a new wallet with a new seed phrase, created on a new device bought directly from the manufacturer, and write the new seed phrase down before moving anything.
 - **If a phone or computer was taken or unlocked,** secure the accounts it gave access to (exchanges, email, password manager, two-factor apps) from another device.
 - **Assume the attackers may come back** or share what they learnt. Review where backups are kept, and who knows about them.
 - Follow "Funds stolen" above for records and reporting, and beware of recovery offers.

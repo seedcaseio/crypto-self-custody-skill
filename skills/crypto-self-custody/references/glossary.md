@@ -34,7 +34,7 @@
 
 **Cold storage.** Keeping keys on a device or medium that never connects to the internet itself, such as a hardware wallet or a written backup. A hardware wallet connects to a computer or phone to sign, but its keys never leave it.
 
-**Collaborative custody.** A multisig where a service holds one of the keys, for example 1 of 3, and helps with recovery or inheritance. See `multisig.md`.
+**Collaborative custody.** A multisig where a service holds one of the keys, for example one key of a 2 of 3 with the user holding the other two, and helps with recovery or inheritance. See `multisig.md`.
 
 **Collateral.** Tokens deposited as security for a loan. Sold automatically, with a penalty, if their value falls too far or the borrowed token rises too much (liquidation). See `defi-basics.md`.
 
@@ -148,7 +148,7 @@
 
 **Social recovery.** A way to recover a smart contract wallet with the approval of designated guardians.
 
-**SSKR.** A standard for sharded secret key recovery from the Blockchain Commons community, with shares as byte words or QR codes.
+**SSKR.** A standard for sharded secret key recovery published by an open-source community, with shares as byte words or QR codes.
 
 **Stablecoin.** A token designed to keep a fixed value, usually one US dollar or one euro, most often backed by reserves held by an issuer that can freeze tokens. See `defi-basics.md`.
 

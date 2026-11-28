@@ -6,7 +6,7 @@
 
 An open skill that helps AI assistants give careful, neutral answers about crypto self-custody: whether to hold your own keys at all, and how to back up, protect, split and pass on a wallet's seed phrase.
 
-It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` file plus reference files), so it is not tied to one AI. It works with assistants that support skills, such as Claude, ChatGPT and Codex, and with other compatible agents.
+It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` file plus reference files), supported by AI assistants such as Claude, ChatGPT or Codex, and by other compatible agents.
 
 ![A ladder of five setups, from level 0 (exchange or app) to level 4 (multisig with expert help). Choose the simplest level that covers your main worry.](docs/ladder.svg)
 
@@ -18,13 +18,14 @@ Most AI skills about crypto operate wallets and handle keys. This one does the o
 
 ## Quick start
 
-With the Skills CLI, which installs it for many agents at once:
+The simplest way is to install it as a plugin, which also makes updates easy. In Claude Code, type these two commands:
 
 ```
-npx skills add seedcaseio/crypto-self-custody-skill
+/plugin marketplace add seedcaseio/crypto-self-custody-skill
+/plugin install crypto-self-custody@seedcase
 ```
 
-Other methods for each assistant are in "Installation". Then ask, for example:
+For other assistants, see "Installation". Then ask, for example:
 
 > I keep my crypto on an exchange. Should I move it to my own wallet?
 
@@ -104,6 +105,13 @@ A conversation with an AI is stored on the provider's servers. Something typed t
 
 The skill is the `skills/crypto-self-custody/` folder. It works the same way in every assistant that supports Agent Skills. Choose the method that fits yours.
 
+**Claude Code plugin**, the simplest, with easy updates. Inside Claude Code:
+
+```
+/plugin marketplace add seedcaseio/crypto-self-custody-skill
+/plugin install crypto-self-custody@seedcase
+```
+
 **Skills CLI**, for most coding agents (Claude Code, Codex, Cursor and others):
 
 ```
@@ -120,19 +128,12 @@ npx skills add seedcaseio/crypto-self-custody-skill
 
 **Apps with a skills settings page**, such as the ChatGPT desktop app or claude.ai: add the skill from their skills settings. Where an upload is asked for, zip the `skills/crypto-self-custody/` folder itself, not the whole repository. Check the app's documentation, as the steps differ between apps and plans.
 
-**Claude Code plugin.** Inside Claude Code, the skill can also be installed as a plugin, which makes updates easier:
-
-```
-/plugin marketplace add seedcaseio/crypto-self-custody-skill
-/plugin install crypto-self-custody@seedcase
-```
-
 ## Updating
 
 Corrections can change the advice the skill gives, so keep it up to date. Since the skill collects nothing, there is no way to notify you of a new version: watch the repository's releases on GitHub, or check `CHANGELOG.md` from time to time.
 
-- **Skills CLI:** run the `add` command again.
 - **Claude Code plugin:** run `/plugin marketplace update seedcase`, or enable automatic updates for this marketplace.
+- **Skills CLI:** run the `add` command again.
 - **Manual copy or uploaded zip:** replace the folder, or upload the new zip, in the same way as the first time.
 
 ## Limits

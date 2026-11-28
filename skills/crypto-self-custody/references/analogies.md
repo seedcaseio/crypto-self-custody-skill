@@ -99,11 +99,11 @@ Everyday images to explain the key ideas of self-custody to beginners. Each one 
 
 ## Splitting a seed phrase: a safe that opens with two keys out of three
 
-**The image.** A safe that opens with any two of three keys, given to three different people or places. One key alone opens nothing, and losing one key does not lock the safe. But it must be replaced quickly: one more loss and the safe stays closed.
+**The image.** A safe that opens with any two of three keys, given to three different people or places. One key alone opens nothing, and losing one key does not lock the safe. But it must be dealt with quickly: one more loss and the safe stays closed.
 
 **What it helps understand.** The idea of a threshold: no single person can act alone, and the loss of one share is tolerated.
 
-**Where it breaks.** With splitting standards (such as SLIP39), a single share reveals nothing about the seed phrase. Cutting the words into pieces by hand is different: each piece reveals part of the seed phrase, and every piece is needed. Shares also only work with tools that support the same format (see `backups.md`). And two holders together can reach the threshold, which matters when choosing who holds what.
+**Where it breaks.** With splitting standards (such as SLIP39), a single share reveals nothing about the secret itself. Cutting the words into pieces by hand is different: each piece reveals part of the seed phrase, and every piece is needed. Shares also only work with tools that support the same format (see `backups.md`). And two holders together can reach the threshold, which matters when choosing who holds what.
 
 **When to use it.** Inheritance with several heirs, or "should I cut my seed phrase into pieces?".
 

@@ -7,10 +7,11 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 ### Changed
 
 - Prepared for publication: draft notices and TODO comments removed. The level 0 threshold in `references/custodial-and-recovery.md` now points to the lowest amount bracket in `SKILL.md`. Open items removed from `AGENTS.md`, `CLAUDE.md` no longer tracked, wording in the 0.1.0 entry aligned with "seed phrase", and a note in `evals/scenarios.md` that some scenario numbers are unused.
+- Fixes from a review of the skill: every incident path writes the new seed phrase down before moving funds (rule 4 in `SKILL.md`, `references/incident-response.md`); a spare device used for a restore test is reset or protected afterwards (`references/backups.md`, `references/lifecycle.md`); a share held by a guardian who leaves stays valid, so a new set is made rather than one share replaced (`references/lifecycle.md`, `references/analogies.md`); revoking approvals does not help against an active malicious delegation (`references/incident-response.md`); a passphrase protects a stolen device only if not saved on it (`references/choosing-a-wallet.md`); collaborative custody example and SSKR entry corrected (`references/glossary.md`); an internal pointer fixed in `references/backups.md`.
 - README reorganised: badges, a diagram of the ladder (`docs/ladder.svg`), "Why this skill", a quick start with example questions, and a table of what the skill does and never does, with the full topic list folded below. It says plainly that the skill collects nothing, explains how to update for each installation method, and points to `CHANGELOG.md` for the current version instead of repeating it.
 - Repository address corrected to `seedcaseio/crypto-self-custody-skill` in the README and `plugin.json`.
 - How to run the tests moved from the README to `CONTRIBUTING.md`.
-- README made agent-neutral: the quick start uses the multi-agent Skills CLI, and installation gives examples for several assistants, with the Claude Code plugin as one option among others.
+- README made agent-neutral: it names several assistants as examples, and installation covers several of them, with the Claude Code plugin put first, in the quick start too, as the simplest method for beginners.
 
 ## [0.2.0] - 2026-11-27
 

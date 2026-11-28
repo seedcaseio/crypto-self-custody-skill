@@ -163,7 +163,7 @@ A neutral label and a separate instruction letter work better than writing every
 
 A backup that has never been restored is a hope. Test right after creating it, before sending significant funds, then periodically. The method, which never exposes the seed phrase, is in `lifecycle.md`. In short:
 
-- note the first receiving address, restore on a spare device (or on the same device reset before any funds are sent), check that the address is identical;
+- note the first receiving address, restore on a spare device (or on the same device reset before any funds are sent), check that the address is identical; afterwards, reset the spare device, or protect it like the main one, since it now holds the keys;
 - for shares, test several different subsets (for 2 of 3: A+B, A+C, B+C), not only one, before handing them out;
 - never type the seed phrase into an internet-connected computer or phone for a test.
 
@@ -201,7 +201,7 @@ SLIP39 is the most widespread Shamir standard for wallets. It was created by a h
 - **Groups:** shares can be organised into groups with their own thresholds.
 - **A built-in passphrase option** protects the secret, with the same risk as any passphrase: forget it and the funds are gone.
 - **Native support is limited.** Only a few hardware wallets create and restore SLIP39 shares natively. For a horizon of decades, check that an independent, open-source tool can read the shares, in case the device or its maker disappears.
-- **There is no official website**, and none is needed. Online pages that split or combine SLIP39 shares exist: never use them with a real seed phrase. If such code is used at all, it is a downloaded, verified copy run on an offline device (see "Advanced").
+- **There is no official website**, and none is needed. Online pages that split or combine SLIP39 shares exist: never use them with a real seed phrase. If such code is used at all, it is a downloaded, verified copy run on an offline device (see "Using open-source code for splitting" below).
 - **An existing BIP39 wallet does not "become" SLIP39.** A hardware wallet that creates SLIP39 shares natively generates a new wallet whose master secret is split directly: there is no BIP39 phrase at all. Moving to it means creating the new wallet and moving the funds.
 - **Re-splitting an existing SLIP39 wallet** into new shares without moving funds is possible on some devices. The previous backup then remains valid, and must be retired or destroyed.
 
