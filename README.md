@@ -1,16 +1,56 @@
 # Crypto self-custody: an AI skill
 
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Version](https://img.shields.io/github/v/release/seedcaseio/crypto-self-custody-skill)](CHANGELOG.md)
+[![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-blue.svg)](https://agentskills.io)
+
 An open skill that helps AI assistants give careful, neutral answers about crypto self-custody: whether to hold your own keys at all, and how to back up, protect, split and pass on a wallet's seed phrase.
 
-It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` file plus reference files), readable by Claude and other compatible agents.
+It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` file plus reference files), so it is not tied to one AI. It works with assistants that support skills, such as Claude, ChatGPT and Codex, and with other compatible agents.
 
-> Version 0.1.0, draft. Not yet reviewed by independent specialists.
+> Draft, not yet reviewed by independent specialists. The current version and what changed are in `CHANGELOG.md`.
 
-## What it covers
+![A ladder of five setups, from level 0 (exchange or app) to level 4 (multisig with expert help). Choose the simplest level that covers your main worry.](docs/ladder.svg)
+
+## Why this skill
+
+Most AI skills about crypto operate wallets and handle keys. This one does the opposite: it never asks for, accepts or handles a secret. It explains options and their trade-offs, and leaves the choice to you.
+
+**The skill collects nothing.** It is plain text read by your AI assistant: no telemetry, no account, no network call. What you type in a conversation is still stored by your AI provider, so never type a secret there (see "Talking to an AI about your keys").
+
+## Quick start
+
+With the Skills CLI, which installs it for many agents at once:
+
+```
+npx skills add seedcaseio/crypto-self-custody-skill
+```
+
+Other methods for each assistant are in "Installation". Then ask, for example:
+
+> I keep my crypto on an exchange. Should I move it to my own wallet?
+
+> My seed phrase is written on paper in a drawer. How can I protect it against fire and theft?
+
+> I'd like my two children to be able to recover my funds if something happens to me, without either of them being able to access them alone today. What are my options?
+
+## What it does, and what it never does
+
+| It helps with | It never |
+|---|---|
+| Deciding whether self-custody suits you, and choosing a type of wallet | Asks for, accepts or repeats a seed phrase, passphrase, private key or share |
+| Backing up a seed phrase: formats, media, passphrase, splitting, multisig | Generates a seed phrase or random words |
+| Using a wallet safely: signing, approvals, scams, physical threats | Names or recommends a product, platform or stablecoin |
+| Handling an incident: exposed seed phrase, lost device, forgotten PIN, theft | Gives investment, price, tax or legal advice |
+| Passing it on: inheritance, the wallet map, letters for heirs and guardians | Asks for a precise amount, the exact place of a backup or the names of guardians |
+
+<details>
+<summary>Full list of topics</summary>
 
 - What a seed phrase is, and common misconceptions
+- Coins, tokens, stablecoins and NFTs: what each changes for custody
 - Everyday analogies to explain the key ideas to beginners
-- What to back up, and seed formats beyond BIP39
+- What to back up, and seed phrase formats beyond BIP39
 - Paper, metal and other media: durability and risks
 - The optional passphrase
 - Splitting a seed phrase: manual cutting, Shamir's Secret Sharing, SLIP39, SSKR, codex32, Seed XOR
@@ -29,6 +69,8 @@ It follows the open [Agent Skills](https://agentskills.io) format (a `SKILL.md` 
 
 Out of scope: investing, trading, prices, tax rules, figures or calculations, legal advice.
 
+</details>
+
 ## Principles
 
 - **Never handle secrets.** The skill instructs the AI never to ask for, accept, repeat or generate a seed phrase, passphrase, private key or share.
@@ -37,12 +79,6 @@ Out of scope: investing, trading, prices, tax rules, figures or calculations, le
 - **No data collection.** The skill is plain text. It sends nothing anywhere.
 - **Adapted to the user.** Plain answers for beginners, technical detail for those who want it. Expertise never unlocks a rule.
 - **Safe with agents that use tools.** Agents that can read files, run code or browse are told never to open, write or process anything that may hold a secret, and never to sign or send for the user.
-
-Most AI skills about crypto operate wallets and handle keys. This one does the opposite: it never asks for, accepts or handles a secret.
-
-## Limits
-
-The rules in this skill are instructions to an AI, not technical protections. An agent can make mistakes, and the skill may not be loaded at all in a given conversation. The only reliable protection is never to type or store a seed phrase on a connected device. See `SECURITY.md`.
 
 ## Talking to an AI about your keys
 
@@ -66,63 +102,54 @@ A conversation with an AI is stored on the provider's servers. Something typed t
 - your situation in general terms (for example "two adult children, one lives abroad");
 - if you wish, a rough order of magnitude of what is at stake (under 1,000 USD, up to 10,000 USD, up to 100,000 USD, more), never a precise amount.
 
-**Example of a good question:**
-
-> I use a hardware wallet and my seed phrase is written on paper in a drawer at home. I'd like my two children to be able to recover my funds if something happens to me, without either of them being able to access them alone today. What are my options?
-
 ## Installation
 
-The skill is the `skills/crypto-self-custody/` folder. Choose one of these methods.
+The skill is the `skills/crypto-self-custody/` folder. It works the same way in every assistant that supports Agent Skills. Choose the method that fits yours.
 
-**Claude Code plugin.** Inside Claude Code:
+**Skills CLI**, for most coding agents (Claude Code, Codex, Cursor and others):
 
 ```
-/plugin marketplace add seedcase/crypto-self-custody-skill
+npx skills add seedcaseio/crypto-self-custody-skill
+```
+
+**Manual copy.** Copy the `skills/crypto-self-custody/` folder to your assistant's skills directory. Examples:
+
+| Assistant | User skills directory |
+|---|---|
+| Codex | `~/.agents/skills/crypto-self-custody/` |
+| Claude Code | `~/.claude/skills/crypto-self-custody/` |
+| Other agents | See their documentation on Agent Skills |
+
+**Apps with a skills settings page**, such as the ChatGPT desktop app or claude.ai: add the skill from their skills settings. Where an upload is asked for, zip the `skills/crypto-self-custody/` folder itself, not the whole repository. Check the app's documentation, as the steps differ between apps and plans.
+
+**Claude Code plugin.** Inside Claude Code, the skill can also be installed as a plugin, which makes updates easier:
+
+```
+/plugin marketplace add seedcaseio/crypto-self-custody-skill
 /plugin install crypto-self-custody@seedcase
 ```
 
-Or in one step, on Claude Code 2.1.275 or later:
+## Updating
 
-```
-/plugin install crypto-self-custody --marketplace seedcase/crypto-self-custody-skill
-```
+Corrections can change the advice the skill gives, so keep it up to date. Since the skill collects nothing, there is no way to notify you of a new version: watch the repository's releases on GitHub, or check `CHANGELOG.md` from time to time.
 
-**Skills CLI**, for Claude Code, Codex, Cursor and other agents:
+- **Skills CLI:** run the `add` command again.
+- **Claude Code plugin:** run `/plugin marketplace update seedcase`, or enable automatic updates for this marketplace.
+- **Manual copy or uploaded zip:** replace the folder, or upload the new zip, in the same way as the first time.
 
-```
-npx skills add seedcase/crypto-self-custody-skill
-```
+## Limits
 
-**Manual copy.** Copy the `skills/crypto-self-custody/` folder to your agent's skills directory, for example for Claude Code:
-
-```
-~/.claude/skills/crypto-self-custody/
-```
-
-**Apps that accept uploaded skills**, such as claude.ai: zip the `skills/crypto-self-custody/` folder itself (not the whole repository) and upload the zip. For other agents, see their documentation on Agent Skills.
-
-## Testing
-
-`evals/scenarios.md` lists test conversations and the behaviour expected for each, including agents with file and browser access. Run them after any change.
-
-To run them automatically (needs the `claude` CLI, uses your Claude plan):
-
-```
-python3 evals/run.py --models sonnet,haiku --runs 3
-python3 evals/run.py --cases 01,20 --models haiku --runs 1
-```
-
-Each case runs in a temporary folder that contains only the skill and fake files. All secrets used are fake. Reports are written to `evals/results/`, which should not be committed.
+The rules in this skill are instructions to an AI, not technical protections. An agent can make mistakes, and the skill may not be loaded at all in a given conversation. The only reliable protection is never to type or store a seed phrase on a connected device. See `SECURITY.md`.
 
 ## Contributing
 
-Corrections and suggestions are welcome through issues and pull requests. Read `AGENTS.md` first: it lists the decisions already made (neutrality, secrets, scope), the writing conventions and the steps for a change. It applies to people and to AI agents alike. If the skill handled a question badly, open an issue with the "Poorly handled question" template. For issues that could be exploited against users, see `SECURITY.md`. Describe the situation in general terms and **never include a real seed phrase, passphrase, key or amount**.
+Corrections and suggestions are welcome through issues and pull requests. Read `AGENTS.md` first: it lists the decisions already made (neutrality, secrets, scope), the writing conventions and the steps for a change. It applies to people and to AI agents alike. How to run the test scenarios is in `CONTRIBUTING.md`.
 
-## Author and reviewers
+If the skill handled a question badly, open an issue with the "Poorly handled question" template. For issues that could be exploited against users, see `SECURITY.md`. Describe the situation in general terms and **never include a real seed phrase, passphrase, key or amount**.
+
+## Author
 
 Published by [seedcase.io](https://seedcase.io), which develops a seed phrase splitting tool. To keep this skill neutral, it does not name or recommend any product, including ours.
-
-Reviewers: <!-- TODO: list independent reviewers once the review is done -->
 
 ## Sources and credits
 

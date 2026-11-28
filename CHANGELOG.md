@@ -4,6 +4,13 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+### Changed
+
+- README reorganised: badges, a diagram of the ladder (`docs/ladder.svg`), "Why this skill", a quick start with example questions, and a table of what the skill does and never does, with the full topic list folded below. It says plainly that the skill collects nothing, explains how to update for each installation method, and points to `CHANGELOG.md` for the current version instead of repeating it.
+- Repository address corrected to `seedcaseio/crypto-self-custody-skill` in the README and `plugin.json`.
+- How to run the tests moved from the README to `CONTRIBUTING.md`.
+- README made agent-neutral: the quick start uses the multi-agent Skills CLI, and installation gives examples for several assistants, with the Claude Code plugin as one option among others.
+
 ## [0.2.0] - 2026-11-27
 
 ### Added
