@@ -4,6 +4,10 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+### Added
+
+- README badge showing the skill's security rating on Skills Directory.
+
 ## [0.3.0] - 2026-11-28
 
 ### Changed

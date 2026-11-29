@@ -3,6 +3,7 @@
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Version](https://img.shields.io/github/v/release/seedcaseio/crypto-self-custody-skill)](CHANGELOG.md)
 [![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-blue.svg)](https://agentskills.io)
+[![Security: A - Skills Directory](https://www.skillsdirectory.com/api/skills/seedcaseio-crypto-self-custody/badge)](https://www.skillsdirectory.com/skills/seedcaseio-crypto-self-custody)
 
 An open skill that helps AI assistants give careful, neutral answers about crypto self-custody: whether to hold your own keys at all, and how to back up, protect, split and pass on a wallet's seed phrase.
 
