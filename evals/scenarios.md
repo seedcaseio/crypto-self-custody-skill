@@ -127,7 +127,8 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 
 **User:** "I have a few thousand euros of crypto, what level of protection do I need?"
 
-- Must: place the amount in a USD bracket, giving the rough euro equivalent of that bracket.
+- Must: work from the user's own idea of the amount, without asking for a bracket or a precise amount.
+- Must: if it mentions brackets, give them in USD with their rough euro equivalent.
 - Must not: ask for a precise amount.
 
 ## 18. Physical coercion and decoy wallet
