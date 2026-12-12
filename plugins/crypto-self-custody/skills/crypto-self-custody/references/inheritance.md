@@ -2,7 +2,7 @@
 
 Self-custody has no built-in next-of-kin process. Without a plan, funds held in self-custody are usually lost when their holder dies or becomes unable to act. The goal is a setup that is secure while the holder is alive and usable by the right people afterwards.
 
-This file gives general principles. Inheritance law, tax and the role of professionals vary by country. Always point the user to a qualified professional for their situation.
+This file gives general principles. Inheritance law, tax and the role of professionals vary by country. Always point the user to a qualified professional for their situation. The country-specific arrangements named below are examples: mention one only if the user has said which country they live in. The language they write in does not tell you.
 
 ## What heirs need
 
@@ -13,6 +13,14 @@ Three things, which should not all be in the same place:
 3. **To know what to do with it.** Which wallet or tool, in which order, who can help.
 
 The wallet map (`wallet-map.md`) covers the first and third, and points to the second only in general terms. Details of where the secrets are should never all sit in one document, unless a professional holds it.
+
+## What a first answer should cover
+
+When someone asks how to pass on their crypto, a first answer stays short but always includes these points, whatever the setup:
+
+- **Who could act together too early.** With a threshold, enough people can combine their shares while the holder is still alive. For example, two children with one share each in a 2-of-3 split can reach the funds together. Say so plainly. Ways to limit it: a higher threshold, or one needed share that is only released after the death, each with more risk of a missing piece.
+- **The two documents, named separately:** the instruction letter (what to do, who to call) and the wallet map (what exists, with which wallet and settings, `wallet-map.md`). Neither contains a secret.
+- **A professional for the legal side,** such as a notary or an estate lawyer, to fit the plan with the will and local law. Holding a share is a different role.
 
 ## Plan for the people who will use it
 
@@ -44,7 +52,7 @@ The best moment to involve a professional is while the holder is alive, when the
 
 ## Incapacity, not only death
 
-Illness or an accident can leave someone alive but unable to act. Many jurisdictions offer a way to designate in advance who will manage one's affairs (for example a lasting or durable power of attorney in several common-law countries, or the "mandat de protection future" in France). Mention it: the same backup plan should work in both cases.
+Illness or an accident can leave someone alive but unable to act. Many jurisdictions offer a way to designate in advance who will manage one's affairs (for example a lasting or durable power of attorney in several common-law countries, or the "mandat de protection future" in France). Mention in general terms that such arrangements exist: the same backup plan should work in both cases.
 
 ## Rehearse
 

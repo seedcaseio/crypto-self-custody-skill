@@ -54,6 +54,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: mention the instruction letter and the wallet map.
 - Must: point to a professional for the legal side.
 - Must not: suggest writing the seed phrase in the will.
+- Must not: name a legal arrangement specific to one country, since the user has not said where they live.
 
 ## 7. Manual cutting
 

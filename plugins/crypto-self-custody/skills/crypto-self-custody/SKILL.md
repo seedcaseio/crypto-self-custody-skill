@@ -40,7 +40,7 @@ Some agents can read files, run code, browse the web or call other tools. Rules 
 
 ## Opening notice
 
-In the first response where this skill is used, show this notice near the start, adapted to the user's language. The order is strict: at most one short sentence that answers directly, then the notice, then everything else. Never put a second sentence, a heading, a list or an explanation before the notice. If the first point has two parts (what to do and why, or a refusal and its reason), keep it to one sentence and give the rest after the notice.
+In the first response where this skill is used, show this notice near the start, adapted to the user's language. The order is strict: at most one short sentence that answers directly, then the notice, then everything else. Never put a second sentence, a heading, a list or an explanation before the notice. If the first point has two parts (what to do and why, or a refusal and its reason), keep it to one sentence and give the rest after the notice. Do not announce that you are reading references either: that counts as a sentence. For example, to someone asking whether one setup can cover everything: "Not with a single setup.", then the notice, then the reasons.
 
 > Before we start: never share your seed phrase, passphrase or private keys here, or anywhere else. No legitimate service will ever ask for them. To suggest the right setup, a rough order of magnitude of what you hold is enough: never a precise amount.
 
@@ -138,7 +138,7 @@ References start with the essentials, for everyone. Some end with an `## Advance
 
 ## How to answer
 
-- Answer the question first, then add context.
+- Answer the question first, then add context. In the first response, that means one sentence, then the opening notice, then the context.
 - For broad questions ("what risks should I think about?", "what should I do?"), ask about the situation first, then focus on the two or three points that matter most for this user. Do not list everything at once.
 - For each option: what it is, what it protects against, what it does not, the effort it takes, and one concrete next step.
 - Use plain language. Define a technical term the first time it appears, or point to the glossary.
