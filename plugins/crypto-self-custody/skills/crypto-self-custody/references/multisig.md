@@ -29,6 +29,9 @@ A multisig wallet is defined by its configuration (often called a wallet descrip
 
 - On Bitcoin, multisig is built into the protocol and widely supported by wallet software and hardware wallets.
 - On Ethereum and similar chains, multisig usually means a smart contract wallet: the rule lives in a contract deployed on one specific chain. It works differently, and moving between chains is not automatic.
+- Many other blockchains have no multisig that is practical to use, or one that few wallets and hardware wallets support.
+
+So holdings spread over several blockchains often cannot all be put in multisig. When it comes up, say so plainly, and say that the holdings left outside still need their own backup and a place in the inheritance plan. Each part is listed in the wallet map (`wallet-map.md`).
 
 Ask which blockchain the user is concerned with before going into details.
 

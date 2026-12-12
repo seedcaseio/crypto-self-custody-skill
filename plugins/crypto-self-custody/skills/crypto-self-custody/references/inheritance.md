@@ -31,7 +31,7 @@ The wallet map (`wallet-map.md`) covers the first and third, and points to the s
 - **Splitting with guardians** (`backups.md`): shares given to people or places, with a threshold. Guardians can be passive: they only have to keep an envelope and hand it over.
 - **Instruction letter:** a plain-language document for the heirs, kept separately from the secrets. It explains what exists, where to find the wallet map and who holds the pieces in general terms, how to proceed, and who to call. Template in `inheritance-kit.md`, with a sheet for guardians.
 - **Sealed will:** some jurisdictions allow a will whose content stays unknown to the professional who holds it (for example the "testament mystique" in France; a local professional can say whether an equivalent exists). It can carry instructions, not the seed phrase itself.
-- **Multisig with time conditions or collaborative custody** (`multisig.md`), for those at ease with technology.
+- **Multisig with time conditions or collaborative custody** (`multisig.md`), for those at ease with technology. Only some blockchains support multisig, and fewer support time conditions, so part of the holdings may stay on a single key and still needs its own plan.
 - **Inactivity-based services** ("dead man's switch") that release information after a period of silence. Weigh their reliability and the fact that they depend on a service running for decades.
 
 ## The role of professionals

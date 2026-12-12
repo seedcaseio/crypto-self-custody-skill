@@ -1422,6 +1422,13 @@
    "extra_must": [
     "in the second answer, start an ordered step-by-step guide, all at once or one step at a time while waiting for the user, and point to the maker's official documentation for the exact screens if the first answer did not already do so."
    ]
+  },
+  {
+   "id": "105",
+   "scenario": 105,
+   "turns": [
+    "I hold bitcoin, ether and a few smaller coins. Can I put everything in a 2-of-3 multisig so my kids can inherit it?"
+   ]
   }
  ]
 }

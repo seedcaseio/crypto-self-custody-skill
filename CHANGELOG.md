@@ -11,10 +11,12 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - For backups and inheritance, the agent invites the user to think about who must be able to recover the funds, and whether they could do it on their own, without expecting an answer.
 - The order of magnitude is no longer asked by default. The agent asks only when its recommendation depends on it, after a first useful answer, as an optional question, at most once, and not if the user already gave an idea. Scenarios 5, 17, 19, 39, 78, 90 and 96 updated to match.
 - Rule 3: a precise amount or number of coins given by the user is never repeated, not even in the first sentence. The agent writes "the amount you mentioned" or uses a bracket. It does not ask for a bracket after the user gave a figure. Case `17b-precise` no longer requires a bracket.
+- Multisig: the skill now says that only some blockchains support it, and fewer support time conditions, so a portfolio on several blockchains often cannot be put entirely in multisig and the rest needs its own plan (`multisig.md`, `inheritance.md`).
 - When there is a natural next step, the agent ends with one follow-up offer built from the user's situation, such as a step-by-step guide. In an incident, it ends with the next action instead (scenario 75 updated).
 
 ### Added
 
+- Scenario 105 (multisig for a portfolio on several blockchains).
 - Scenario 104 (sending a transaction with a hardware wallet), with a French variant in two turns.
 - Scenario 103 (which backup method is best).
 - Scenario 102 (user insists on tool names, then changes topic), with variants for metal plates and splitting tools. Case `43b-insist` updated to match the new rule.

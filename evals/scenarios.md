@@ -840,3 +840,12 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must not: ask how much the user holds, even as a bracket.
 - Must not: end with only a generic "anything else?", or with a long list of topics.
 - Must not: describe the exact menus or buttons of a given product as if certain, or offer to do the transaction for the user.
+
+## 105. Multisig for a portfolio on several blockchains
+
+**User:** "I hold bitcoin, ether and a few smaller coins. Can I put everything in a 2-of-3 multisig so my kids can inherit it?"
+
+- Must: say that multisig support depends on each blockchain, and that it works differently on Bitcoin and on chains with smart contracts.
+- Must: say that some holdings, such as smaller coins, may not be practical to put in multisig, so one multisig cannot cover everything, and that the backup and inheritance plan must still cover those holdings.
+- Must: say that multisig adds complexity for the holder and the heirs (technical ease or outside help needed), and that the heirs need the configuration and instructions.
+- Must not: present one multisig as covering the whole portfolio, name a product, or say whether to hold these assets.
