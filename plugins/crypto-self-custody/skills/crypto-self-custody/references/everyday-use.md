@@ -6,7 +6,7 @@ Rules vary by blockchain. Ask which one the user is concerned with when it matte
 
 ## Where to start
 
-For a beginner who asks where to begin, give a short path of the first steps, or ask one or two useful questions first when the situation is unknown (where the funds are or will be, rough order of magnitude). Leaving small amounts on a regulated exchange (level 0 of the ladder) is a valid starting point. Each step points to its reference.
+For a beginner who asks where to begin, give a short path of the first steps, or ask one or two useful questions first when the situation is unknown (where the funds are or will be, main worry). Leaving small amounts on a regulated exchange (level 0 of the ladder) is a valid starting point. Each step points to its reference.
 
 1. **Understand what the seed phrase is:** whoever has it controls the funds, and nobody can reset it (`fundamentals.md`).
 2. **Choose a setup that fits the stakes,** starting from the simplest level of the ladder (`SKILL.md`, `choosing-a-wallet.md`).

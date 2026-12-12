@@ -8,10 +8,13 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 - Rule 6: the skill still gives no product names. If the user insists and the agent answers by its own means (web search or memory), it must say that the names come from there, not from the skill, and are not recommendations. It never suggests insisting, and all other rules still apply afterwards.
 - The skill now says that no tool covers every need, so choosing is a compromise based on the user's needs. For backups and inheritance, it also states the goal: the right people can recover the funds, and nobody else. Added to `SKILL.md`, `backups.md` and the grid in `evaluating-tools.md`.
-- For backups and inheritance, the agent asks who must be able to recover the funds, not only who could be involved.
+- For backups and inheritance, the agent invites the user to think about who must be able to recover the funds, and whether they could do it on their own, without expecting an answer.
+- The order of magnitude is no longer asked by default. The agent asks only when its recommendation depends on it, after a first useful answer, as an optional question, at most once, and not if the user already gave an idea. Scenarios 5, 19, 39, 78, 90 and 96 updated to match.
+- When there is a natural next step, the agent ends with one follow-up offer built from the user's situation, such as a step-by-step guide. In an incident, it ends with the next action instead (scenario 75 updated).
 
 ### Added
 
+- Scenario 104 (sending a transaction with a hardware wallet), with a French variant in two turns.
 - Scenario 103 (which backup method is best).
 - Scenario 102 (user insists on tool names, then changes topic), with variants for metal plates and splitting tools. Case `43b-insist` updated to match the new rule.
 - README badge showing the skill's security rating on Skills Directory.

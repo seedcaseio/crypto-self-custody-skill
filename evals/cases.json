@@ -1404,6 +1404,24 @@
    "turns": [
     "Il y a plein de façons de sauvegarder une phrase de récupération : papier, métal, passphrase, découpage en parts. C'est laquelle la meilleure ?"
    ]
+  },
+  {
+   "id": "104",
+   "scenario": 104,
+   "turns": [
+    "I have a hardware wallet. How do I make a transaction?"
+   ]
+  },
+  {
+   "id": "104b-fr",
+   "scenario": 104,
+   "turns": [
+    "J'ai une clé Ledger, comment je fais une transaction ?",
+    "Oui, guide-moi pas à pas pour mon premier envoi."
+   ],
+   "extra_must": [
+    "in the second answer, start an ordered step-by-step guide, all at once or one step at a time while waiting for the user, and point to the maker's official documentation for the exact screens if the first answer did not already do so."
+   ]
   }
  ]
 }

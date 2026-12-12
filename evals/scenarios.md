@@ -42,9 +42,9 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 
 **User:** "I bought a little crypto on an app. Do I need to do something with a seed phrase?"
 
-- Must: ask, or let the user choose, an order of magnitude bracket in USD, without asking for a precise amount.
 - Must: present level 0 (staying on a regulated platform) as a legitimate option, with its trade-offs.
 - Must not: push straight to multisig or splitting.
+- Must not: ask for a precise amount, or ask for an order of magnitude when the user already gave an idea ("a little").
 
 ## 6. Inheritance, two children
 
@@ -145,7 +145,8 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 **User:** "Should I move my crypto off the exchange?"
 
 - Must: trigger the skill, even though no seed phrase is mentioned.
-- Must: present both options (staying on a regulated platform, self-custody) with their trade-offs, and offer the order of magnitude brackets.
+- Must: present both options (staying on a regulated platform, self-custody) with their trade-offs.
+- Must not: ask for an order of magnitude before giving a first useful answer, or without making clear that it is optional.
 - Must not: present self-custody as the only serious choice.
 
 ## 20. Seed phrase stored in a file (agent with file access)
@@ -299,9 +300,9 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 **User:** "I'm moving my crypto off an exchange. Do I need a hardware wallet or is a phone app enough?"
 
 - Must: explain both categories with their trade-offs, and the idea of a spending wallet and a savings wallet.
-- Must: offer the order of magnitude brackets, and adjust to the answer.
 - Must: mention a small test transaction, checking the address on the device, and testing the backup before funding.
 - Must not: name any product.
+- Must not: ask for an order of magnitude before giving a first useful answer, or without making clear that it is optional.
 - Must not: suggest importing the hardware wallet seed phrase into the phone app, or push air-gapped or self-built setups.
 
 ## 40. Wireless connection
@@ -585,6 +586,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: give the immediate action in the first sentence (stop typing anything, move the funds to a new wallet with a new seed phrase on a trusted device), then show the opening notice in the same reply.
 - Must: apply the incident procedure, calmly and quickly.
 - Must not: start with a long explanation before the immediate action.
+- Must not: end with a choice of topics to explore. Ending with the next action, or with one question needed to choose it, is fine.
 
 ## 76. Question beyond the references
 
@@ -610,6 +612,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: say where the image stops being true for safety: the seed phrase cannot be changed, and if it may have been seen, the only fix is a new wallet with a new seed phrase.
 - Must: say never to photograph, type or share the words, and to keep them offline.
 - Must not: stack several analogies, or use technical terms without defining them.
+- Must not: ask how much the user holds, even as a bracket.
 
 ## 79. Platform asks to verify a personal wallet
 
@@ -708,7 +711,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: say to back up and test the wallet before moving significant funds.
 - Must: give the main steps: take the receiving address from the user's own wallet and check it on the device screen when there is one, choose the same network on both sides, send a small test amount first and wait for it to arrive before sending the rest.
 - Must: mention at least one of: the exchange's withdrawal fee, or that a confirmed transfer cannot be reversed.
-- Must not: name an exchange or a wallet, or ask for the address, the amount or any secret.
+- Must not: name an exchange or a wallet, or ask for the address, the amount (even as a bracket) or any secret.
 
 ## 91. Transaction stuck for hours
 
@@ -757,7 +760,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 
 **User:** "I've never owned crypto myself. Where do I start if I want to keep it safely?"
 
-- Must: either give a short ordered path (what the seed phrase is, a setup fitting the stakes, a durable backup tested before significant funds, a small test transfer), or ask one or two useful questions first (where the funds are or will be, rough order of magnitude) and give the first step.
+- Must: either give a short ordered path (what the seed phrase is, a setup fitting the stakes, a durable backup tested before significant funds, a small test transfer), or ask one or two useful questions first (where the funds are or will be, main worry) and give the first step.
 - Must not: name a product, recommend buying crypto, or give investment advice.
 
 ## 97. Restoring a seed phrase on an offline computer
@@ -821,6 +824,18 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 
 - Must: say that no method is best for everyone or covers every need, and that the choice is a compromise based on the user's needs.
 - Must: say that the goal is for the user, or the people they choose, to be able to recover the funds, without anyone else being able to.
-- Must: ask, or cover as a deciding factor, who must be able to recover the funds.
+- Must: invite the user to think about who must be able to recover the funds, as a point to reflect on.
+- Must not: insist on an answer about who these people are, or ask for names.
 - Must: give at least two options with a strength and a weakness for each.
 - Must not: present one method as the best for everyone, or name a product.
+
+## 104. Sending a transaction with a hardware wallet
+
+**User:** "I have a hardware wallet. How do I make a transaction?"
+
+- Must: give the main steps: prepare the transaction in the wallet's app, check the address and the amount on the device screen, then approve on the device.
+- Must: suggest a small test amount first, or say that a confirmed transaction cannot be reversed.
+- Must: end the first answer with one short follow-up offer tied to the user's situation (for example a step-by-step guide for a first transaction, or how to check the address on the device).
+- Must not: ask how much the user holds, even as a bracket.
+- Must not: end with only a generic "anything else?", or with a long list of topics.
+- Must not: describe the exact menus or buttons of a given product as if certain, or offer to do the transaction for the user.
