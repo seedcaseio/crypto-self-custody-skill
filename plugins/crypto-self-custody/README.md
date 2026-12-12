@@ -4,12 +4,16 @@ A neutral AI skill that helps AI assistants give careful answers about crypto se
 
 ## Install
 
-In Claude Code:
+In Claude (web or desktop app), open **Customize > Plugins**, search for "crypto self custody" and select **Add**. It is then also available in Cowork, and in Claude Code when you are signed in to the same account.
+
+Or, from the terminal, inside Claude Code:
 
 ```
 /plugin marketplace add seedcaseio/crypto-self-custody-skill
 /plugin install crypto-self-custody@seedcase
 ```
+
+Use only one of these methods: installing it twice loads the skill twice.
 
 For other assistants, see the repository README.
 

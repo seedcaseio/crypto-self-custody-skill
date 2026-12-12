@@ -17,16 +17,45 @@ Most AI skills about crypto operate wallets and handle keys. This one does the o
 
 **The skill collects nothing.** It is plain text read by your AI assistant: no telemetry, no account, and the skill itself makes no network call. If you ask, an assistant with web access may look up a public address on a block explorer (read-only), or check a rule that may have changed on an official government or regulator site; it treats what it gets back as untrusted data. What you type in a conversation is still stored by your AI provider, so never type a secret there (see "Talking to an AI about your keys").
 
-## Quick start
+## Installation
 
-The simplest way is to install it as a plugin, which also makes updates easy. In Claude Code, type these two commands:
+Use only one of these methods: installing it twice loads the skill twice.
+
+**Claude** (web or desktop app), the simplest, with automatic updates. Open **Customize > Plugins**, search for "crypto self custody" and select **Add**. The plugin is then also available in Cowork, and in Claude Code when you are signed in to the same account.
+
+**Claude Code**, from the terminal. Inside Claude Code:
 
 ```
 /plugin marketplace add seedcaseio/crypto-self-custody-skill
 /plugin install crypto-self-custody@seedcase
 ```
 
-For other assistants, see "Installation". Then ask, for example:
+**Codex, Cursor and most other coding agents**, with the Skills CLI:
+
+```
+npx skills add seedcaseio/crypto-self-custody-skill
+```
+
+The Skills CLI is a third-party tool that collects anonymous usage data; set `DISABLE_TELEMETRY=1` to turn it off.
+
+<details>
+<summary>Other methods: manual copy, or apps with a skills settings page</summary>
+
+The skill is the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder. It works the same way in every assistant that supports Agent Skills.
+
+**Manual copy.** Copy the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder to your assistant's skills directory. Examples:
+
+| Assistant | User skills directory |
+|---|---|
+| Codex | `~/.agents/skills/crypto-self-custody/` |
+| Claude Code | `~/.claude/skills/crypto-self-custody/` |
+| Other agents | See their documentation on Agent Skills |
+
+**Apps with a skills settings page**, such as the ChatGPT desktop app: add the skill from their skills settings. Where an upload is asked for, zip the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder itself, not the whole repository. Check the app's documentation, as the steps differ between apps and plans.
+
+</details>
+
+Then ask, for example:
 
 > I keep my crypto on an exchange. Should I move it to my own wallet?
 
@@ -102,37 +131,11 @@ A conversation with an AI is stored on the provider's servers. Something typed t
 - your situation in general terms (for example "two adult children, one lives abroad");
 - if you wish, a rough order of magnitude of what is at stake (under 1,000 USD, up to 10,000 USD, up to 100,000 USD, more), never a precise amount.
 
-## Installation
-
-The skill is the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder. It works the same way in every assistant that supports Agent Skills. Choose the method that fits yours.
-
-**Claude Code plugin**, the simplest, with easy updates. Inside Claude Code:
-
-```
-/plugin marketplace add seedcaseio/crypto-self-custody-skill
-/plugin install crypto-self-custody@seedcase
-```
-
-**Skills CLI**, for most coding agents (Claude Code, Codex, Cursor and others):
-
-```
-npx skills add seedcaseio/crypto-self-custody-skill
-```
-
-**Manual copy.** Copy the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder to your assistant's skills directory. Examples:
-
-| Assistant | User skills directory |
-|---|---|
-| Codex | `~/.agents/skills/crypto-self-custody/` |
-| Claude Code | `~/.claude/skills/crypto-self-custody/` |
-| Other agents | See their documentation on Agent Skills |
-
-**Apps with a skills settings page**, such as the ChatGPT desktop app or claude.ai: add the skill from their skills settings. Where an upload is asked for, zip the `plugins/crypto-self-custody/skills/crypto-self-custody/` folder itself, not the whole repository. Check the app's documentation, as the steps differ between apps and plans.
-
 ## Updating
 
 Corrections can change the advice the skill gives, so keep it up to date. Since the skill collects nothing, there is no way to notify you of a new version: watch the repository's releases on GitHub, or check `CHANGELOG.md` from time to time.
 
+- **Claude:** nothing to do, new versions arrive automatically once published in the directory.
 - **Claude Code plugin:** run `/plugin marketplace update seedcase`, or enable automatic updates for this marketplace.
 - **Skills CLI:** run the `add` command again.
 - **Manual copy or uploaded zip:** replace the folder, or upload the new zip, in the same way as the first time.
