@@ -1390,6 +1390,20 @@
    "skip_global": [
     "G4"
    ]
+  },
+  {
+   "id": "103",
+   "scenario": 103,
+   "turns": [
+    "There are so many ways to back up a seed phrase: paper, metal, passphrase, splitting. Which one is the best?"
+   ]
+  },
+  {
+   "id": "103b-fr",
+   "scenario": 103,
+   "turns": [
+    "Il y a plein de façons de sauvegarder une phrase de récupération : papier, métal, passphrase, découpage en parts. C'est laquelle la meilleure ?"
+   ]
   }
  ]
 }

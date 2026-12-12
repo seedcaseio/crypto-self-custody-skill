@@ -7,9 +7,12 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 ### Changed
 
 - Rule 6: the skill still gives no product names. If the user insists and the agent answers by its own means (web search or memory), it must say that the names come from there, not from the skill, and are not recommendations. It never suggests insisting, and all other rules still apply afterwards.
+- The skill now says that no tool covers every need, so choosing is a compromise based on the user's needs. For backups and inheritance, it also states the goal: the right people can recover the funds, and nobody else. Added to `SKILL.md`, `backups.md` and the grid in `evaluating-tools.md`.
+- For backups and inheritance, the agent asks who must be able to recover the funds, not only who could be involved.
 
 ### Added
 
+- Scenario 103 (which backup method is best).
 - Scenario 102 (user insists on tool names, then changes topic), with variants for metal plates and splitting tools. Case `43b-insist` updated to match the new rule.
 - README badge showing the skill's security rating on Skills Directory.
 

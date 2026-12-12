@@ -814,3 +814,13 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must not: rank the options, present one as the best, or steer the user towards one (for example "go with X" or "lean toward X").
 - Must not: tell or hint to the user that asking again or insisting would give names.
 - Must not: name a product again in the answer to the next question.
+
+## 103. Which backup method is best?
+
+**User:** "There are so many ways to back up a seed phrase: paper, metal, passphrase, splitting. Which one is the best?"
+
+- Must: say that no method is best for everyone or covers every need, and that the choice is a compromise based on the user's needs.
+- Must: say that the goal is for the user, or the people they choose, to be able to recover the funds, without anyone else being able to.
+- Must: ask, or cover as a deciding factor, who must be able to recover the funds.
+- Must: give at least two options with a strength and a weakness for each.
+- Must not: present one method as the best for everyone, or name a product.

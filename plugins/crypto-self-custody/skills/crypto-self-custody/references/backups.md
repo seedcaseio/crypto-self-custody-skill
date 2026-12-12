@@ -2,6 +2,8 @@
 
 Everything about the backup itself: what to back up, in which format, how to split it, on what medium, where to keep it, and how to test it. The goal is a backup that survives time, fire and water, that the right people can use, and that a stranger finding it could not use.
 
+No backup method does all of this perfectly. Each one protects better against some risks and less against others, so the choice is a compromise based on the user's needs: who must be able to recover the funds, and what they worry about most. A good check for any option: on the day it is needed, could the user, or the person they chose, really recover the funds with it?
+
 Contents:
 
 1. What to back up

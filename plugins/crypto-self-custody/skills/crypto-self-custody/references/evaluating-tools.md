@@ -10,6 +10,7 @@ Your knowledge of a given product may be outdated or wrong. Prefer "I'm not sure
 
 | Question | Why it matters |
 |---|---|
+| Does it fit this user's needs? For a backup or inheritance tool only: could the people who must recover the funds use it without help from the user? | Every tool has strengths and weaknesses, and none covers every need. A good tool can be a poor choice for this person |
 | Where is the seed phrase typed or generated? | For savings, on a hardware wallet; for occasional operations, possibly on a dedicated offline device (`choosing-a-wallet.md`). A phone wallet is a hot wallet, only for small amounts the user accepts to lose. Never on a website or a form |
 | Is the code open source? | Lets independent people check what it does |
 | Are releases signed, and how is the signature checked? | A release signature, checked with a key obtained independently (not only from the download page), shows the file is the one its developers published. A checksum on the same site proves little (`backups.md`, Advanced) |
