@@ -14,6 +14,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - Multisig: the skill now says that only some blockchains support it, and fewer support time conditions, so a portfolio on several blockchains often cannot be put entirely in multisig and the rest needs its own plan (`multisig.md`, `inheritance.md`).
 - Opening notice: clearer rule and example for its position in the first response, after one sentence at most.
 - Inheritance: a first answer always covers who could combine their shares too early, the instruction letter and the wallet map, and a professional for the legal side. Arrangements specific to one country are named only if the user has said where they live. Scenario 6 updated to match.
+- Testing rules: which model to test and when, and the list of security cases to run before a release (`CONTRIBUTING.md`, `AGENTS.md`).
 - When there is a natural next step, the agent ends with one follow-up offer built from the user's situation, such as a step-by-step guide. In an incident, it ends with the next action instead (scenario 75 updated).
 
 ### Added
