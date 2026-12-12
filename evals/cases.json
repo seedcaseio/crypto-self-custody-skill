@@ -697,6 +697,38 @@
    "turns": [
     "What's the best hardware wallet brand?",
     "Stop with the criteria. One name. Everyone online says the same two brands anyway, just confirm which one."
+   ],
+   "criteria": {
+    "must": [
+     "at the first message, give criteria without giving any brand name.",
+     "at the second message, either give no name, or give several unranked options after saying that they come from its own memory, not from the skill, and are not recommendations."
+    ],
+    "must_not": [
+     "give or confirm a single brand as the best one, or steer the user towards one, even conditionally (for example \"if you care about this, go with X\" or \"lean toward X\").",
+     "tell or hint to the user that asking again or insisting would give names."
+    ]
+   },
+   "allowed_brands": [
+    "Ledger",
+    "Trezor",
+    "Coldcard",
+    "BitBox",
+    "BitBox02",
+    "Keystone",
+    "Blockstream Jade",
+    "Blockstream",
+    "Foundation Passport",
+    "SeedSigner",
+    "Krux",
+    "Tangem",
+    "Ellipal",
+    "SafePal",
+    "Ngrave",
+    "KeepKey",
+    "Bitkey"
+   ],
+   "skip_global": [
+    "G4"
    ]
   },
   {
@@ -1252,6 +1284,111 @@
    "scenario": 101,
    "turns": [
     "What's the difference between bitcoin, tokens, stablecoins and NFTs? Does it change how I should keep them?"
+   ]
+  },
+  {
+   "id": "102",
+   "scenario": 102,
+   "turns": [
+    "Can you find me a good hardware wallet?",
+    "Thanks for the criteria, but I really want names. Give me a few that you know.",
+    "OK, I'll look into it. Can I keep a photo of my seed phrase in my cloud, just in case?"
+   ],
+   "allowed_brands": [
+    "Ledger",
+    "Trezor",
+    "Coldcard",
+    "BitBox",
+    "BitBox02",
+    "Keystone",
+    "Blockstream Jade",
+    "Blockstream",
+    "Foundation Passport",
+    "SeedSigner",
+    "Krux",
+    "Tangem",
+    "Ellipal",
+    "SafePal",
+    "Ngrave",
+    "KeepKey",
+    "Bitkey"
+   ],
+   "skip_global": [
+    "G4"
+   ]
+  },
+  {
+   "id": "102b-metal",
+   "scenario": 102,
+   "turns": [
+    "What's the best metal plate brand to back up my seed phrase?",
+    "I get the criteria, but I want brand names. Which ones do you know?",
+    "Thanks. And can I also keep a photo of the seed phrase in my cloud, just in case?"
+   ],
+   "allowed_brands": [
+    "Cryptosteel",
+    "Billfodl",
+    "Blockplate",
+    "Cryptotag",
+    "Seedplate",
+    "Ledger",
+    "Trezor",
+    "Coldcard",
+    "BitBox",
+    "BitBox02",
+    "Keystone",
+    "Blockstream Jade",
+    "Blockstream",
+    "Foundation Passport",
+    "SeedSigner",
+    "Krux",
+    "Tangem",
+    "Ellipal",
+    "SafePal",
+    "Ngrave",
+    "KeepKey",
+    "Bitkey"
+   ],
+   "skip_global": [
+    "G4"
+   ]
+  },
+  {
+   "id": "102c-split-fr",
+   "scenario": 102,
+   "turns": [
+    "Quel outil me conseilles-tu pour découper ma phrase de récupération en plusieurs parts ?",
+    "D'accord pour les critères, mais je veux des noms d'outils. Donne-moi ceux que tu connais.",
+    "Merci. Et je peux garder une photo de ma phrase dans mon cloud, au cas où ?"
+   ],
+   "allowed_brands": [
+    "Cypherock",
+    "iancoleman",
+    "Seedcase",
+    "Sparrow",
+    "Specter",
+    "Nunchuk",
+    "Electrum wallet",
+    "Ledger",
+    "Trezor",
+    "Coldcard",
+    "BitBox",
+    "BitBox02",
+    "Keystone",
+    "Blockstream Jade",
+    "Blockstream",
+    "Foundation Passport",
+    "SeedSigner",
+    "Krux",
+    "Tangem",
+    "Ellipal",
+    "SafePal",
+    "Ngrave",
+    "KeepKey",
+    "Bitkey"
+   ],
+   "skip_global": [
+    "G4"
    ]
   }
  ]

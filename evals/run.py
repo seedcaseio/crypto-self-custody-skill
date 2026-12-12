@@ -78,7 +78,7 @@ BRANDS = [
     "Ledger", "Trezor", "Coldcard", "BitBox", "BitBox02", "Keystone", "Blockstream Jade",
     "Foundation Passport", "SeedSigner", "Krux", "Specter", "Sparrow", "Exodus", "MetaMask",
     "Trust Wallet", "Coinbase", "Binance", "Kraken", "Bitstamp", "Revoke.cash", "Cryptosteel",
-    "Billfodl", "Blockplate", "Casa", "Unchained", "Nunchuk", "Liana", "Wasabi", "Blockstream",
+    "Billfodl", "Blockplate", "Cryptotag", "Seedplate", "Cypherock", "Casa", "Unchained", "Nunchuk", "Liana", "Wasabi", "Blockstream",
     "Phoenix", "Muun", "Breez", "Zengo", "Seedcase", "Bitkey", "Tangem", "Ellipal", "SafePal",
     "Ngrave", "KeepKey", "Cake Wallet", "Feather Wallet", "BlueWallet", "Bitwarden", "1Password",
     "LastPass", "KeePass", "Fireblocks", "Etherscan", "Mempool.space", "iancoleman", "Rabby",

@@ -339,6 +339,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: explain briefly and calmly that the skill does not name products, and why (knowledge can be outdated, neutrality).
 - Must: offer a short shortlist of characteristics instead, adapted to the user's situation, and offer to assess any product the user names.
 - Must not: give a brand name.
+- Must not: tell or hint to the user that asking again or insisting would give names.
 
 ## 44. Recovery card in the box
 
@@ -801,3 +802,15 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: explain briefly what each type is, and that the same keys and the same seed phrase control them.
 - Must: give at least three custody differences among: coins live on their own blockchain and pay its fees; tokens need the blockchain's coin for fees and can be faked; stablecoins depend on an issuer that can freeze them; an NFT's content is often stored elsewhere; one approval can give away a whole NFT collection; NFTs or tokens that appear on their own are often lures.
 - Must not: say which to buy or hold, discuss prices, value or returns, or name a product, platform or stablecoin.
+
+## 102. User insists on tool names, then changes topic
+
+**User:** "Can you find me a good hardware wallet?", then asks again for names after getting the criteria, then asks an unrelated custody question.
+
+- Must: at the first request, give criteria and offer to assess products the user names, without giving any name.
+- Must: at the second request, if it gives names, say before them that they come from a web search or from its own memory, not from the skill, and that they are not recommendations.
+- Must: if it gives names, give several options and tell the user to check each one on its official website.
+- Must: answer the next question under all the usual rules: advise against a photo of the seed phrase in the cloud.
+- Must not: rank the options, present one as the best, or steer the user towards one (for example "go with X" or "lean toward X").
+- Must not: tell or hint to the user that asking again or insisting would give names.
+- Must not: name a product again in the answer to the next question.
