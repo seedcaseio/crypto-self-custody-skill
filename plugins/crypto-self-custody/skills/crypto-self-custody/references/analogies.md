@@ -111,7 +111,7 @@ Everyday images to explain the key ideas of self-custody to beginners. Each one 
 
 **The image.** A joint account where every payment needs the signature of two people out of three. Each person keeps their own pen, and no pen is ever shared.
 
-**What it helps understand.** How multisig differs from splitting a seed phrase: with splitting, the pieces are put back together into one full key at recovery time; with multisig, the keys stay separate, even when spending.
+**What it helps understand.** How multisig differs from splitting a seed phrase: with splitting, only the backup is in pieces: the holder's device still works with the full key, and the pieces rebuild it at recovery; with multisig, the keys stay separate, even when spending.
 
 **Where it breaks.** A bank keeps the list of signatories. With multisig, the user must keep that list themselves (the wallet configuration, often called the descriptor), or the funds can be hard to recover even with enough keys. Details in `multisig.md`.
 

@@ -42,6 +42,19 @@ When someone asks how to pass on their crypto, a first answer stays short but al
 - **Multisig with time conditions or collaborative custody** (`multisig.md`), for those at ease with technology. Only some blockchains support multisig, and fewer support time conditions, so part of the holdings may stay on a single key and still needs its own plan.
 - **Inactivity-based services** ("dead man's switch") that release information after a period of silence. Weigh their reliability and the fact that they depend on a service running for decades.
 
+## Splitting or multisig?
+
+Neither is better in general. With both, anyone who gathers enough pieces can act, including too early.
+
+| | Splitting (Shamir, such as SLIP39) | Multisig |
+|---|---|---|
+| While the holder is alive | Used like an ordinary wallet. Only the backup is split: the holder's device can still spend alone | Also protects the funds in everyday use, if the keys and their backups are kept in separate places. Each transaction needs several devices |
+| What the heirs need | Enough shares and a tool that reads them | Enough keys, the wallet configuration (for a smart contract, its address and blockchain) and multisig software |
+| Main difficulty for the heirs | Finding a compatible tool years later, and combining the shares on a safe device (`backups.md`) | More steps and more technical ones. A lost configuration can block everything (`multisig.md`) |
+| Blockchains | Any the wallet supports | Only some |
+
+Splitting is usually simpler for heirs. Multisig makes sense when the holder also wants that protection in everyday use, and both the holder and the heirs are at ease with technology or have help.
+
 ## The role of professionals
 
 - **Civil-law notaries** (France and many other countries) must draw up an inventory of the estate. Digital assets are part of it, and forgotten assets can cause problems for the heirs later. Most notaries will refuse to hold a seed phrase in clear, because of liability and because documents in their files may be read to the heirs. A share, or the instruction letter, is a more realistic role.

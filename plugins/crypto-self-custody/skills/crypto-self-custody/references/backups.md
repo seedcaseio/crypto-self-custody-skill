@@ -74,7 +74,7 @@ The cryptographic answer, published by Adi Shamir in 1979. The secret is turned 
 
 What Shamir does not do:
 
-- It does not protect the moment of reconstruction: the full secret exists again in one place.
+- It does not protect the wallet in use: only the backup is split, and the device that signs still works with the full secret.
 - It does not let shares from two different splits be mixed. Each split is a separate set.
 - It is only as good as its implementation and its randomness. Shamir is easy to get subtly wrong.
 
@@ -84,9 +84,9 @@ What Shamir does not do:
 - **Too high:** too many shares must survive and be found. Think about decades, not months.
 - **Count the places, not only the people.** Two shares in the same house are one fire away from being lost together.
 
-### The moment of reconstruction
+### Combining shares safely
 
-When shares are combined, the full seed phrase exists again in one place. That moment is the weakest point of the whole system.
+Combining shares gives back the full secret, which is their purpose. The risk is where and how it is done: often in a hurry, sometimes by heirs who have never done it, on an unsafe device or with the "help" of a scammer.
 
 - Combine on the hardware wallet that supports the standard, or on a dedicated offline device (`choosing-a-wallet.md`, "Entering a seed phrase into a device"). Never on a phone or computer connected to the internet, never on a website.
 - After reconstruction for a real need (inheritance, lost device), consider moving the funds to a new wallet and making a new set of shares.
@@ -101,6 +101,10 @@ Use a published standard, implemented by more than one independent tool. A home-
 
 - **Same standard does not mean compatible tools.** Two tools can use the same share format but split different things, and shares from one may rebuild a valid-looking but empty wallet in the other. Never tell a user that shares made with one tool can be read by another unless both tools' documentation states it explicitly (`evaluating-tools.md`).
 - **For a horizon of decades,** check that an independent, open-source tool can read the shares, in case the device or its maker disappears.
+- **When SLIP39 comes up, say these three things:**
+  - Its shares are not BIP39 words: they use their own word list, so they cannot be entered as an ordinary seed phrase.
+  - Only a few hardware wallets support it natively, and an existing BIP39 wallet does not "become" SLIP39: it takes a new wallet and moving the funds to it.
+  - Before choosing it, check that an independent, open-source tool can read the shares, not only the device that made them.
 - **Never split or combine shares on a website,** with a real seed phrase.
 
 ## 5. Physical media
@@ -199,12 +203,11 @@ Most wallets use BIP39, but not all. The same number of words does not mean the 
 
 SLIP39 is the most widespread Shamir standard for wallets. It was created by a hardware wallet maker and published openly.
 
-- **Shares are not BIP39 words.** They come from a different list of 1,024 words, and each share has 20 words (for a 128-bit secret) or 33 words (256-bit). Each share carries a strong checksum and an identifier of its set.
+- **Share format.** Words come from a list of 1,024, and each share has 20 words (for a 128-bit secret) or 33 words (256-bit). Each share carries a strong checksum and an identifier of its set.
 - **Groups:** shares can be organised into groups with their own thresholds.
 - **A built-in passphrase option** protects the secret, with the same risk as any passphrase: forget it and the funds are gone.
-- **Native support is limited.** Only a few hardware wallets create and restore SLIP39 shares natively. For a horizon of decades, check that an independent, open-source tool can read the shares, in case the device or its maker disappears.
 - **There is no official website**, and none is needed. Online pages that split or combine SLIP39 shares exist: never use them with a real seed phrase. If such code is used at all, it is a downloaded, verified copy run on an offline device (see "Using open-source code for splitting" below).
-- **An existing BIP39 wallet does not "become" SLIP39.** A hardware wallet that creates SLIP39 shares natively generates a new wallet whose master secret is split directly: there is no BIP39 phrase at all. Moving to it means creating the new wallet and moving the funds.
+- **Native SLIP39 has no BIP39 phrase at all.** The device generates a new wallet and splits its master secret directly.
 - **Re-splitting an existing SLIP39 wallet** into new shares without moving funds is possible on some devices. The previous backup then remains valid, and must be retired or destroyed.
 
 ### Same standard does not mean compatible tools

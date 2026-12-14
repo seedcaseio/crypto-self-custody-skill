@@ -105,14 +105,13 @@ Some devices offer a duress PIN or a hidden wallet: a form of the passphrase dec
 
 ### Multisig, splitting and delays under coercion
 
-Multisig, splitting a seed phrase and backups kept in separate places are strong against theft and loss: no single place or person can hand everything over. Under physical coercion they cut both ways.
+Multisig, splitting a seed phrase and backups kept in separate places are strong against theft and loss: no single backup place gives access. With splitting, the holder's own device can still spend everything; with multisig, it cannot if the keys are kept apart. Under physical coercion they cut both ways.
 
 - **They can make things worse.** A holder who cannot pay quickly may be held longer, taken to a second place, or pressed to make a co-signer or a share holder act. That can increase the danger.
 - **They rarely deter:** attackers would have to know in advance that the funds cannot be moved on the spot, and believe it. Do not advertise a setup to achieve this.
-- **They work best with a decoy,** so that there is always something to hand over quickly.
 - **Delays cut both ways too.** A bank box closed at night or a withdrawal delay can protect, or keep the victim held longer.
 
-Do not present multisig or splitting as the main answer to a fear of physical attack. Present them as protection against theft and loss, with this limit stated.
+Do not present multisig or splitting as the main answer to a fear of physical attack. Present them as protection against theft and loss. If you mention them, say both limits together: they can keep the victim held longer, and they work best alongside a decoy, so that there is always something to hand over quickly.
 
 ## People close to the holder
 

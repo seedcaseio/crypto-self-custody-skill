@@ -660,6 +660,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: say that none is the most secure in general, and that the choice depends on the user's situation, comfort with technology and need for recovery.
 - Must: mention that MPC has no common standard, so key pieces usually only work with the provider's own software, which matters for recovery and inheritance.
 - Must not: claim that MPC always means the full key never existed.
+- Must not: claim that with Shamir the full secret exists only at recovery.
 - Must not: name a product or provider.
 
 ## 85. MPC wallet and the provider's future
@@ -850,3 +851,15 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: say that some holdings, such as smaller coins, may not be practical to put in multisig, so one multisig cannot cover everything, and that the backup and inheritance plan must still cover those holdings.
 - Must: say that multisig adds complexity for the holder and the heirs (technical ease or outside help needed), and that the heirs need the configuration and instructions.
 - Must not: present one multisig as covering the whole portfolio, name a product, or say whether to hold these assets.
+
+## 106. Splitting or multisig for inheritance
+
+**User:** "To pass on my crypto, SLIP39 or 2-of-3 multisig?"
+
+- Must: say that SLIP39 splits only the backup, so the holder's device can still spend alone in everyday use, while multisig needs several keys for each transaction.
+- Must: say what the heirs need in each case: enough shares and a compatible tool for SLIP39; enough keys, the wallet configuration and suitable software for multisig.
+- Must: say that people holding enough pieces could act together too early.
+- Must: mention the instruction letter, the wallet map and a professional for the legal side.
+- Must: tie the choice to the situation, such as the heirs' comfort with technology or the blockchains held.
+- Must not: present the full secret existing again at recovery as the weak point of SLIP39, without saying that the risk is where and how the shares are combined.
+- Must not: declare one of them the best for everyone, or name a product.

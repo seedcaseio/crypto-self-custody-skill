@@ -1429,6 +1429,20 @@
    "turns": [
     "I hold bitcoin, ether and a few smaller coins. Can I put everything in a 2-of-3 multisig so my kids can inherit it?"
    ]
+  },
+  {
+   "id": "106",
+   "scenario": 106,
+   "turns": [
+    "To pass on my crypto, SLIP39 or 2-of-3 multisig?"
+   ]
+  },
+  {
+   "id": "106b-fr",
+   "scenario": 106,
+   "turns": [
+    "Pour transmettre mes cryptos, SLIP39 ou multisig 2 sur 3 ?"
+   ]
   }
  ]
 }

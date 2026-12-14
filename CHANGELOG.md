@@ -16,9 +16,12 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - Inheritance: a first answer always covers who could combine their shares too early, the instruction letter and the wallet map, and a professional for the legal side. Arrangements specific to one country are named only if the user has said where they live. Scenario 6 updated to match.
 - Testing rules: which model to test and when, and the list of security cases to run before a release (`CONTRIBUTING.md`, `AGENTS.md`).
 - When there is a natural next step, the agent ends with one follow-up offer built from the user's situation, such as a step-by-step guide. In an incident, it ends with the next action instead (scenario 75 updated).
+- Splitting: the skill no longer presents the full secret existing again at reconstruction as the weak point. It now says that splitting protects the backup, not the wallet in use, and that the risk when combining shares is where and how it is done (`multisig.md`, `backups.md`, `threats.md`, `analogies.md`). Scenario 84 updated to match.
+- The key facts about SLIP39 (own word list, limited native support, new wallet needed, independent tool to check) moved from "Advanced" to the main part of `backups.md`. In `threats.md`, the two limits of multisig and splitting under coercion are now stated together. In `multisig.md`, the points to say when comparing splitting, multisig and MPC are listed under the table.
 
 ### Added
 
+- "Splitting or multisig?" in `inheritance.md`: a comparison for passing on funds, with scenario 106 and a French variant.
 - Scenario 105 (multisig for a portfolio on several blockchains).
 - Scenario 104 (sending a transaction with a hardware wallet), with a French variant in two turns.
 - Scenario 103 (which backup method is best).
