@@ -4,11 +4,25 @@ A backup is not set up once and forgotten. Lives change, people move, devices an
 
 ## Testing a backup without exposing it
 
-Test right after creating or changing a backup, then periodically.
+Many people write a backup and never test it. A copying mistake (a missing, misspelled or swapped word) then shows only on the day the backup is needed.
+
+Testing means entering the words again and checking two things. Both matter:
+
+1. **The words work as written.** Read them from the backup itself, word by word, never from memory, and the wallet accepts them.
+2. **They open the same wallet.** The first receiving address is identical to the one noted at the start.
+
+Accepted words are not enough: some mistakes go undetected, and a mistyped passphrase opens another, empty wallet with no error. Confirming a few words during the device's setup is not this test.
+
+Test right after creating or changing a backup, then periodically. In an incident, move the funds first and test afterwards (`incident-response.md`).
 
 - **Before sending funds**, note the first receiving address of the new wallet.
-- **Restore on a spare device, or reset the device only before any funds are sent**, from the written backup (and the passphrase, if any), and check that the first receiving address is identical. Afterwards, reset the spare device, or protect it like the main one: it now holds the keys. Never reset the only device of a funded wallet to test a backup: if the backup has an error, the funds are lost. Some devices offer a backup check that does not erase them.
-- **Do it on the hardware wallet itself, or on a spare one.** A dedicated offline device is an option for technically confident users (`choosing-a-wallet.md`, "Entering a seed phrase into a device"). Never type the seed phrase into a computer or phone connected to the internet for a test.
+- **Restore on a spare device that holds no other wallet, or reset the device only before any funds are sent**, from the written backup (and the passphrase, if any), and check that the first receiving address is identical. Afterwards, reset the spare device, or protect it like the main one: it now holds the keys. Never reset the only device of a funded wallet to test a backup: if the backup has an error, the funds are lost. Some devices offer a backup check that does not erase them.
+- **Do it on the hardware wallet itself, or on a spare one.** A dedicated offline device is an option for technically confident users (`choosing-a-wallet.md`, "Entering a seed phrase into a device"). Never type the seed phrase into a computer or phone connected to the internet for a test, with one exception below.
+- **Exception: a phone wallet's own seed phrase.** It was created on that phone, so it can be entered again in the same official app, only while the wallet is empty: note the first receiving address, remove the wallet from the app, restore it from the written backup, and compare. Never do this with a hardware wallet's seed phrase, on a website or in another app. If the phone wallet already holds funds, do not remove it: create a new wallet, test its backup while it is empty, then move the funds.
+- **If the test fails**, first check for a typing error, the passphrase, and that the same type of account is shown. A zero balance on the restored device does not mean the original wallet is empty: it may be showing another wallet. If it still fails and the original wallet never received any funds, start again with a new wallet and a new backup. If it has received funds, keep the working device and the old backup, never reset that device, and move the funds to a new wallet, created on another device, whose backup has been tested.
+- **Already funded and never tested?** This is common, and worth fixing calmly: use a spare device or the device's own backup check, as above. With neither, get a second device from an official source, and do not reset the first one meanwhile.
+  - If no first address was noted, look it up in the same account on the working device, or compare an address already used. Wallets often display a new address after each use, so a different current address does not mean the backup is wrong.
+  - A device's own backup check may not cover the passphrase. Test its written copy too, by opening the wallet with it and comparing the address (`passphrase.md`).
 - **For shares**, test reconstruction with several different subsets (for 2 of 3: A+B, A+C, B+C), not only one.
 - **For multisig**, test that the configuration file plus the required keys rebuild the same wallet.
 

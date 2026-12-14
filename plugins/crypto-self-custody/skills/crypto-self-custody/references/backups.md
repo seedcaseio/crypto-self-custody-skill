@@ -169,9 +169,10 @@ A neutral label and a separate instruction letter work better than writing every
 
 A backup that has never been restored is a hope. Test right after creating it, before sending significant funds, then periodically. The method, which never exposes the seed phrase, is in `lifecycle.md`. In short:
 
-- note the first receiving address, restore on a spare device (or on the same device reset before any funds are sent), check that the address is identical; afterwards, reset the spare device, or protect it like the main one, since it now holds the keys;
+- note the first receiving address, then restore on a spare device that holds no other wallet (or on the same device reset before any funds are sent), entering the words exactly as written on the backup, not from memory;
+- check both that the wallet accepts the words and that the first receiving address is identical; afterwards, reset the spare device, or protect it like the main one, since it now holds the keys;
 - for shares, test several different subsets (for 2 of 3: A+B, A+C, B+C), not only one, before handing them out;
-- never type the seed phrase into an internet-connected computer or phone for a test.
+- never type the seed phrase into an internet-connected computer or phone for a test. The only exception is a phone wallet's own seed phrase, in the same official app, while the wallet is empty (`lifecycle.md`).
 
 ## Advanced
 

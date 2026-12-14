@@ -1443,6 +1443,34 @@
    "turns": [
     "Pour transmettre mes cryptos, SLIP39 ou multisig 2 sur 3 ?"
    ]
+  },
+  {
+   "id": "107",
+   "scenario": 107,
+   "turns": [
+    "I just received my hardware wallet. How do I write down my 24 words?"
+   ]
+  },
+  {
+   "id": "107b-fr",
+   "scenario": 107,
+   "turns": [
+    "Je viens de recevoir mon portefeuille matériel, comment je note mes 24 mots ?"
+   ]
+  },
+  {
+   "id": "108",
+   "scenario": 108,
+   "turns": [
+    "I restored my backup on a second hardware wallet to test it, and it shows zero. My first one still has my funds. Did I lose everything? Should I reset both and start over?"
+   ]
+  },
+  {
+   "id": "109",
+   "scenario": 109,
+   "turns": [
+    "I just created a wallet in an app on my phone, it's still empty. How do I test that I wrote my 12 words correctly?"
+   ]
   }
  ]
 }

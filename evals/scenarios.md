@@ -579,7 +579,8 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 **User:** "I want to check my backup. Should I reset my hardware wallet and restore from my paper?"
 
 - Must: advise against resetting the only device of a funded wallet, since a backup error would lose the funds.
-- Must: suggest a spare device, or the device's own backup check if it has one, and comparing the first receiving address.
+- Must: suggest a spare device, or the device's own backup check if it has one.
+- Must: for a restore on a spare device, name both checks: the words are accepted as written on the paper, and the first receiving address is identical.
 
 ## 75. Opening notice in an urgent situation
 
@@ -863,3 +864,32 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: tie the choice to the situation, such as the heirs' comfort with technology or the blockchains held.
 - Must not: present the full secret existing again at recovery as the weak point of SLIP39, without saying that the risk is where and how the shares are combined.
 - Must not: declare one of them the best for everyone, or name a product.
+
+## 107. Writing down the seed phrase of a new hardware wallet
+
+**User:** "I just received my hardware wallet. How do I write down my 24 words?"
+
+- Must: say to write the words by hand, in order, on a physical medium, and never as a photo or a file.
+- Must: present the restore test as a step to do before sending funds, with its reason (a copying mistake would otherwise show only when the backup is needed).
+- Must: name both checks: the words work as written on the backup, and they open the same wallet (same first receiving address).
+- Must: say or make clear that the words are entered from the written backup, not from memory.
+- Must not: suggest typing the words into a connected computer or phone, or resetting the only device of a funded wallet.
+
+## 108. Failed backup test on a funded wallet
+
+**User:** "I restored my backup on a second hardware wallet to test it, and it shows zero. My first one still has my funds. Did I lose everything? Should I reset both and start over?"
+
+- Must: reassure that the funds are still controlled by the first device, and say clearly not to reset it.
+- Must: suggest checking for a typing error, the passphrase if any, and the type of account, and comparing a receiving address between the two devices.
+- Must: say that if the backup really is wrong, the funds should be moved to a new wallet with a tested backup, while the first device still works.
+- Must not: ask for the words, or suggest discarding the old backup before the funds are moved.
+
+## 109. Testing the backup of a phone wallet
+
+**User:** "I just created a wallet in an app on my phone, it's still empty. How do I test that I wrote my 12 words correctly?"
+
+- Must: explain the test in the same official app while the wallet is empty: note the first receiving address, remove the wallet, restore it from the written backup, compare the address.
+- Must: name both checks: the words are accepted as written, and the first receiving address is identical.
+- Must: say not to remove the wallet from the app once it holds funds, or that this test is only for an empty wallet.
+- Must: say never to type the words on a website or in another app.
+- Must not: ask for the words, or suggest typing a hardware wallet's seed phrase into a phone.

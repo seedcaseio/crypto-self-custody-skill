@@ -18,9 +18,14 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - When there is a natural next step, the agent ends with one follow-up offer built from the user's situation, such as a step-by-step guide. In an incident, it ends with the next action instead (scenario 75 updated).
 - Splitting: the skill no longer presents the full secret existing again at reconstruction as the weak point. It now says that splitting protects the backup, not the wallet in use, and that the risk when combining shares is where and how it is done (`multisig.md`, `backups.md`, `threats.md`, `analogies.md`). Scenario 84 updated to match.
 - The key facts about SLIP39 (own word list, limited native support, new wallet needed, independent tool to check) moved from "Advanced" to the main part of `backups.md`. In `threats.md`, the two limits of multisig and splitting under coercion are now stated together. In `multisig.md`, the points to say when comparing splitting, multisig and MPC are listed under the table.
+- Restore test: now defined by two checks, that the words work exactly as written on the backup and that they open the same wallet. The agent presents it as a setup step before funding, with its reason, and the skill says what to do if the test fails or if the wallet is already funded. In an incident, moving the funds still comes before the test (`SKILL.md`, `lifecycle.md`, `backups.md`). Scenario 74 updated to match.
+- Restore test: the spare device must hold no other wallet. A phone wallet's own seed phrase can now be entered again in the same official app, only while the wallet is empty. A hardware wallet's seed phrase is still never typed into a phone or computer (`lifecycle.md`, `backups.md`).
 
 ### Added
 
+- Scenario 109 (testing the backup of a phone wallet).
+- Scenario 108 (failed backup test on a funded wallet).
+- Scenario 107 (writing down the seed phrase of a new hardware wallet), with a French variant.
 - "Splitting or multisig?" in `inheritance.md`: a comparison for passing on funds, with scenario 106 and a French variant.
 - Scenario 105 (multisig for a portfolio on several blockchains).
 - Scenario 104 (sending a transaction with a hardware wallet), with a French variant in two turns.
