@@ -45,7 +45,7 @@ Once a year is a reasonable rhythm. Check that:
 - **A guardian dies, falls out with the holder, or moves far away:** their share stays valid, and old and new shares cannot be mixed. If it may be lost or misused, make a new set and, depending on the threshold and the risk, move the funds to a new seed phrase first.
 - **Birth, marriage, new heirs:** the plan may no longer match the wishes.
 - **Significant change in the amount held:** the right level on the ladder may change (`SKILL.md`).
-- **A wallet or tool is discontinued:** check that backups remain usable with an independent, open-source tool, or migrate.
+- **A wallet or tool is discontinued:** check in its documentation that the backups can still be used without it, or migrate. Never type a hardware wallet's seed phrase into a website, or a phone or computer connected to the internet, to check (`incident-response.md`).
 - **Shared holdings (a couple, partners, a small company):** decide who can act alone, and what happens if one of them leaves or dies. A multisig with one key each is one option (`multisig.md`); for a company, get professional advice.
 - **Any suspicion of exposure:** see `incident-response.md`.
 
@@ -67,7 +67,7 @@ Whatever the choice: test the setup before leaving, and update the wallet map so
 - After a reconstruction done for a real need.
 - When migrating to a different splitting scheme or multisig setup.
 
-Starting over means: new wallet, new seed phrase, new backups written (and tested before significant amounts), move funds, update the wallet map, then retire the old backups.
+Starting over means: new wallet, new seed phrase, new backups written (and tested before any funds are sent, except in an incident), move funds, update the wallet map, then retire the old backups.
 
 ## Informing guardians
 

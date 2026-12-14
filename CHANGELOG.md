@@ -21,9 +21,16 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - Restore test: now defined by two checks, that the words work exactly as written on the backup and that they open the same wallet. The agent presents it as a setup step before funding, with its reason, and the skill says what to do if the test fails or if the wallet is already funded. In an incident, moving the funds still comes before the test (`SKILL.md`, `lifecycle.md`, `backups.md`). Scenario 74 updated to match.
 - Restore test: the spare device must hold no other wallet. A phone wallet's own seed phrase can now be entered again in the same official app, only while the wallet is empty. A hardware wallet's seed phrase is still never typed into a phone or computer (`lifecycle.md`, `backups.md`).
 - Inheritance: when rehearsing the plan, heirs are told who to contact to reach the guardians, no longer who the guardians are, so that they cannot gather the shares early (`inheritance.md`).
+- Incidents (`incident-response.md`): never reset the only working device, where to move funds when no trusted device is available, keep fee money for tokens, hand-cut word lists are not Shamir shares, and what to do with a discontinued wallet. For a forgotten PIN, always say that the maker can neither reset it nor read the keys. Scenarios 53, 90 and 96 updated to match.
+- Passphrase: it protects a stolen seed phrase only if it is long and random, and only buys time (`passphrase.md`).
+- Backups: no seed phrase in clear on an ordinary NFC tag, encrypted cloud backups of phone wallets are explained but not recommended, and the restore test comes before any funds are sent, even a test amount (`backups.md`, `choosing-a-wallet.md`, `everyday-use.md`, `lifecycle.md`).
+- A duress PIN can erase or disable some devices (`threats.md`, `glossary.md`). One professional should not hold both a share and all the locations (`inheritance.md`).
+- Agents with web access do not look up tax rules, in line with rule 7 (`SKILL.md`).
 
 ### Added
 
+- What to do after running a suspicious program or giving remote access (`incident-response.md`). Scenario 115.
+- Scenarios 114 (seed phrase lost, only one device) and 116 (stolen metal plate, weak passphrase). 114 to 116 join the security cases in `CONTRIBUTING.md`.
 - Inheritance: "Tell someone now" in `inheritance.md`, on what to tell a trusted person while the holder is alive, and what to keep back. Scenario 110.
 - "Bitcoin staking" offers: Bitcoin has no staking of its own, and what to ask about such an offer (`defi-basics.md`). Scenario 111.
 - Recovery services from wallet makers: what leaving the service off changes, and the trust in firmware that remains (`custodial-and-recovery.md`). Scenario 112.

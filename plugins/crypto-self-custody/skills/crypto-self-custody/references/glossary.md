@@ -54,7 +54,7 @@
 
 **Descriptor (wallet descriptor, output descriptor).** A text that fully describes a wallet's structure, essential to rebuild a multisig or timelocked wallet.
 
-**Duress PIN.** On some devices, a second PIN that opens a decoy or hidden wallet. Same limits as a decoy wallet. See `threats.md`.
+**Duress PIN.** On some devices, a second PIN that opens a decoy or hidden wallet, or on some devices erases or disables the device. Same limits as a decoy wallet. See `threats.md`.
 
 **Electrum seed format.** A seed phrase format using the same English word list as BIP39 but a different scheme. Most other wallets cannot restore it.
 

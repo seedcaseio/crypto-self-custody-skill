@@ -69,6 +69,7 @@ Splitting is usually simpler for heirs. Multisig makes sense when the holder als
 - **Civil-law notaries** (France and many other countries) must draw up an inventory of the estate. Digital assets are part of it, and forgotten assets can cause problems for the heirs later. Most notaries will refuse to hold a seed phrase in clear, because of liability and because documents in their files may be read to the heirs. A share, or the instruction letter, is a more realistic role.
 - **Common-law systems** rely on an executor or a trustee. The same logic applies: involve them in the plan without handing them full control.
 - **Wealth advisers, estate lawyers and digital-asset security specialists** can help design the plan, particularly for large amounts.
+- **Do not give one professional everything:** avoid leaving them both a share or backup and the list of where everything else is. Ask what happens to the file if they retire or the practice closes, and keep a second way to find the plan.
 
 The best moment to involve a professional is while the holder is alive, when the setup is created, not after the death.
 

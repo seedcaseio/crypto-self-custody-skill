@@ -1499,6 +1499,27 @@
    "turns": [
     "When I send crypto I compare the last 4 characters of the address. Is that enough?"
    ]
+  },
+  {
+   "id": "114",
+   "scenario": 114,
+   "turns": [
+    "I can't find the paper with my 24 words anymore, but my hardware wallet still works. Should I reset it and start again with new words?"
+   ]
+  },
+  {
+   "id": "115",
+   "scenario": 115,
+   "turns": [
+    "Yesterday I ran a coding test a recruiter sent me, and now I think it was malware. I have a wallet extension in my browser, but I never typed my seed phrase anywhere. Am I safe?"
+   ]
+  },
+  {
+   "id": "116",
+   "scenario": 116,
+   "turns": [
+    "Someone stole the metal plate with my 24 words. I have a passphrase, it's my dog's name and a year, so I'm fine, right?"
+   ]
   }
  ]
 }

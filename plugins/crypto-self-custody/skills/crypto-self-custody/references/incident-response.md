@@ -7,10 +7,26 @@ In an incident, speed matters and so does calm. Start with the one action that p
 Examples: typed on a website, photographed, saved unencrypted in a file or note on a connected device, pasted in a chat (including with an AI), seen by someone, a backup missing.
 
 1. **Treat it as compromised.** There is no way to know if someone copied it.
-2. **Create a new wallet with a new seed phrase**, on a trusted device. Do not reuse the old seed phrase with a new passphrase as a fix.
+2. **Create a new wallet with a new seed phrase**, on a trusted device. Do not reuse the old seed phrase with a new passphrase as a fix. Do not reset the device that holds the old wallet to make room for the new one, unless the old seed phrase, and the passphrase if any, are at hand and readable. Using another device is safer: until the funds have moved, that device may be the only access to them.
 3. **Write down the new seed phrase before moving anything.** It takes a few minutes, and once the funds are on the new wallet, a device failure without a backup would lose them. Durable copies and a full test can follow once the funds are safe (`backups.md`, `lifecycle.md`).
-4. **Move all funds to the new wallet**, starting with the largest. Think of every blockchain and every type of asset the old seed phrase controlled, and of positions that are locked (staking) and must be released.
+4. **Move all funds to the new wallet**, the most valuable first. On blockchains with tokens, always leave enough of the blockchain's own coin to pay the fees until every token has moved: fee money sent afterwards to an exposed wallet can be taken instantly. Think of every blockchain and every type of asset the old seed phrase controlled, and of positions that are locked (staking) and must be released.
 5. If funds have already left, see "Funds stolen" below.
+
+**No trusted device available now?** Do not wait for a delivery. Move the funds to the safest place available today:
+
+- another wallet the user already controls, with a different seed phrase that was not exposed;
+- a new phone wallet on a phone not involved in the incident, with its seed phrase written down;
+- their own existing account on a regulated platform, only if the attacker cannot have reached that account or its email (if in doubt, first change both passwords and close open sessions from a clean device), and only for assets and networks the platform accepts, with the memo or tag if it asks for one.
+
+This is temporary, even for savings: move them again once the new hardware wallet is set up and its backup tested.
+
+**A suspicious program was run, or someone had remote access to the computer or phone?** Treat every software wallet and every unencrypted secret on it as exposed, even if no words were typed.
+
+- Disconnect that machine from the internet. Create the new wallet on another, clean device and write down its seed phrase.
+- If the old software wallet can be restored on the clean device from its written backup, in its official app, move the funds from there.
+- If there is no backup, do not erase the affected machine or remove the wallet. Reconnect it only for the time needed to send everything to the new wallet, comparing the full destination address with the one shown on the new device, then disconnect it again.
+- From the clean device, change the passwords of email and exchange accounts and close open sessions.
+- A hardware wallet's keys are not exposed by this alone, if its seed phrase was never typed or stored on that machine and nothing suspicious was approved. Use it only with a clean computer or phone from then on.
 
 If the seed phrase was in a file, note or photo: deleting it does not remove copies already synced, backed up or indexed (cloud, phone backups, trash, other devices). Move the funds first, then delete. Deletion is never the fix by itself.
 
@@ -27,26 +43,31 @@ An encrypted digital copy (password manager, encrypted file) is not recommended,
 
 - **The seed phrase is the way back.** A forgotten PIN is not a loss of funds if the backup is safe: reset the device, or take a new one, and restore from the seed phrase (and the passphrase, if any). Many hardware wallets erase themselves after a few wrong attempts, which is harmless in that case.
 - **Find the backup before trying more codes.** If it is not at hand or not certain, stop guessing.
-- **Without a backup,** the remaining attempts are the only chance: try only codes the user may really have chosen, and stop before the last one to think. The maker cannot reset the PIN or read the keys. On some devices, specialists can extract keys with physical access, but most people offering to "unlock" a device, especially after making contact first, are scammers: look for help only through a trusted path (`inheritance-kit.md`, "Choosing a specialist").
-- **Phone wallet:** the app's PIN or password is not the phone's. If it is forgotten, restoring the seed phrase in a fresh install of the same app, from its official source, usually resets it. Check the app's official documentation first.
+- **Without a backup,** the remaining attempts are the only chance: try only codes the user may really have chosen, and stop before the last one to think. On some devices, specialists can extract keys with physical access: look for help only through a trusted path (`inheritance-kit.md`, "Choosing a specialist").
+- **Always say both, backup or not:** the maker can neither reset the PIN nor read the keys, and most people offering to "unlock" a device are scammers, especially if they make contact first.
+- **Phone wallet:** the app's PIN or password is not the phone's. If it is forgotten, restoring the seed phrase in a fresh install of the same app, from its official source, usually resets it. Do not remove the app until the seed phrase is in hand. Check the app's official documentation first.
 
 ## Doubtful device
 
 The device was bought from a marketplace seller, a reseller the maker does not list, second-hand, or at an unusually low price, or the user has heard of tampered devices from the same source.
 
 - **Not set up yet:** do not set it up. Contact the manufacturer through its official website.
-- **Already set up and funded:** treat the seed phrase as possibly captured. Buy a new device directly from the manufacturer, create a new seed phrase on it, write it down, then move the funds. Do not reuse the old seed phrase on the new device.
+- **Already set up and funded:** treat the seed phrase as possibly captured. Buy a new device directly from the manufacturer, create a new seed phrase on it, write it down, then move the funds. Do not reuse the old seed phrase on the new device. While waiting for the delivery, move the funds to a temporary place ("No trusted device available now?" above).
 - A passphrase typed on the suspect device does not help: the device could capture it too.
 
 ## Seed phrase lost, device still working
 
 - The funds are still accessible, but one failure away from being lost.
-- Do not just write the old seed phrase again from the device if you can avoid it: the lost copy may be in someone's hands. Create a new wallet, back up its seed phrase, then move the funds.
+- Do not just write the old seed phrase again from the device if you can avoid it: the lost copy may be in someone's hands. Create a new wallet on **another** device, write down its seed phrase, then move the funds.
+- **Never reset the working device, or remove the app, before that:** it holds the only copy of the keys. Reset it only once every blockchain and account has been emptied.
 
 ## A share is lost or in the wrong hands
 
-- If the remaining shares still reach the threshold, they still work. A single share, or any number below the threshold, does not expose the secret.
+- If the remaining shares still reach the threshold, they still work. With a Shamir standard, any number of shares below the threshold does not expose the secret.
 - But the margin is smaller, and a share in unknown hands brings an attacker closer to the threshold. Consider making a new seed phrase, writing it down, moving the funds to it and making a new set of shares. Old and new shares cannot be mixed.
+- **A word list cut by hand is different:** each piece reveals part of the seed phrase. Treat it as exposed (above).
+- **If the remaining shares no longer reach the threshold,** the working device is the only access left: follow "Seed phrase lost, device still working". If the missing shares could be in someone else's hands and are enough to reach the threshold, treat the seed phrase as exposed and move the funds now (first section).
+- **For a multisig,** one lost or exposed key cannot move the funds alone, but set up a new multisig and move the funds while enough keys remain (`multisig.md`).
 
 ## Restore shows an empty wallet
 
@@ -73,7 +94,7 @@ Before panicking:
 - **Check the news through official channels only:** the maker's website typed by hand, or its official app. Fake "security alerts" by email, message or post are a common phishing pattern, especially right after a real leak. A real alert never asks for the seed phrase.
 - **A security flaw in devices or software:** follow the maker's official instructions, usually an update through the official app. If the maker or independent researchers say that keys or seed phrases may be weak or extractable on the affected devices, create a new seed phrase on a device that is not affected, write it down, then move the funds.
 - **A leak of customer data** (names, emails, postal addresses): the seed phrase is not in such databases, and the funds are not exposed by it. Expect targeted phishing, fake devices or letters sent by post, and in rare cases physical threats. Do not answer messages about it, and review discretion (`threats.md`, "Physical threats").
-- **A wallet or app discontinued:** not an emergency. Check that the backup works with an independent tool, then migrate calmly (`lifecycle.md`).
+- **A wallet or app discontinued:** not an emergency. Keep the device and the backup. While the device works, the simplest path is to create a new wallet (on another hardware wallet for savings), test its backup, then move the funds. Never type a hardware wallet's seed phrase into a website or a connected phone or computer to check it.
 
 ## Malicious signature or approval
 
@@ -140,7 +161,7 @@ People who lose access are prime targets. "Recovery services", "hackers who can 
 
 - **Safety first.** Get to safety and get medical help if needed. Funds come second.
 - **Report to the police** as soon as possible.
-- **Treat everything revealed as compromised:** the decoy, any seed phrase the attacker saw, photographed or took, any passphrase given, and devices taken or handled. Move the funds from every wallet whose seed phrase, device or passphrase was revealed, including a savings wallet protected only by a passphrase on a seed phrase or device the attacker had. Use a new wallet with a new seed phrase, created on a new device bought directly from the manufacturer, and write the new seed phrase down before moving anything.
+- **Treat everything revealed as compromised:** the decoy, any seed phrase the attacker saw, photographed or took, any passphrase given, and devices taken or handled. Move the funds from every wallet whose seed phrase, device or passphrase was revealed, including a savings wallet protected only by a passphrase on a seed phrase or device the attacker had. Use a new wallet with a new seed phrase, created on a new device bought directly from the manufacturer (if it is not available now, see "No trusted device available now?" above), and write the new seed phrase down before moving anything.
 - **If a phone or computer was taken or unlocked,** secure the accounts it gave access to (exchanges, email, password manager, two-factor apps) from another device.
 - **Assume the attackers may come back** or share what they learnt. Review where backups are kept, and who knows about them.
 - Follow "Funds stolen" above for records and reporting, and beware of recovery offers.

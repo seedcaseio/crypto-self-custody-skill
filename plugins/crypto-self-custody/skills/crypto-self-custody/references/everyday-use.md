@@ -11,7 +11,7 @@ For a beginner who asks where to begin, give a short path of the first steps, or
 1. **Understand what the seed phrase is:** whoever has it controls the funds, and nobody can reset it (`fundamentals.md`).
 2. **Choose a setup that fits the stakes,** starting from the simplest level of the ladder (`SKILL.md`, `choosing-a-wallet.md`).
 3. **Set up the wallet and write down the seed phrase** on durable media, never as a photo or a file (`backups.md`).
-4. **Test the backup before sending significant funds,** without exposing it (`lifecycle.md`, "Testing a backup without exposing it").
+4. **Test the backup before sending any funds, even a small test amount,** without exposing it (`lifecycle.md`, "Testing a backup without exposing it").
 5. **Make a small test transfer first,** then the rest (below).
 6. **Write a wallet map** without secrets, so that someone else could find everything one day (`wallet-map.md`).
 

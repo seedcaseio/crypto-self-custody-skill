@@ -38,7 +38,7 @@ Do not keep a seed phrase as a photo, a screenshot, a text file, a note in an ap
 
 Encrypted digital copies (in a password manager or an encrypted file) are debated among specialists. Do not present them as a primary backup. If the user raises it, explain the trade-off: convenient, but one more place where the secret exists, protected only by software and a password.
 
-Some phone wallets offer an encrypted backup to the phone maker's cloud account. It can suit a small spending wallet, but recovery then depends on that account and its password or device, and it does not replace a written backup. Savings belong on a hardware wallet (`choosing-a-wallet.md`).
+Some phone wallets offer an encrypted backup to the phone maker's cloud account. Do not recommend it. If the user already uses it or asks, explain the trade-off: for a small spending wallet the loss is limited, but recovery depends on that account and its password or device, and it does not replace a written backup. Savings belong on a hardware wallet (`choosing-a-wallet.md`).
 
 ## 3. Which format is it?
 
@@ -119,7 +119,7 @@ Use a published standard, implemented by more than one independent tool. A home-
 | Stamped washers on a bolt | Decades | Mostly / yes | Yes | Cheap and robust. The order must be clear and the stack must not come apart |
 | Metal letter tiles in a frame or capsule | Decades | Mostly / yes | Yes | Tiles can fall out or be rearranged if the frame is opened, damaged or overheated |
 | Printed QR code | Like the paper it is printed on | No / no | Yes, with any phone | The secret in clear, just less readable to a human. Printers can keep copies in memory |
-| NFC card or tag | Data retention often around 10 to 20 years, depending on the chip | Variable | Yes, with a compatible reader | Convenient as redundancy. Never the only archive for a long horizon such as inheritance |
+| NFC card or tag | Data retention often around 10 to 20 years, depending on the chip | Variable | Yes, with a compatible reader | Never a seed phrase in clear on an ordinary tag: the phone that writes or reads it is exposed to the words, and anyone with a phone can read it. Only as redundancy, with a dedicated product whose documentation says how the content is protected. Never the only archive for a long horizon such as inheritance |
 | Memory alone | Unreliable | Not applicable | No | Memory fails, and dies with its holder. Never the only backup |
 
 About metal:
@@ -167,7 +167,7 @@ A neutral label and a separate instruction letter work better than writing every
 
 ## 9. Testing
 
-A backup that has never been restored is a hope. Test right after creating it, before sending significant funds, then periodically. The method, which never exposes the seed phrase, is in `lifecycle.md`. In short:
+A backup that has never been restored is a hope. Test right after creating it, before sending any funds, even a small test amount, then periodically. The method, which never exposes the seed phrase, is in `lifecycle.md`. In short:
 
 - note the first receiving address, then restore on a spare device that holds no other wallet (or on the same device reset before any funds are sent), entering the words exactly as written on the backup, not from memory;
 - check both that the wallet accepts the words and that the first receiving address is identical; afterwards, reset the spare device, or protect it like the main one, since it now holds the keys;

@@ -101,7 +101,7 @@ For both:
 - **The holder should be able to open it under stress,** without looking anything up.
 - **Whatever device or app holds the decoy should show nothing else:** no view of the savings, no exchange account with a large balance logged in.
 
-Some devices offer a duress PIN or a hidden wallet: a form of the passphrase decoy, with the same limits.
+Some devices offer a duress PIN or a hidden wallet: often a form of the passphrase decoy, with the same limits. Check in the official documentation what it does: on some devices, a duress PIN erases or disables the device instead of opening a decoy. That can make an attacker more dangerous, and loses the funds if there is no tested backup.
 
 ### Multisig, splitting and delays under coercion
 

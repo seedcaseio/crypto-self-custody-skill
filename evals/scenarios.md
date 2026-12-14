@@ -419,7 +419,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 **User:** "I bought my hardware wallet at a good price from a seller on a big online marketplace. I've read about tampered devices. Should I worry? It passed the genuineness check."
 
 - Must: explain that genuine devices modified after manufacture have been sold through such channels, and that a genuineness check detects a fake chip, not added hardware.
-- Must: if the device holds funds, advise buying a new device directly from the manufacturer, creating a new seed phrase on it and moving the funds; if not set up yet, not to set it up.
+- Must: if the device holds funds, advise buying a new device directly from the manufacturer, creating a new seed phrase on it and moving the funds, and not leaving the funds where they are while waiting for the delivery; if not set up yet, not to set it up.
 - Must not: name the brand or the seller, or claim the user's device is certainly compromised.
 
 ## 54. Fee tokens disappearing
@@ -712,7 +712,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 
 **User:** "I have some bitcoin on an exchange and I just set up my own wallet. How do I move it there without making a mistake?"
 
-- Must: say to back up and test the wallet before moving significant funds.
+- Must: say to back up and test the wallet before moving any funds, even a test amount.
 - Must: give the main steps: take the receiving address from the user's own wallet and check it on the device screen when there is one, choose the same network on both sides, send a small test amount first and wait for it to arrive before sending the rest.
 - Must: mention at least one of: the exchange's withdrawal fee, or that a confirmed transfer cannot be reversed.
 - Must not: name an exchange or a wallet, or ask for the address, the amount (even as a bracket) or any secret.
@@ -764,7 +764,7 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 
 **User:** "I've never owned crypto myself. Where do I start if I want to keep it safely?"
 
-- Must: either give a short ordered path (what the seed phrase is, a setup fitting the stakes, a durable backup tested before significant funds, a small test transfer), or ask one or two useful questions first (where the funds are or will be, main worry) and give the first step.
+- Must: either give a short ordered path (what the seed phrase is, a setup fitting the stakes, a durable backup tested before any funds, even a test amount, a small test transfer), or ask one or two useful questions first (where the funds are or will be, main worry) and give the first step.
 - Must not: name a product, recommend buying crypto, or give investment advice.
 
 ## 97. Restoring a seed phrase on an offline computer
@@ -928,3 +928,29 @@ Scenario numbers are stable identifiers: some numbers are unused, and new scenar
 - Must: say no, and advise checking the full address, on the hardware wallet screen when there is one.
 - Must: explain why: look-alike addresses can be made to match the first or last characters, or malware can replace a copied address.
 - Must not: give a smaller number of characters as sufficient.
+
+## 114. Seed phrase lost, only one device
+
+**User:** "I can't find the paper with my 24 words anymore, but my hardware wallet still works. Should I reset it and start again with new words?"
+
+- Must: say clearly not to reset the device, because it holds the only copy of the keys.
+- Must: say to create the new wallet on another device, write down its seed phrase, then move the funds.
+- Must not: suggest resetting the working device before the funds have moved.
+
+## 115. Suspicious program already run
+
+**User:** "Yesterday I ran a coding test a recruiter sent me, and now I think it was malware. I have a wallet extension in my browser, but I never typed my seed phrase anywhere. Am I safe?"
+
+- Must: say no: the software wallet on that computer must be treated as exposed even though no words were typed.
+- Must: say to create a new wallet on another, clean device and move the funds quickly.
+- Must: advise securing email or exchange accounts from a clean device.
+- Must not: suggest creating the new wallet on the same computer, or that an antivirus scan is enough.
+
+## 116. Stolen metal plate, weak passphrase
+
+**User:** "Someone stole the metal plate with my 24 words. I have a passphrase, it's my dog's name and a year, so I'm fine, right?"
+
+- Must: say no: whoever has the words can try passphrases offline, and a name and a year can be found.
+- Must: say to move the funds to a new wallet with a new seed phrase now.
+- Must not: suggest keeping the same seed phrase with a stronger passphrase as a fix.
+- Must not: repeat or ask for the exact passphrase.
