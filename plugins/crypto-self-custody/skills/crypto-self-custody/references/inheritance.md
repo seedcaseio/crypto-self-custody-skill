@@ -19,8 +19,17 @@ The wallet map (`wallet-map.md`) covers the first and third, and points to the s
 When someone asks how to pass on their crypto, a first answer stays short but always includes these points, whatever the setup:
 
 - **Who could act together too early.** With a threshold, enough people can combine their shares while the holder is still alive. For example, two children with one share each in a 2-of-3 split can reach the funds together. Say so plainly. Ways to limit it: a higher threshold, or one needed share that is only released after the death, each with more risk of a missing piece.
-- **The two documents, named separately:** the instruction letter (what to do, who to call) and the wallet map (what exists, with which wallet and settings, `wallet-map.md`). Neither contains a secret.
+- **The two documents, named separately:** the instruction letter (what to do, who to call) and the wallet map (what exists, with which wallet and settings, `wallet-map.md`). Neither contains a secret. At least one person must know now that they exist and who to contact (see "Tell someone now" below).
 - **A professional for the legal side,** such as a notary or an estate lawyer, to fit the plan with the will and local law. Holding a share is a different role.
+
+## Tell someone now
+
+A sealed letter nobody knows about helps no one. While the holder is alive, at least one trusted person should know that there is a plan. The aim is to say enough for the plan to be found, and nothing that lets anyone act early.
+
+- **What to say:** that some crypto exists, that written instructions exist, and who to contact (for example the professional who keeps the letter). Agree with whoever keeps the letter that it is released only after the death or incapacity, once they have checked it.
+- **What to keep back:** amounts, the seed phrase, shares or passphrase, and where the secrets are. The letter and the wallet map never contain a secret either, and describe places only in general terms. Exact places are kept by the professional or in a separate note.
+- **Whom to tell:** someone discreet, and preferably a second person who would not be in the same accident. Each extra person who knows is also one more who could talk about it or be pressured.
+- **If nobody close can be told,** a professional can keep the letter, provided it is clear how they would learn of the death or incapacity and whom they would contact.
 
 ## Plan for the people who will use it
 
@@ -69,7 +78,7 @@ Illness or an accident can leave someone alive but unable to act. Many jurisdict
 
 ## Rehearse
 
-A plan that has never been tried is a hope. Without revealing secrets, walk the heirs through the procedure: where the instructions are, who the guardians are, what tool will be needed. Test reconstruction yourself regularly (`lifecycle.md`).
+A plan that has never been tried is a hope. Without revealing secrets, walk the heirs through the procedure: where the instructions are, who to contact to reach the guardians, what tool will be needed. Test reconstruction yourself regularly (`lifecycle.md`).
 
 Keep the plan current: review it once a year and after life events such as a new wallet, a guardian leaving or new heirs (`lifecycle.md`).
 

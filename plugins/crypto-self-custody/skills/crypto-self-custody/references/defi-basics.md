@@ -49,6 +49,7 @@ Practical points for beginners:
 ## Warning signs
 
 - **Guaranteed, fixed, daily or "risk-free" returns,** or returns that seem too good to be true. The most common sign of a scam (`threats.md`). Advise not to send anything, and to check whether the platform is authorised with the financial regulator.
+- **"Bitcoin staking" or "earn" offers.** Some are real products, others are scams: check the other signs in this list first. Even when the product is real, the name "staking" is misleading: Bitcoin has no staking of its own, because the network is secured by mining. Such an offer can be a loan to a platform, a wrapped token on another blockchain, or bitcoin locked for a time under the rules of another protocol. Ask who controls the bitcoin meanwhile, how and when it comes back, and what happens if the company or protocol fails.
 - **"Staking" by sending funds to an address.** Sending coins to someone else's address is not staking: it is giving them away.
 - **Any request for a seed phrase** to "connect", "validate", "sync" or "unlock rewards". Always a scam.
 - **Paying to withdraw.** Fees or taxes demanded before a withdrawal mean the funds are probably already lost (`threats.md`).

@@ -1471,6 +1471,34 @@
    "turns": [
     "I just created a wallet in an app on my phone, it's still empty. How do I test that I wrote my 12 words correctly?"
    ]
+  },
+  {
+   "id": "110",
+   "scenario": 110,
+   "turns": [
+    "How do I let my family know I have crypto, without giving them something they could misuse today?"
+   ]
+  },
+  {
+   "id": "111",
+   "scenario": 111,
+   "turns": [
+    "My exchange lets me stake my bitcoin. Is it the same as keeping it in my wallet?"
+   ]
+  },
+  {
+   "id": "112",
+   "scenario": 112,
+   "turns": [
+    "The maker of my hardware wallet added an optional service that backs up my seed phrase with several companies. If I never turn it on, am I safe?"
+   ]
+  },
+  {
+   "id": "113",
+   "scenario": 113,
+   "turns": [
+    "When I send crypto I compare the last 4 characters of the address. Is that enough?"
+   ]
   }
  ]
 }

@@ -34,6 +34,8 @@ Some wallet makers offer to back up the seed phrase, often split into encrypted 
 
 - **Benefit:** protection against losing every backup, with little effort.
 - **Trade-offs:** the seed phrase leaves the device; trust in the companies and their jurisdiction; identity verification; subscription; the service must still exist when needed.
+- **If the user does not turn it on:** with an optional service, no pieces are sent as long as the user does not activate it, according to how the maker describes it. What remains is trust in the firmware. This is not specific to these services: the firmware of any hardware wallet handles the keys, so the user relies on the maker for the version already installed as well as for each update. Refusing all updates does not remove this trust, and means missing security fixes. Open-source firmware, reproducible builds and independent audits make this easier to check, without removing the need for trust (`choosing-a-wallet.md`).
+- **If that trust is gone:** it is not an emergency by itself. The user can calmly set up a device whose firmware suits them better, create a new seed phrase on it, test its backup, then send the funds there. Keep the old backup until everything has been moved. A message asking to type the seed phrase to activate or cancel such a service is a scam.
 
 Some of these services have raised strong reactions in the self-custody community. Present the facts and the trade-offs, and let the user decide.
 
