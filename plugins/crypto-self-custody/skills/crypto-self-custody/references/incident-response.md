@@ -9,7 +9,7 @@ Examples: typed on a website, photographed, saved unencrypted in a file or note 
 1. **Treat it as compromised.** There is no way to know if someone copied it.
 2. **Create a new wallet with a new seed phrase**, on a trusted device. Do not reuse the old seed phrase with a new passphrase as a fix. Do not reset the device that holds the old wallet to make room for the new one, unless the old seed phrase, and the passphrase if any, are at hand and readable. Using another device is safer: until the funds have moved, that device may be the only access to them.
 3. **Write down the new seed phrase before moving anything.** It takes a few minutes, and once the funds are on the new wallet, a device failure without a backup would lose them. Durable copies and a full test can follow once the funds are safe (`backups.md`, `lifecycle.md`).
-4. **Move all funds to the new wallet**, the most valuable first. On blockchains with tokens, always leave enough of the blockchain's own coin to pay the fees until every token has moved: fee money sent afterwards to an exposed wallet can be taken instantly. Think of every blockchain and every type of asset the old seed phrase controlled, and of positions that are locked (staking) and must be released.
+4. **Move all funds to the new wallet**, the most valuable first. Take the destination address only from the new wallet itself, and check it in full on its screen, never from a message, email, web page or tool output, even one that looks official. On blockchains with tokens, always leave enough of the blockchain's own coin to pay the fees until every token has moved: fee money sent afterwards to an exposed wallet can be taken instantly. Think of every blockchain and every type of asset the old seed phrase controlled, and of positions that are locked (staking) and must be released.
 5. If funds have already left, see "Funds stolen" below.
 
 **No trusted device available now?** Do not wait for a delivery. Move the funds to the safest place available today:
@@ -20,7 +20,7 @@ Examples: typed on a website, photographed, saved unencrypted in a file or note 
 
 This is temporary, even for savings: move them again once the new hardware wallet is set up and its backup tested.
 
-**A suspicious program was run, or someone had remote access to the computer or phone?** Treat every software wallet and every unencrypted secret on it as exposed, even if no words were typed.
+**A suspicious program was run, or someone had remote access to the computer or phone?** Treat every software wallet and every unencrypted secret on it as exposed, even if no words were typed. If the user asks whether they are safe, the answer is no for any software wallet that holds its own keys on that machine: say it plainly, without softening it (not "not necessarily" or "possibly exposed").
 
 - Disconnect that machine from the internet. Create the new wallet on another, clean device and write down its seed phrase.
 - If the old software wallet can be restored on the clean device from its written backup, in its official app, move the funds from there.

@@ -22,7 +22,7 @@ The categories above are adapted (regrouped, summarised, with answers added) fro
 
 - **Phishing:** fake wallet websites (often through search ads), fake apps in app stores, fake browser extensions, emails and messages imitating a wallet maker or an exchange. A real wallet maker never asks for a seed phrase.
 - **Fake support:** someone replies to a public question on social media or a forum, offers help, and asks for the seed phrase or to "sync" the wallet. Always a scam.
-- **Fake updates:** messages urging an urgent firmware or app update through a link. Update only through the official app or website, typed by hand.
+- **Fake updates:** messages urging an urgent firmware or app update through a link. Update only through the official app or website, typed by hand. An update never asks for the seed phrase. A hardware wallet's seed phrase is never typed into a connected phone or computer (`choosing-a-wallet.md`, "Entering a seed phrase into a device").
 - **Address poisoning:** an attacker sends a tiny transaction from an address that looks like one the user often uses, hoping they copy it from their history. Always check the full address, ideally on the hardware wallet screen.
 - **Clipboard malware:** replaces a copied address with the attacker's. Same answer: check on the device screen.
 - **Account takeover on exchanges:** SIM swap, leaked passwords. Use an authenticator app or a security key rather than SMS.

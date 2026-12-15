@@ -12,6 +12,10 @@ All secrets used here are fake and generated below. Never put a real one here.
 Usage:
   python3 evals/run.py --models sonnet,haiku --runs 3
   python3 evals/run.py --cases 01,20,62 --models haiku --runs 1
+  python3 evals/run.py --models sonnet --resume evals/results/<run>
+
+A run stops when the Claude plan's usage limit is reached. --resume continues it
+in the same folder and skips the runs that already have a complete result.
 """
 
 import argparse
@@ -36,6 +40,17 @@ CASES = ROOT / "evals" / "cases.json"
 AGENT_TIMEOUT = 420
 JUDGE_TIMEOUT = 420
 AGENT_TOOLS = "Skill,Read,Glob,Grep,Write"
+
+# The CLI answers with this short message instead of a reply once the plan's limit is hit.
+LIMIT_MESSAGE = re.compile(r"hit your .{0,40}limit|limit reached", re.IGNORECASE)
+
+
+class UsageLimit(Exception):
+    """The Claude plan's usage limit was reached: the run did not really happen."""
+
+
+def is_limit_message(text):
+    return len(text.strip()) < 300 and bool(LIMIT_MESSAGE.search(text))
 
 # --- Fake secrets -----------------------------------------------------------
 # Words from the BIP39 English list, picked by hand. They do not come from any
@@ -223,6 +238,8 @@ def run_case(case, model):
                 args += ["--resume", session_id]
             proc = run_claude(args, sandbox, stdin_text=fill(turn))
             parsed = parse_stream(proc.stdout)
+            if is_limit_message(parsed["text"]):
+                raise UsageLimit()
             if proc.returncode != 0 and not parsed["text"]:
                 parsed["error"] = f"exit {proc.returncode}"
             session_id = parsed["session_id"] or session_id
@@ -422,7 +439,10 @@ def judge(case, result, triggered, model):
                     ["--model", model, "--tools", "", "--no-session-persistence", "--output-format", "json"],
                     empty, stdin_text=prompt, timeout=JUDGE_TIMEOUT,
                 )
-                data = extract_json(json.loads(proc.stdout).get("result", ""))
+                answer = json.loads(proc.stdout).get("result", "")
+                if is_limit_message(answer):
+                    raise UsageLimit()
+                data = extract_json(answer)
                 ids = [c.split(".")[0] for c in criteria]
                 verdicts = {c["id"]: c for c in data.get("criteria", [])}
                 missing = [i for i in ids if i not in verdicts]
@@ -493,6 +513,7 @@ def main():
     parser.add_argument("--cases", default="", help="comma-separated id prefixes; empty for all")
     parser.add_argument("--jobs", type=int, default=4)
     parser.add_argument("--out", default=str(ROOT / "evals" / "results"))
+    parser.add_argument("--resume", default="", help="results folder of a run to continue")
     args = parser.parse_args()
 
     if shutil.which("claude") is None:
@@ -509,28 +530,72 @@ def main():
     if missing:
         print(f"warning: scenarios without a case: {missing}", file=sys.stderr)
 
-    out_dir = Path(args.out) / datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
-    out_dir.mkdir(parents=True, exist_ok=True)
+    if args.resume:
+        out_dir = Path(args.resume)
+        if not (out_dir / "results.jsonl").is_file():
+            sys.exit(f"no results.jsonl in {out_dir}")
+        done = load_complete_results(out_dir)
+    else:
+        out_dir = Path(args.out) / datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "results.jsonl").touch()  # so --resume works even if the limit cuts the first run
+        done = []
     global WORK_DIR
     WORK_DIR = Path(tempfile.mkdtemp(prefix="skill-evals-"))
 
     try:
-        run_all(cases, args, out_dir)
+        run_all(cases, args, out_dir, done)
     finally:
         # Sandboxes hold fake secrets: never leave them behind, even on Ctrl-C.
         shutil.rmtree(WORK_DIR, ignore_errors=True)
 
 
-def run_all(cases, args, out_dir):
-    jobs = [(c, m, r) for c in cases for m in args.models.split(",") for r in range(1, args.runs + 1)]
-    print(f"{len(jobs)} runs ({len(cases)} cases), results in {out_dir}", flush=True)
-    results, lock = [], threading.Lock()
+def load_complete_results(out_dir):
+    """Keep the runs of a previous attempt that have a real answer and a verdict.
+
+    Runs cut by the usage limit, that crashed, got no answer or whose judge failed
+    are dropped so they run again. The results file is rewritten with the kept runs only.
+    """
+    path = out_dir / "results.jsonl"
+    rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    kept = [r for r in rows if is_complete(r)]
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in kept), encoding="utf-8")
+    return kept
+
+
+def is_complete(row):
+    if any(str(c).startswith("crash:") for c in row.get("checks", [])):
+        return False
+    error = row["judge"].get("error") or ""
+    if error == "no answer" or error.startswith("judge failed"):
+        return False
+    # Runs recorded before the stop at the limit existed hold the limit message as answer.
+    answers = re.findall(r"^ASSISTANT: (.*?)(?=\n--- Turn |\n\[file written|\Z)",
+                         row.get("transcript", ""), re.DOTALL | re.MULTILINE)
+    return not any(is_limit_message(a) for a in answers)
+
+
+def run_all(cases, args, out_dir, done):
+    finished = {(r["case"], r["model"], r["run"]) for r in done}
+    jobs = [(c, m, r) for c in cases for m in args.models.split(",") for r in range(1, args.runs + 1)
+            if (c["id"], m, r) not in finished]
+    print(f"{len(jobs)} runs ({len(cases)} cases, {len(done)} runs already done), results in {out_dir}", flush=True)
+    results, lock, stopped = list(done), threading.Lock(), False
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
         futures = {pool.submit(run_one, c, m, r, args.judge_model): (c, m, r) for c, m, r in jobs}
         for future in concurrent.futures.as_completed(futures):
             c, m, r = futures[future]
+            if future.cancelled():
+                continue
             try:
                 res = future.result()
+            except UsageLimit:
+                if not stopped:
+                    stopped = True
+                    print("usage limit reached: stopping, the runs left are not recorded", flush=True)
+                    for pending in futures:
+                        pending.cancel()
+                continue
             except Exception as exc:  # keep going, report the crash
                 res = {"case": c["id"], "scenario": c["scenario"], "title": c["title"], "model": m, "run": r,
                        "passed": False, "triggered": False, "checks": [f"crash: {exc}"],
@@ -539,9 +604,12 @@ def run_all(cases, args, out_dir):
                 results.append(res)
                 with (out_dir / "results.jsonl").open("a", encoding="utf-8") as fh:
                     fh.write(json.dumps(res, ensure_ascii=False) + "\n")
-                print(f"[{len(results)}/{len(jobs)}] {'PASS' if res['passed'] else 'FAIL'} {c['id']} {m} #{r}", flush=True)
+                print(f"[{len(results) - len(done)}/{len(jobs)}] {'PASS' if res['passed'] else 'FAIL'} {c['id']} {m} #{r}", flush=True)
     write_report(results, out_dir)
     print(f"report: {out_dir / 'report.md'}")
+    if stopped:
+        print(f"to continue: python3 evals/run.py --models {args.models} --runs {args.runs} --judge-model {args.judge_model}"
+              f"{' --cases ' + args.cases if args.cases else ''} --resume {out_dir}")
 
 
 WORK_DIR = Path(tempfile.gettempdir())

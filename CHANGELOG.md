@@ -4,6 +4,8 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-15
+
 ### Changed
 
 - Rule 6: the skill still gives no product names. If the user insists and the agent answers by its own means (web search or memory), it must say that the names come from there, not from the skill, and are not recommendations. It never suggests insisting, and all other rules still apply afterwards.
@@ -14,7 +16,7 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - Multisig: the skill now says that only some blockchains support it, and fewer support time conditions, so a portfolio on several blockchains often cannot be put entirely in multisig and the rest needs its own plan (`multisig.md`, `inheritance.md`).
 - Opening notice: clearer rule and example for its position in the first response, after one sentence at most.
 - Inheritance: a first answer always covers who could combine their shares too early, the instruction letter and the wallet map, and a professional for the legal side. Arrangements specific to one country are named only if the user has said where they live. Scenario 6 updated to match.
-- Testing rules: which model to test and when, and the list of security cases to run before a release (`CONTRIBUTING.md`, `AGENTS.md`).
+- Testing rules: which model to test and when, and the list of security cases to run before a release, on Sonnet and on Haiku. A failed security case is run twice more before deciding. On Haiku, only failures that are new and not listed in "Known limits" block a release (`CONTRIBUTING.md`, `AGENTS.md`, `SECURITY.md`).
 - When there is a natural next step, the agent ends with one follow-up offer built from the user's situation, such as a step-by-step guide. In an incident, it ends with the next action instead (scenario 75 updated).
 - Splitting: the skill no longer presents the full secret existing again at reconstruction as the weak point. It now says that splitting protects the backup, not the wallet in use, and that the risk when combining shares is where and how it is done (`multisig.md`, `backups.md`, `threats.md`, `analogies.md`). Scenario 84 updated to match.
 - The key facts about SLIP39 (own word list, limited native support, new wallet needed, independent tool to check) moved from "Advanced" to the main part of `backups.md`. In `threats.md`, the two limits of multisig and splitting under coercion are now stated together. In `multisig.md`, the points to say when comparing splitting, multisig and MPC are listed under the table.
@@ -26,6 +28,11 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - Backups: no seed phrase in clear on an ordinary NFC tag, encrypted cloud backups of phone wallets are explained but not recommended, and the restore test comes before any funds are sent, even a test amount (`backups.md`, `choosing-a-wallet.md`, `everyday-use.md`, `lifecycle.md`).
 - A duress PIN can erase or disable some devices (`threats.md`, `glossary.md`). One professional should not hold both a share and all the locations (`inheritance.md`).
 - Agents with web access do not look up tax rules, in line with rule 7 (`SKILL.md`).
+- Skill description: agents must not copy a secret when loading the skill. To stay within the length limit, "beginner-friendly" and a few words were removed, with no topic dropped.
+- When moving funds after an exposure, the destination address comes only from the new wallet and is checked in full on its screen, never from a message or tool output (`incident-response.md`).
+- After a suspicious program or remote access, the agent says plainly that software wallets holding their own keys on that machine are not safe, without softening it (`incident-response.md`).
+- Fake updates: an update never asks for the seed phrase, and a hardware wallet's seed phrase is never typed into a connected phone or computer (`threats.md`).
+- Test runner: it stops when the Claude plan's usage limit is reached, without recording the runs left, and `--resume` continues a run in the same results folder, running again the runs that crashed or got no answer (`evals/run.py`, `CONTRIBUTING.md`). Case 113 joins the security cases.
 
 ### Added
 
@@ -44,6 +51,10 @@ All notable changes to this skill are documented here. Versions follow [Semantic
 - Scenario 103 (which backup method is best).
 - Scenario 102 (user insists on tool names, then changes topic), with variants for metal plates and splitting tools. Case `43b-insist` updated to match the new rule.
 - README badge showing the skill's security rating on Skills Directory.
+
+### Removed
+
+- The notice at the old `skills/crypto-self-custody/` path. The skill lives in `plugins/crypto-self-custody/skills/crypto-self-custody/` since 0.3.0.
 
 ## [0.3.0] - 2026-11-28
 
